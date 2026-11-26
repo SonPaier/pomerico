@@ -54,7 +54,7 @@ export const data: ServicePageData = {
     },
   ],
   services: {
-    heading: "What we deliver",
+    heading: "What We Deliver",
     cards: [
       {
         icon: "/images/icon-checklist-compliance-audit.png",
