@@ -16,11 +16,11 @@ export const data: ServicePageData = {
   hero: {
     heading: "AI Transformation",
     description:
-      "<p><b>Reduce repetitive work. Build AI into the way your teams already work.</b></p><p>Pomerico provides AI transformation services for finance, HR and recruitment teams in international companies and shared service centres (SSCs). We map and standardise your processes, identify the steps where AI can take over repetitive work, and run AI pilots on your own systems and under your security rules.</p><p>We know these processes from the inside: Pomerico runs finance, HR and recruitment work for international clients, and our own team uses AI tools such as Claude and ChatGPT every day. When a project needs technical skills your team does not have, we recruit AI engineers for your project.</p>",
+      "<p><b>Reduce repetitive work. Build AI into the way your teams already work.</b></p><p>Pomerico provides AI transformation services for finance, HR and recruitment teams in international companies and shared service centres (SSCs). We map and standardise your processes, identify the steps where AI can take over repetitive work, and run AI pilots on your own systems.</p><p>We know these processes from the inside: Pomerico runs finance, HR and recruitment work for international clients, and our own team uses AI tools such as Claude and ChatGPT every day. We can also bring in AI engineers when the work goes beyond your team's technical skills.</p>",
     iconList: [
       { bold: "Optimized processes –", text: "Pomerico maps and standardises your finance, HR and recruitment processes before any automation, so AI works on one agreed way of working." },
       { bold: "Faster routine work –", text: "AI takes over repetitive steps, so your team spends more time on exceptions and quality." },
-      { bold: "Reliable and compliant AI use –", text: "AI runs on your systems and under your security policies, with GDPR and the EU AI Act in mind, and people make every decision that affects people." },
+      { bold: "Reliable and compliant AI use –", text: "AI is set up within your company's IT rules, with GDPR and the EU AI Act in mind, and people make every decision that affects people." },
     ],
     trustImage: "/images/pomerico-trusted-partner-badges.svg",
   },
@@ -42,7 +42,7 @@ export const data: ServicePageData = {
       icon: "/images/icon-shield-compliance-protection.png",
       heading: "Fits Your HQ and IT Rules",
       description:
-        "We work on your systems and under your security policies, with GDPR and the EU AI Act considered from the start.",
+        "Your data stays in your environment, and GDPR and the EU AI Act are considered from the start.",
     },
     {
       icon: "/images/icon-puzzle-team-integration.png",
@@ -60,7 +60,7 @@ export const data: ServicePageData = {
         icon: "/images/icon-checklist-compliance-audit.png",
         heading: "AI Readiness Review",
         description:
-          "We look at one process or team: how the work runs, which systems and data it uses, and where AI can help today. Scope and price are agreed after the first call.",
+          "We look at one process or team: how the work runs, which systems and data it uses, and where AI can help today.",
       },
       {
         icon: "/images/icon-workflow-process-automation.png",
@@ -96,7 +96,7 @@ export const data: ServicePageData = {
       { bold: "Run finance teams or shared service centres –", text: "AP, AR, record-to-report, controlling and reporting with high volumes." },
       { bold: "Have busy HR and recruitment teams –", text: "onboarding, HR documentation, recurring employee questions and recruitment administration." },
       { bold: "Already have AI tools –", text: "but their teams still do most of the daily work the same way as before." },
-      { bold: "Work under rules set by headquarters –", text: "group IT and compliance must approve every new tool and pilot. Pomerico works on your systems and under your security policies, which makes that approval easier." },
+      { bold: "Work under rules set by headquarters –", text: "group IT and compliance must approve every new tool and pilot. Because we work within your existing setup, that approval is easier." },
       { bold: "Want to grow without more manual work –", text: "and would rather free up capacity than hire for repetitive tasks." },
     ],
   },
@@ -117,7 +117,7 @@ export const data: ServicePageData = {
     },
     steps: [
       { number: "01.", heading: "First Call", description: "Your goals, the process you want to change and your constraints. Free of charge." },
-      { number: "02.", heading: "AI Readiness Review", description: "We look at the process, systems and data. Scope and price are agreed after the first call." },
+      { number: "02.", heading: "AI Readiness Review", description: "We look at the process, systems and data, and recommend a first pilot." },
       { number: "03.", heading: "Standardise the Process", description: "We agree one way of working before any automation." },
       { number: "04.", heading: "Pilot on One Process", description: "On your systems, measured against how the process ran before. Its length is agreed with you." },
       { number: "05.", heading: "Rollout & Handover", description: "We extend what worked, write the documentation and hand the solution over to your team." },
@@ -181,7 +181,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Is AI in recruitment allowed under the EU AI Act?",
-    answer: `Yes, with conditions. Emotion recognition at work is banned. Systems that screen or evaluate candidates are high-risk, and the requirements for them apply from 2 December 2027. Read more in our article <a href="/blog/ai-act-in-hr-and-recruitment" class="${linkClass}">AI Act in HR and Recruitment</a>.`,
+    answer: `Yes, with conditions. Systems that screen or evaluate candidates are high-risk, and the requirements for them apply from 2 December 2027. Read more in our article <a href="/blog/ai-act-in-hr-and-recruitment" class="${linkClass}">AI Act in HR and Recruitment</a>.`,
   },
   {
     question: "Will AI replace our team?",
@@ -196,7 +196,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "Can you provide AI engineers for our project?",
     answer:
-      "Yes. When a project needs technical skills your team does not have, we recruit AI engineers for your project. The length of the assignment is agreed with you.",
+      "Yes. We find engineers with the skills your project needs. The length of the assignment is agreed with you.",
   },
 ];
 
