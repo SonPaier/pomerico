@@ -54,7 +54,7 @@ export const data: ServicePageData & {
       { number: "03.", heading: "Wybór modelu zatrudnienia", description: "Wspólnie wybieramy strukturę dopasowaną do Twojej strategii:\n\nEOR – najszybsze zatrudnienie, bez potrzeby zakładania spółki;\nkontraktowanie / staff augmentation – maksymalna elastyczność;\nrekrutacja na stałe – długoterminowe budowanie zespołu;\nmodel hybrydowy – połączenie modeli dla optymalnego kosztu i stabilności. Wszystkie kwestie prawne, płacowe i compliance prowadzi Pomerico." },
       { number: "04.", heading: "Onboarding i integracja operacyjna", description: "Koordynujemy wszystkie formalności. Twój zespół nearshore staje się w pełni operacyjny i zintegrowany z Twoimi procesami, narzędziami, rytuałami i stylem komunikacji." },
       { number: "05.", heading: "Bieżące wsparcie HR, płacowe i realizacyjne", description: "Twój zespół skupia się na realizacji – my zajmujemy się całą resztą." },
-      { number: "06.", heading: "Twój zespół skupia się na realizacji – my zajmujemy się resztą", description: "Wraz z rozwojem Twoich operacji Pomerico szybko rozbudowuje zespół nearshore – niezależnie od tego, czy potrzebujesz jednego dodatkowego specjalisty, całego zespołu, czy rozbudowy kilku działów. Skalowanie przebiega płynnie, zgodnie z przepisami i z pełnym wsparciem operacyjnym." },
+      { number: "06.", heading: "Skalowanie zespołu nearshore", description: "Wraz z rozwojem Twoich operacji Pomerico szybko rozbudowuje zespół nearshore – niezależnie od tego, czy potrzebujesz jednego dodatkowego specjalisty, całego zespołu, czy rozbudowy kilku działów. Skalowanie przebiega płynnie, zgodnie z przepisami i z pełnym wsparciem operacyjnym." },
     ],
   },
   details: {

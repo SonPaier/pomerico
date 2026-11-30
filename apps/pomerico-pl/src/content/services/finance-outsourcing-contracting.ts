@@ -160,7 +160,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Czy wspieracie w sprawach podatkowych i prawnych?",
-    answer: "Prowadzimy księgowość, controlling, sprawozdawczość finansową, rozrachunki z odbiorcami i przygotowanie do audytu. Wielu naszych klientów międzynarodowych powierza nam pełne zastąpienie lub wzmocnienie swoich działów finansowych – zyskując stabilność, zgodność z przepisami i efektywność."
+    answer: "Tak. Nasze doradztwo prawne i podatkowe obejmuje umowy o pracę i zgodność z prawem pracy, RODO, podatki od wynagrodzeń i ZUS, optymalizację podatkową dla pracowników i współpracowników oraz zakładanie spółki w Polsce. Więcej informacji znajdziesz na stronie <a href=\"/services/business-consulting-tax-law\">Doradztwo biznesowe, podatkowe i prawne</a>."
   },
   {
     question: "Czy automatyzujecie procesy finansowe?",
