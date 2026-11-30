@@ -6,9 +6,11 @@ import type { CounterItem } from "@pomerico/content";
 function AnimatedCounter({
   item,
   variant,
+  decimalSeparator,
 }: {
   item: CounterItem;
   variant: "light" | "dark";
+  decimalSeparator: string;
 }) {
   // Server HTML (and crawlers) get the final value; the count-up from 0 only runs in the browser.
   const [count, setCount] = useState(item.value);
@@ -62,7 +64,9 @@ function AnimatedCounter({
   }, [started, item.value, item.duration]);
 
   const display =
-    item.value % 1 === 0 ? Math.round(count) : count.toFixed(1);
+    item.value % 1 === 0
+      ? Math.round(count)
+      : count.toFixed(1).replace(".", decimalSeparator);
 
   const numberColor =
     variant === "dark" ? "text-white" : "text-primary-red";
@@ -84,13 +88,24 @@ interface CounterSectionProps {
   items: CounterItem[];
   /** "light" = dark text on white bg, "dark" = white text on blue bg */
   variant?: "light" | "dark";
+  /** Decimal separator for fractional values, e.g. "," on the Polish site (92,4%). Defaults to ".". */
+  decimalSeparator?: string;
 }
 
-export function CounterSection({ items, variant = "light" }: CounterSectionProps) {
+export function CounterSection({
+  items,
+  variant = "light",
+  decimalSeparator = ".",
+}: CounterSectionProps) {
   return (
     <div className="grid gap-8 sm:grid-cols-3">
       {items.map((item, i) => (
-        <AnimatedCounter key={i} item={item} variant={variant} />
+        <AnimatedCounter
+          key={i}
+          item={item}
+          variant={variant}
+          decimalSeparator={decimalSeparator}
+        />
       ))}
     </div>
   );

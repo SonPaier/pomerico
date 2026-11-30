@@ -126,7 +126,7 @@ export default function Home() {
               <h2 className="font-heading text-3xl font-bold">
                 Zaufanie na całym świecie
               </h2>
-              <CounterSection items={counters} variant="dark" />
+              <CounterSection items={counters} variant="dark" decimalSeparator="," />
             </div>
             <div className="flex items-center justify-center">
               <Image
