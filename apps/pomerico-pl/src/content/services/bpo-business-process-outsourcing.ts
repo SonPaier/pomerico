@@ -76,7 +76,7 @@ export const data: ServicePageData = {
 export const faqItems: FAQItem[] = [
   {
     question: "Czym jest BPO w Polsce i jak Pomerico realizuje outsourcing procesów biznesowych?",
-    answer: "BPO oznacza powierzenie nam pełnej odpowiedzialności za wybrane procesy operacyjne, takie jak HR, finanse, administracja czy wsparcie IT. W Pomerico nie tylko „przejmujemy zadania” – dostarczamy gotowe, mierzalne rezultaty. Ponad 2 000 zrealizowanych projektów i 92% skuteczności to gwarancja efektywności, zgodności z przepisami i przejrzystości na każdym etapie."
+    answer: "BPO oznacza powierzenie nam pełnej odpowiedzialności za wybrane procesy operacyjne, takie jak HR, finanse, administracja czy wsparcie IT. W Pomerico nie tylko „przejmujemy zadania” – dostarczamy gotowe, mierzalne rezultaty. Ponad 2500 zrealizowanych projektów i 92% skuteczności to gwarancja efektywności, zgodności z przepisami i przejrzystości na każdym etapie."
   },
   {
     question: "Jakie procesy mogę przekazać Pomerico?",

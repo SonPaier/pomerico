@@ -71,7 +71,7 @@ export default function GDPRPage() {
 
           <ol>
             <li>
-              Administratorem Państwa danych osobowych (dalej: Dane Osobowe) jest <strong>Pomerico Group Sp. z o. o.</strong> z siedzibą w Gdańsku (80-755), przy ul. Szafarnia 11/F8, wpisana do Krajowego Rejestru Sądowego pod numerem 0000586439, VAT UE: 5842745186.
+              Administratorem Państwa danych osobowych (dalej: Dane Osobowe) jest <strong>Pomerico Group Sp. z o. o.</strong> z siedzibą w Gdańsku (80-755), przy ul. Szafarnia 11/F8, wpisana do Krajowego Rejestru Sądowego pod numerem 0000586439, NIP: 5842745186.
             </li>
             <li>
               W sprawach związanych z przetwarzaniem Danych Osobowych przez naszą spółkę prosimy o kontakt drogą elektroniczną. Nasz adres e-mail: <a href="mailto:office@pomerico.com">office@pomerico.com</a>

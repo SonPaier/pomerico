@@ -3,7 +3,7 @@ import type { ServiceCard, IconListItem } from "@pomerico/content";
 export const industriesListingHero = {
   heading: "Outsourcing i rekrutacja dla Twojej branży",
   description:
-    "Pomerico współpracuje z firmami z wielu branż – budujemy wydajne zespoły, usprawniamy operacje i optymalizujemy procesy. Od produkcji i logistyki po finanse i IT dostarczamy rozwiązania szyte na miarę, które podnoszą efektywność, zapewniają zgodność z przepisami i wspierają zrównoważony rozwój. Dzięki naszemu doświadczeniu firmy skalują się z pewnością, rozwiązują problemy operacyjne i osiągają mierzalne rezultaty.",
+    "Pomerico współpracuje z firmami z wielu branż – budujemy wydajne zespoły, usprawniamy operacje i optymalizujemy procesy. Od produkcji i logistyki po finanse i IT dostarczamy rozwiązania szyte na miarę, które podnoszą efektywność, zapewniają zgodność z przepisami i wspierają zrównoważony rozwój. Dzięki naszemu doświadczeniu firmy pewnie skalują działalność, rozwiązują problemy operacyjne i osiągają mierzalne rezultaty.",
   iconList: [
     { bold: "Wspieramy firmy przemysłowe", text: "i produkcyjne w budowaniu wydajnych zespołów" },
     { bold: "Usprawniamy operacje,", text: "by zwiększyć efektywność, ograniczyć złożoność i przyspieszyć realizację projektów" },

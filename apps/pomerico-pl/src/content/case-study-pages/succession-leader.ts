@@ -12,7 +12,7 @@ export const data: CaseStudyPageData = {
   client: "Apex Thermo King",
   image: "/images/thermo-king-case-study-logo.png",
 
-  goal: `<p>Apex Thermo King – renomowana firma z obszaru rozwiązań chłodniczych dla transportu – powierzyła Pomerico Group rekrutację na strategiczne stanowisko kierownicze Service Network Managera. Po okresie wdrożenia trwającym około 6–8 miesięcy zatrudniona osoba miała objąć rolę Service Directora. Celem projektu było znalezienie doświadczonego menedżera, który skutecznie pokieruje rozproszoną siecią firmowych punktów serwisowych i płynnie przejmie odpowiedzialność za cały dział serwisu w ramach zaplanowanej sukcesji. Było to wymagające zlecenie, wymagające unikalnego połączenia ekspertyzy operacyjnej i potencjału przywódczego w wysoko wyspecjalizowanym sektorze.</p>`,
+  goal: `<p>Apex Thermo King – renomowana firma z obszaru rozwiązań chłodniczych dla transportu – powierzyła Pomerico Group rekrutację na strategiczne stanowisko kierownicze Service Network Managera. Po okresie wdrożenia trwającym około 6–8 miesięcy zatrudniona osoba miała objąć rolę Service Directora. Celem projektu było znalezienie doświadczonego menedżera, który skutecznie pokieruje rozproszoną siecią firmowych punktów serwisowych i płynnie przejmie odpowiedzialność za cały dział serwisu w ramach zaplanowanej sukcesji. Było to trudne zlecenie, wymagające unikalnego połączenia wiedzy operacyjnej i potencjału przywódczego w wysoko wyspecjalizowanym sektorze.</p>`,
 
   challenges: `<ul>
 <li><b>Doświadczenie w zarządzaniu siecią serwisową</b> – udokumentowane nadzorowanie wielu oddziałów lub punktów serwisowych (najlepiej w pokrewnej branży, np. pojazdów użytkowych lub urządzeń technicznych).</li>

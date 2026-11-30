@@ -8,7 +8,7 @@ export const data: ServicePageData = {
   hero: {
     heading: "Outsourcing i doradztwo HR",
     description:
-      "<p><b>Buduj silniejsze zespoły, usprawniaj procesy HR</b> i zatrudniaj z pewnością.<br/>Pomerico zapewnia kompleksowy <b>outsourcing HR w Polsce</b>: doradztwo HR, interim HR management i HR contracting – w całym cyklu życia pracownika, od rekrutacji i onboardingu po offboarding i outplacement. Pomagamy organizacjom usprawniać zarządzanie ludźmi, podnosić efektywność i wzmacniać pozyskiwanie talentów.</p><p>Niezależnie od tego, czy potrzebujesz <b>strategicznej ekspertyzy HR</b>, czasowego wsparcia czy dedykowanego specjalisty HR pracującego w Twojej firmie – <b>dostarczamy</b> wiedzę, procesy i narzędzia, które przyspieszają rozwój i ograniczają ryzyko operacyjne.</p>",
+      "<p><b>Buduj silniejsze zespoły, usprawniaj procesy HR</b> i zatrudniaj bez obaw.<br/>Pomerico zapewnia kompleksowy <b>outsourcing HR w Polsce</b>: doradztwo HR, interim HR management i HR contracting – w całym cyklu życia pracownika, od rekrutacji i onboardingu po offboarding i outplacement. Pomagamy organizacjom usprawniać zarządzanie ludźmi, podnosić efektywność i wzmacniać pozyskiwanie talentów.</p><p>Niezależnie od tego, czy potrzebujesz <b>strategicznego doradztwa HR</b>, czasowego wsparcia czy dedykowanego specjalisty HR pracującego w Twojej firmie – <b>dostarczamy</b> wiedzę, procesy i narzędzia, które przyspieszają rozwój i ograniczają ryzyko operacyjne.</p>",
     iconList: [
       { bold: "Uporządkowane procesy HR –", text: "Pomerico zarządza procesami HR, płacami i zgodnością z przepisami, a Twój zespół może skupić się na inicjatywach strategicznych." },
       { bold: "Szybsze pozyskiwanie talentów –", text: "Szybki dostęp do najlepszych kandydatów dzięki wsparciu interim HR, doradztwu i HR contractingowi." },
@@ -111,7 +111,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Jakie są korzyści z zewnętrznego konsultanta HR w porównaniu z zatrudnieniem wewnętrznym?",
-    answer: "Zyskujesz natychmiastową ekspertyzę, unikasz opóźnień rekrutacyjnych, obniżasz koszty, ograniczasz ryzyko związane z zatrudnieniem i otrzymujesz dostęp do sprawdzonych metod i narzędzi HR stosowanych przez specjalistów Pomerico."
+    answer: "Zyskujesz natychmiastowy dostęp do wiedzy eksperckiej, unikasz opóźnień rekrutacyjnych, obniżasz koszty, ograniczasz ryzyko związane z zatrudnieniem i otrzymujesz dostęp do sprawdzonych metod i narzędzi HR stosowanych przez specjalistów Pomerico."
   },
   {
     question: "Które procesy HR można w pełni zlecić na zewnątrz?",

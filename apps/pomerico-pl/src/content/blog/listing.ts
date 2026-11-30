@@ -35,7 +35,7 @@ export const blogPosts: BlogPostCard[] = [
     title:
       "Dokumentacja procesów Accounts Payable: dlaczego dobra procedura AP jest na wagę złota",
     description:
-      "Jak dokumentować procesy Accounts Payable: pisz dla nowicjusza, opisuj wyjątki, pisz zwięźle, uporządkuj dokumenty pomocnicze i bądź gotowy na audyt SOX.",
+      "Jak dokumentować procesy Accounts Payable: pisz dla nowicjusza, opisuj wyjątki, pisz zwięźle, uporządkuj dokumenty źródłowe i bądź gotowy na audyt SOX.",
     image: "/images/accounts-payable-process-documentation.webp",
     date: "27/10/2026",
     author: "Joanna Włodarczyk",

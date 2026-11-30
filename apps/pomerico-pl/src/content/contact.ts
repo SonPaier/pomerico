@@ -18,7 +18,7 @@ export const contactDetails = {
     name: "Pomerico Group Sp. z o.o.",
     address: "Szafarnia 11/F8, 80-755 Gdańsk",
     country: "Polska, Unia Europejska",
-    vat: "VAT UE: PL5842745186",
+    vat: "NIP: 5842745186",
   },
   linkedin: companyLinkedin,
   mapUrl:

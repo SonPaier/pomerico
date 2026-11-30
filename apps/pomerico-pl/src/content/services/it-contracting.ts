@@ -8,7 +8,7 @@ export const data: ServicePageData = {
   hero: {
     heading: "Kontraktowanie IT",
     description:
-      "<p><b>Buduj wydajne zespoły IT – elastycznie, szybko i bez długoterminowego ryzyka zatrudnienia.</b></p><p>Pomerico dostarcza najwyższej klasy specjalistów IT na kontrakcie, dając Twojej firmie elastyczność w skalowaniu, przyspieszaniu dostarczania produktów, wspieraniu projektów transformacyjnych i natychmiastowym uzupełnianiu luk kompetencyjnych. Otrzymujesz dokładnie tę ekspertyzę, której potrzebujesz – bez kosztów stałego zatrudnienia. Docieramy do niszowych talentów, rzetelnie weryfikujemy umiejętności i przejmujemy wszystkie obowiązki kadrowe, prawne i płacowe, aby Twoje zespoły mogły w pełni skupić się na realizacji.</p>",
+      "<p><b>Buduj wydajne zespoły IT – elastycznie, szybko i bez długoterminowego ryzyka zatrudnienia.</b></p><p>Pomerico dostarcza najwyższej klasy specjalistów IT na kontrakcie, dając Twojej firmie elastyczność w skalowaniu, przyspieszaniu dostarczania produktów, wspieraniu projektów transformacyjnych i natychmiastowym uzupełnianiu luk kompetencyjnych. Otrzymujesz dokładnie te kompetencje, których potrzebujesz – bez kosztów stałego zatrudnienia. Docieramy do niszowych talentów, rzetelnie weryfikujemy umiejętności i przejmujemy wszystkie obowiązki kadrowe, prawne i płacowe, aby Twoje zespoły mogły w pełni skupić się na realizacji.</p>",
     iconList: [
       { bold: "Elastyczne skalowanie zespołu –", text: "Natychmiast powiększaj lub dopasowuj zespoły IT do potrzeb projektu bez kosztów rekrutacji." },
       { bold: "Szybsza realizacja projektów –", text: "Szybki dostęp do niszowych specjalistów przekłada się na sprawniejsze wdrożenia i płynną realizację projektów IT." },

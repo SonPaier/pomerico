@@ -145,7 +145,7 @@ export const plCtaSectionLabels: CTASectionLabels = {
     },
     {
       title: "Skuteczność potwierdzona liczbami",
-      desc: "Ponad 2 500 zrealizowanych projektów, 85% klientów współpracuje z nami długoterminowo.",
+      desc: "Ponad 2500 zrealizowanych projektów, 85% klientów współpracuje z nami długoterminowo.",
     },
   ],
   badgesAlt: "Zaufany partner od 2015 roku – stabilność zespołu, założona w 2015 roku, partner biznesowy",
@@ -317,7 +317,7 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     "Firmy, które chcą zatrudniać na stałe i szukają partnera do rekrutacji end-to-end.",
     "Firmy wykorzystujące wykwalifikowane kadry w Polsce i lokalizację w UE do efektywnego kosztowo budowania zespołów zdalnych.",
     "Zagraniczne firmy uruchamiające działalność w Polsce – od założenia spółki po zatrudnienie pierwszego lokalnego zespołu.",
-    "Międzynarodowe firmy, które poruszają się w polskim prawie podatkowym, regulacjach i strategii biznesowej.",
+    "Międzynarodowe firmy, które potrzebują wsparcia w zakresie polskiego prawa podatkowego, regulacji i strategii biznesowej.",
     "Firmy potrzebujące doświadczonych programistów, inżynierów lub tech leadów do projektów lub stałej pracy IT.",
   ],
   learnMoreLink: "Dowiedz się więcej",

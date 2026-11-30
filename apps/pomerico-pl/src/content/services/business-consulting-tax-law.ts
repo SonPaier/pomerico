@@ -151,7 +151,7 @@ export const benefitsSection = {
 export const faqItems: FAQItem[] = [
   {
     question: "Czym jest doradztwo biznesowe w Pomerico?",
-    answer: "To strategiczne wsparcie w obszarze sprzedaży, marketingu, restrukturyzacji i skalowania. Praktyczne rozwiązania sprawdzone w ponad 2 500 projektach."
+    answer: "To strategiczne wsparcie w obszarze sprzedaży, marketingu, restrukturyzacji i skalowania. Praktyczne rozwiązania sprawdzone w ponad 2500 projektach."
   },
   {
     question: "Jak wpływa to na rentowność?",

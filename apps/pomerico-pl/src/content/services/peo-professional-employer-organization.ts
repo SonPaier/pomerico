@@ -274,6 +274,6 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Dlaczego Pomerico to zaufany partner PEO?",
-    answer: "<p>Bo nie tylko zarządzamy procesami – działamy jak część Twojego zespołu HR, wnosząc doświadczenie z ponad 2 500 zrealizowanych projektów i dziesięcioletnią ekspertyzę w wielu branżach.</p>"
+    answer: "<p>Bo nie tylko zarządzamy procesami – działamy jak część Twojego zespołu HR, wnosząc doświadczenie z ponad 2500 zrealizowanych projektów i dziesięcioletnie doświadczenie w wielu branżach.</p>"
   },
 ];

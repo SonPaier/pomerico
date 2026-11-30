@@ -111,7 +111,7 @@ export const aboutUsWhatWeDo = {
 <p>Od lokalnych startupów po międzynarodowe korporacje – Pomerico dopasowuje rozwiązania do Twoich potrzeb, oferując elastyczne modele współpracy, takie jak body leasing, Employer of Record (EOR) czy pełny outsourcing procesów. Z Pomerico każdy członek zespołu realnie przyczynia się do realizacji Twoich celów, zapewniając spójność, efektywność i mierzalny wpływ we wszystkich obszarach Twojej działalności.</p>`,
       image: "/images/pomerico-management-sebastian-kunc-rafal-tylkowski-studio.webp",
       imageAlt:
-        "Rafał Tylkowski i Sebastian Kunc z zarządu Pomerico siedzący na stołkach w studiu fotograficznym",
+        "Rafał Tylkowski i Sebastian Kunc z Pomerico siedzący na stołkach w studiu fotograficznym",
     },
   ],
 };

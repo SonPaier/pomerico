@@ -4,11 +4,11 @@ export const data: ServicePageData = {
   slug: "eor-on-site",
   title: "EOR + On Site",
   metaDescription:
-    "Zatrudniaj i zarządzaj zespołami na miejscu w Polsce bez lokalnej spółki. EOR + On Site od Pomerico: płace, compliance i administracja HR. Poproś o wycenę.",
+    "Zatrudniaj zespoły na miejscu w Polsce i zarządzaj nimi bez lokalnej spółki. EOR + On Site od Pomerico: płace, compliance i administracja HR. Poproś o wycenę.",
   hero: {
     heading: "EOR + On Site w Polsce",
     description:
-      "<p><b>Zatrudniaj i zarządzaj zespołami pracującymi na miejscu w Polsce – bez zakładania lokalnej spółki.</b></p><p>Dzięki modelowi EOR + On Site Pomerico umożliwia firmom międzynarodowym legalne zatrudnianie i zarządzanie zespołami pracującymi stacjonarnie w Polsce – <b>bez tworzenia oddziału, spółki zależnej czy struktury prawnej.</b></p><p>Stajemy się formalnym pracodawcą, odpowiadamy za compliance, płace, HR i dokumentację, a Ty bezpośrednio kierujesz pracą zespołu w wybranej przez siebie lokalizacji.</p><p>To model idealny dla firm, które potrzebują fizycznej obecności – operacje, magazyny, produkcja, R&amp;D, specjaliści terenowi, zespoły lokalne – ale chcą uniknąć złożoności prawnej, podatkowej i kadrowej.</p>",
+      "<p><b>Zatrudniaj zespoły pracujące na miejscu w Polsce i zarządzaj nimi – bez zakładania lokalnej spółki.</b></p><p>Dzięki modelowi EOR + On Site Pomerico umożliwia firmom międzynarodowym legalne zatrudnianie i zarządzanie zespołami pracującymi stacjonarnie w Polsce – <b>bez tworzenia oddziału, spółki zależnej czy struktury prawnej.</b></p><p>Stajemy się formalnym pracodawcą, odpowiadamy za compliance, płace, HR i dokumentację, a Ty bezpośrednio kierujesz pracą zespołu w wybranej przez siebie lokalizacji.</p><p>To model idealny dla firm, które potrzebują fizycznej obecności – operacje, magazyny, produkcja, R&amp;D, specjaliści terenowi, zespoły lokalne – ale chcą uniknąć złożoności prawnej, podatkowej i kadrowej.</p>",
     iconList: [
       { bold: "Prostsze zarządzanie zespołem –", text: "Pomerico jest formalnym pracodawcą i zajmuje się płacami, HR i compliance, a Ty bezpośrednio kierujesz pracownikami na miejscu." },
       { bold: "Szybkie uruchomienie zespołu –", text: "Budujesz i skalujesz zespoły stacjonarne w Polsce bez zakładania oddziału czy spółki." },

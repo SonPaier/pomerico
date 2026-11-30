@@ -18,7 +18,7 @@ export const data: IndustryPageData = {
   },
   services: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Outsourcing procesów rekrutacyjnych (RPO)", description: "Rekrutacja specjalistów i menedżerów, w tym trudno dostępnych profili technicznych." },
-    { icon: "/images/icon-folders-document-management.png", heading: "Body leasing", description: "Elastyczny dostęp do specjalistów, których potrzebujesz w danej chwili – bez bezpośredniego zatrudniania, np. inżynierów PLC, kontrolerów finansowych czy handlowców." },
+    { icon: "/images/icon-folders-document-management.png", heading: "Body leasing", description: "Elastyczny dostęp do specjalistów – np. inżynierów PLC, kontrolerów finansowych czy handlowców – wtedy, gdy ich potrzebujesz, bez bezpośredniego zatrudniania." },
     { icon: "/images/icon-person-growth-performance.png", heading: "EOR / PEO", description: "Pełne wsparcie prawne, podatkowe i kadrowe, które pozwala szybko i zgodnie z przepisami zatrudniać w Polsce bez zakładania lokalnej spółki." },
     { icon: "/images/icon-checklist-regulatory-compliance.png", heading: "Wejście na rynek", description: "Pomagamy firmom wejść na rynek polski w modelu doradczym lub outsourcingowym. Działamy jako Twój lokalny partner w Polsce." },
   ],

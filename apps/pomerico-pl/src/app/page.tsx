@@ -61,7 +61,7 @@ export default function Home() {
             <p className="mt-6 text-lg leading-relaxed text-white/80">
               Dostarczamy precyzyjnie dopracowane rozwiązania w zakresie
               outsourcingu finansów i procesów biznesowych. Łączymy globalną
-              skalę z lokalną, polską ekspertyzą dla wiodących przedsiębiorstw
+              skalę z lokalną, polską wiedzą ekspercką dla wiodących przedsiębiorstw
               na świecie.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
@@ -161,7 +161,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="mx-auto max-w-3xl text-center">
             <p className="font-ui text-xs font-semibold uppercase tracking-[0.2em] text-primary-red">
-              Niezrównana ekspertyza
+              Wyjątkowe kompetencje
             </p>
             <h2 className="font-heading mt-4 text-3xl font-bold text-primary-blue lg:text-5xl">
               Dlaczego większość klientów zostaje z nami na lata?

@@ -22,7 +22,7 @@ export const recruitingForAnAccountsPayableTeam = {
 <p>Ktoś, kto pracuje dokładnie, sprawdza swoją pracę, bo rozumie konsekwencje błędu. Osoba, która popada w perfekcjonizm, potrafi utknąć na jednej fakturze pół dnia, bo coś jej „nie pasuje”, nawet jeśli w praktyce nie ma to żadnego znaczenia. W rekrutacji staram się to wyczuć, pytając kandydatów, jak radzą sobie z presją czasu przy dużym wolumenie dokumentów do przetworzenia. Ich odpowiedź mówi mi więcej niż deklaracja „jestem bardzo dokładna w pracy”.</p>
 
 <h2>Umiejętność rozmowy z ludźmi, którzy nie chcą czekać</h2>
-<p>To coś, co na początku kariery niedoceniałam, a dziś stawiam wysoko na swojej liście. Praca w AP to nie praca w odosobnieniu z Excelem – to codzienny kontakt z dostawcami, którzy piszą lub dzwonią zdenerwowani, bo nie dostali zapłaty, z działami zakupów skarżącymi się na zablokowaną fakturę i z zespołem księgowości, który potrzebuje wyjaśnień od ręki.</p>
+<p>To coś, co na początku kariery nie doceniałam, a dziś stawiam wysoko na swojej liście. Praca w AP to nie praca w odosobnieniu z Excelem – to codzienny kontakt z dostawcami, którzy piszą lub dzwonią zdenerwowani, bo nie dostali zapłaty, z działami zakupów skarżącymi się na zablokowaną fakturę i z zespołem księgowości, który potrzebuje wyjaśnień od ręki.</p>
 <p>Dobry kandydat do AP potrafi rozmawiać z kimś poirytowanym, nie eskalując sytuacji. Potrafi powiedzieć „nie” tak, by nie stać się wrogiem. To umiejętność, której nie rozpoznasz po dyplomie, ale można ją wychwycić już na rozmowie kwalifikacyjnej – po tym, jak ktoś reaguje na trudne pytanie albo jak opowiada o konflikcie w poprzedniej pracy.</p>
 
 <h2>Ciekawość liczb, a nie tylko ich tolerowanie</h2>
@@ -50,7 +50,7 @@ export const recruitingForAnAccountsPayableTeam = {
         question:
           "Jakie cechy są najważniejsze przy zatrudnianiu specjalisty Accounts Payable?",
         answer:
-          "Umiejętności techniczne najłatwiej przekazać. Ważniejsze są dokładność bez perfekcjonizmu, umiejętność spokojnej rozmowy z sfrustrowanymi dostawcami i współpracownikami, ciekawość tego, co oznaczają liczby, spokój pod presją zamknięcia miesiąca, uczciwość i gotowość do nauki nowych narzędzi.",
+          "Umiejętności techniczne najłatwiej przekazać. Ważniejsze są dokładność bez perfekcjonizmu, umiejętność spokojnej rozmowy ze sfrustrowanymi dostawcami i współpracownikami, ciekawość tego, co oznaczają liczby, spokój pod presją zamknięcia miesiąca, uczciwość i gotowość do nauki nowych narzędzi.",
       },
       {
         question:
