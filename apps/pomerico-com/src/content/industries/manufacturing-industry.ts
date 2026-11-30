@@ -43,7 +43,7 @@ export const data: IndustryPageData = {
       { number: "03.", heading: "Employment Model Selection", description: "Together we choose the structure that fits your strategy: EoR \u2013 fastest hire, no local entity needed; Contracting / Staff Augmentation \u2013 maximum flexibility; Permanent recruitment \u2013 long-term team building; Hybrid \u2013 mix of models for optimal cost & stability. All legal, payroll and compliance elements are handled by Pomerico." },
       { number: "04.", heading: "Onboarding & Operational Integration", description: "We coordinate all formalities. Your nearshore team becomes fully operational and integrated with your workflows, tools, rituals and communication style." },
       { number: "05.", heading: "Ongoing HR, Payroll & Delivery Support", description: "Your team focuses on execution - we handle everything else." },
-      { number: "06.", heading: "Your team focuses on execution - we handle everything else", description: "As your operations grow, Pomerico rapidly expands your nearshore team - whether you need 1 additional specialist, a full squad or multi-department expansion. Scaling is smooth, compliant and fully supported operationally." },
+      { number: "06.", heading: "Scaling Your Nearshore Team", description: "As your operations grow, Pomerico rapidly expands your nearshore team - whether you need 1 additional specialist, a full squad or multi-department expansion. Scaling is smooth, compliant and fully supported operationally." },
     ],
   },
   testimonials: [

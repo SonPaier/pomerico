@@ -26,9 +26,9 @@ export const data: IndustryPageData = {
   ],
   benefits: [
     { icon: "/images/icon-shield-trusted-by-candidates.png", heading: "Operational Efficiency", description: "Streamline HR, payroll, and back-office processes so your teams can focus on core business tasks." },
-    { icon: "/images/icon-target-bpo-outsourcing.png", heading: "Operational Efficiency", description: "Quickly scale SSC/BPO teams with fully integrated specialists to meet project demands." },
+    { icon: "/images/icon-target-bpo-outsourcing.png", heading: "Rapid Scaling", description: "Quickly scale SSC/BPO teams with fully integrated specialists to meet project demands." },
     { icon: "/images/icon-person-growth-performance.png", heading: "Cost Optimization", description: "Reduce overheads and optimize operational costs while maintaining high service quality." },
-    { icon: "/images/icon-gears-operations-management.png", heading: "Cost Optimization", description: "Low turnover, fully trained teams, and consistent delivery ensure predictable results." },
+    { icon: "/images/icon-gears-operations-management.png", heading: "Predictable Results", description: "Low turnover, fully trained teams, and consistent delivery ensure predictable results." },
   ],
   tagline: {
     heading: "Pomerico makes SSC and BPO simple",

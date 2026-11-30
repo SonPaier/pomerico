@@ -77,7 +77,7 @@ export const data: ServicePageData = {
 export const faqItems: FAQItem[] = [
   {
     question: "What is BPO in Poland and how does Pomerico deliver Business Process Outsourcing?",
-    answer: "BPO means entrusting us with full responsibility for selected operational processes such as HR, finance, administration, or IT support. At Pomerico, we don't just \"take over tasks\" - we deliver ready-to-use, measurable results. With over 2 000 completed projects and 92% effectiveness, we guarantee efficiency, compliance, and transparency at every stage."
+    answer: "BPO means entrusting us with full responsibility for selected operational processes such as HR, finance, administration, or IT support. At Pomerico, we don't just \"take over tasks\" - we deliver ready-to-use, measurable results. With 2,500+ completed projects and 92% effectiveness, we guarantee efficiency, compliance, and transparency at every stage."
   },
   {
     question: "Which processes can I outsource to Pomerico?",

@@ -272,6 +272,6 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Why is Pomerico a trusted PEO partner?",
-    answer: "<p>Because we don't just manage processes - we act as part of your HR team, bringing over 2 500+ successful projects and decade-long expertise across multiple industries.</p>"
+    answer: "<p>Because we don't just manage processes - we act as part of your HR team, bringing 2,500+ successful projects and decade-long expertise across multiple industries.</p>"
   },
 ];

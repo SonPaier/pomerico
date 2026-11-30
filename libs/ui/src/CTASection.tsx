@@ -24,7 +24,7 @@ export function CTASection({ submitAction }: CTASectionProps) {
               {[
                 { title: "We act as your internal team", desc: "We are not an agency. We take full responsibility for people and processes." },
                 { title: "Scale when you need it", desc: "Hire faster, more flexibly, and without long-term commitments." },
-                { title: "Efficiency proven by numbers", desc: "2 500+ projects delivered, 85% of clients in long-term cooperation." },
+                { title: "Efficiency proven by numbers", desc: "2,500+ projects delivered, 85% of clients in long-term cooperation." },
               ].map((item) => (
                 <li key={item.title} className="flex items-start gap-3">
                   <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/10">
