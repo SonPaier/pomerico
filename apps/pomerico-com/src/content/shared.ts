@@ -7,7 +7,7 @@ import type {
 // ── Counters (homepage, about-us) ────────────────────────
 
 export const counters: CounterItem[] = [
-  { value: 2500, suffix: "+", title: "Completed projects", duration: 2000 },
+  { value: 2500, suffix: "+", title: "Completed processes", duration: 2000 },
   { value: 10, suffix: "+", title: "Years of experience", duration: 2000 },
   { value: 92.4, suffix: "%", title: "Effectiveness in projects", duration: 2000 },
 ];
