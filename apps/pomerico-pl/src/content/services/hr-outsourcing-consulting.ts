@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybsze pozyskiwanie talentów –", text: "Szybki dostęp do najlepszych kandydatów dzięki wsparciu interim HR, doradztwu i HR contractingowi." },
       { bold: "Niezawodne HR –", text: "Wszystkie działania HR prowadzimy profesjonalnie, zapewniając stabilne, sprawne i wysokiej jakości zarządzanie ludźmi." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-brain-knowledge-expertise.png", heading: "Niższa rotacja pracowników", description: "Dzięki skutecznym strategiom zarządzania talentami i systemom motywacyjnym." },

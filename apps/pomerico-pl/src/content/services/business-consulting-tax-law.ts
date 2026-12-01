@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybsze wejście na rynek –", text: "Sprawdzone procesy i eksperckie doradztwo pozwalają szybko uruchomić działalność w Polsce i skalować ją bez opóźnień, unikając ryzyk związanych z rejestracją, podatkami i zgodnością z przepisami." },
       { bold: "Gwarancja bezpieczeństwa operacyjnego –", text: "Dzięki kompleksowemu wsparciu i stałej opiece ekspertów Twoja działalność pozostaje w pełni zgodna z przepisami, bez ryzyka sankcji czy przestojów." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-process-optimization.png", heading: "Doradztwo prawne (Polska / UE)", description: "Umowy o pracę i dokumentacja, zgodność z prawem pracy, RODO i bezpieczeństwo danych, regulaminy i polityki wewnętrzne, zapobieganie sporom i ograniczanie ryzyka, formy współpracy: B2B / UoP / EOR / PEO." },

@@ -14,7 +14,7 @@ export const data: IndustryPageData = {
       { bold: "Szybsze efekty operacyjne –", text: "sprawnie uruchamiane zespoły SSC/BPO zapewniają płynne skalowanie, efektywność i terminową realizację projektów." },
       { bold: "Niezawodne wyniki –", text: "stabilne, w pełni przeszkolone zespoły z minimalną rotacją gwarantują powtarzalną, wysoką jakość." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   services: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Outsourcing procesów rekrutacyjnych (RPO)", description: "Rekrutacja specjalistów niedostępnych na tradycyjnych portalach z ogłoszeniami. Direct search i Assessment Center dopasowane do potrzeb SSC/BPO. Szybkie skalowanie zespołów projektowych i operacyjnych." },

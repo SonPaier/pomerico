@@ -19,7 +19,7 @@ export const payTransparencyBeforeTheActEntersIntoForce = {
       email: "consult@pomerico.com",
     },
   ],
-  featuredImage: "/images/pay-transparency-before-the-act-enters-into-force.webp",
+  featuredImage: "/images/jawnosc-wynagrodzen-pod-lupa.webp",
   featuredImageAlt:
     "Jawność wynagrodzeń: dwa stosy monet zwieńczone ikonami osób, jeden z nich widziany przez lupę, w tle waga sprawiedliwości",
   content: `<p><em>Stan prawny na 5 listopada 2026 r.</em></p>

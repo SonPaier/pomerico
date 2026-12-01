@@ -214,7 +214,7 @@ export const data: ServicePageData = {
       { bold: "Szybkie budowanie zespołu –", text: "Zatrudniaj pracowników w Polsce lub zdalnie w całej Europie – szybko i bez zakładania lokalnej spółki." },
       { bold: "Niezawodne compliance i operacje –", text: "Wszystkie obowiązki związane z zatrudnieniem, płacami i regulacjami realizujemy profesjonalnie, zapewniając płynną i wolną od ryzyka współpracę." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-system-integration.png", heading: "Pełna zgodność prawna i podatkowa", description: "Zatrudniamy pracowników w Twoim imieniu i bierzemy pełną odpowiedzialność za umowy o pracę, płace, podatki, benefity, zwolnienia lekarskie, urlopy, onboarding i ochronę danych. Eliminuje to ryzyko prawne i problemy z compliance." },

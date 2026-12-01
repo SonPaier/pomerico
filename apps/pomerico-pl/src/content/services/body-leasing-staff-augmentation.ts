@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybkie skalowanie projektów –", text: "Eksperci pracują wyłącznie dla Twojej firmy w elastycznym wymiarze, co pozwala szybko zwiększyć moce projektowe." },
       { bold: "Prostsze zarządzanie zatrudnieniem –", text: "Wszystkie obowiązki związane z zatrudnieniem, płacami i zgodnością z przepisami przejmuje Pomerico, a Twój zespół skupia się na realizacji." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-wrench-maintenance-services.png", heading: "Natychmiastowy dostęp do ekspertów", description: "Bez kosztów rekrutacji." },

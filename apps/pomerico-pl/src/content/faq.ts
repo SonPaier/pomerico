@@ -32,7 +32,7 @@ export const faqItems: FAQItem[] = [
     question: "Jakie modele rozliczeń mogę wybrać?",
     answer: `<p>Zaczynamy od konsultacji i audytu procesów, po których przygotowujemy dopasowaną ofertę i plan operacyjny. Dostępne modele:</p>
 <ul>
-<li><strong>EoR (Employer of Record)</strong> – formalnie zatrudniamy Twoich pracowników w Polsce</li>
+<li><strong>EOR (Employer of Record)</strong> – formalnie zatrudniamy Twoich pracowników w Polsce</li>
 <li><strong>PEO (Professional Employer Organization)</strong> – współzatrudnienie</li>
 <li><strong>BPO (Business Process Outsourcing)</strong> – przejmujemy określone funkcje, takie jak HR, płace, finanse czy IT</li>
 </ul>
@@ -48,7 +48,7 @@ export const faqItems: FAQItem[] = [
     answer: `<ul>
 <li><strong>Outsourcing HR:</strong> Pomerico w pełni przejmuje procesy HR (rekrutację, płace, administrację kadrową).</li>
 <li><strong>PEO:</strong> Ty pozostajesz pracodawcą, a Pomerico zajmuje się administracją HR i zgodnością z przepisami.</li>
-<li><strong>EoR:</strong> Pomerico staje się formalnym pracodawcą – idealne rozwiązanie przy wejściu na rynek.</li>
+<li><strong>EOR:</strong> Pomerico staje się formalnym pracodawcą – idealne rozwiązanie przy wejściu na rynek.</li>
 </ul>
 <p>Pomożemy Ci wybrać model najlepiej dopasowany do Twoich potrzeb.</p>`,
   },

@@ -12,7 +12,7 @@ export const industriesListingHero = {
     { bold: "Umożliwiamy skalowanie,", text: "aby Twoja organizacja rosła stabilnie, bez utraty wydajności" },
     { bold: "Dajemy dostęp do ekspertów", text: "– specjalistów z inżynierii, IT, finansów i zarządzania operacyjnego" },
   ] satisfies IconListItem[],
-  trustImage: "/images/pomerico-trusted-partner-badges.svg",
+  trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
 };
 
 export const allIndustryCards: ServiceCard[] = [

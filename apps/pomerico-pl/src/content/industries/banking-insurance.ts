@@ -14,7 +14,7 @@ export const data: IndustryPageData = {
       { bold: "Szybsza transformacja cyfrowa –", text: "błyskawiczne wdrożenie wykwalifikowanych specjalistów przyspiesza projekty w obszarze fintech, bankowości i ubezpieczeń." },
       { bold: "Pewna zgodność z regulacjami –", text: "zespoły są w pełni przeszkolone i zintegrowane, co zapewnia przestrzeganie rygorystycznych przepisów finansowych i standardów operacyjnych." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   services: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Outsourcing procesów rekrutacyjnych (RPO)", description: "Specjalistyczna rekrutacja ekspertów z sektora finansowego i ubezpieczeniowego, w tym na trudne do obsadzenia stanowiska, takie jak aktuariusze, analitycy ryzyka czy specjaliści ds. compliance." },

@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybsze efekty –", text: "Dedykowani eksperci finansowi szybko dostarczają rzetelne wyniki, zapewniając pełną przejrzystość i efektywność." },
       { bold: "Pewna zgodność z przepisami i raportowanie –", text: "Wszystkie obowiązki finansowe i płacowe realizujemy profesjonalnie, gwarantując zgodność z przepisami i stałą jakość." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-strategy-market-entry.png", heading: "Niższe koszty", description: "Outsourcing operacji finansowych eliminuje koszty zatrudniania, szkoleń, nieobecności i oprogramowania, a także koszty ogólne i ryzyka związane z compliance. Klienci Pomerico regularnie osiągają znaczące oszczędności, jednocześnie podnosząc jakość." },

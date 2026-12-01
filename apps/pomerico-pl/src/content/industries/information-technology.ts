@@ -14,7 +14,7 @@ export const data: IndustryPageData = {
       { bold: "Szybsza realizacja projektów –", text: "skróć time-to-market dzięki ekspertom w Big Data, AI, DevOps i tworzeniu oprogramowania." },
       { bold: "Niezawodne, zintegrowane operacje IT –", text: "starannie zweryfikowane i zarządzane zespoły IT gwarantują płynną integrację, zgodność z przepisami i stałą wydajność." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   services: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Outsourcing IT", description: "Programiści, inżynierowie, analitycy i specjaliści DevOps na żądanie – do projektów i transformacji. Szybka wymiana osób na stanowisku i brak ryzyka rekrutacyjnego. Pełne wsparcie HR, prawne i płacowe." },

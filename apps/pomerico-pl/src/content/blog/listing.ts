@@ -25,7 +25,7 @@ export const blogPosts: BlogPostCard[] = [
       "Jawność wynagrodzeń: ustawy jeszcze nie ma, ale obowiązki już są. Co zrobić, zanim wejdzie w życie?",
     description:
       "Ustawa o jawności wynagrodzeń jeszcze nie obowiązuje, ale część obowiązków już tak. Od czego zacząć: opisy stanowisk, wartościowanie stanowisk, siatki płac.",
-    image: "/images/pay-transparency-before-the-act-enters-into-force.webp",
+    image: "/images/jawnosc-wynagrodzen-pod-lupa.webp",
     date: "18/11/2026",
     author: "Sebastian Kunc i Olga Zabieglik",
     category: "Outsourcing HR, Compliance, Zarządzanie",
@@ -36,7 +36,7 @@ export const blogPosts: BlogPostCard[] = [
       "Dokumentacja procesów Accounts Payable: dlaczego dobra procedura AP jest na wagę złota",
     description:
       "Jak dokumentować procesy Accounts Payable: pisz dla nowicjusza, opisuj wyjątki, pisz zwięźle, uporządkuj dokumenty źródłowe i bądź gotowy na audyt SOX.",
-    image: "/images/accounts-payable-process-documentation.webp",
+    image: "/images/procedury-accounts-payable-na-biurku.webp",
     date: "27/10/2026",
     author: "Joanna Włodarczyk",
     category: "Finanse, Accounts Payable, Dokumentacja procesów",

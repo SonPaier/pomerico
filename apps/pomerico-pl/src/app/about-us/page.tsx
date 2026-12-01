@@ -59,7 +59,7 @@ export default function AboutUsPage() {
                 dangerouslySetInnerHTML={{ __html: aboutUsHero.description }}
               />
               <Image
-                src="/images/pomerico-trusted-partner-badges.svg"
+                src="/images/pomerico-zaufany-partner-od-2015.webp"
                 alt={plHeroTrustImageAlt}
                 width={384}
                 height={60}

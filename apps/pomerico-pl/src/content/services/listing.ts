@@ -11,7 +11,7 @@ export const servicesListingHero = {
     { bold: "Zgodność z przepisami", text: "prawa i regulacjami" },
     { bold: "Długoterminowa skalowalność", text: "i odporność działalności biznesowej" },
   ] satisfies IconListItem[],
-  trustImage: "/images/pomerico-trusted-partner-badges.svg",
+  trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
 };
 
 export const allServiceCards: ServiceCard[] = [

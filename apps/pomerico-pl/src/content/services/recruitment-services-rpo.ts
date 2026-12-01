@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybsze zatrudnienia –", text: "Profilowanie behawioralne, weryfikacja techniczna i Direct Search zapewniają precyzyjną i szybką rekrutację trudno dostępnych specjalistów." },
       { bold: "Pewne efekty –", text: "Kandydaci są w pełni zweryfikowani i wdrożeni, co gwarantuje wysoką efektywność i dopasowanie kulturowe od pierwszego dnia." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-system-integration.png", heading: "Oszczędność czasu i zasobów", description: "Bierzemy na siebie ciężar rekrutacji, dzięki czemu Twój zespół może skupić się na rozwoju biznesu." },

@@ -11,7 +11,7 @@ export const accountsPayableProcessDocumentation = {
     phone: "+48 794 165 506",
     email: "consult@pomerico.com",
   },
-  featuredImage: "/images/accounts-payable-process-documentation.webp",
+  featuredImage: "/images/procedury-accounts-payable-na-biurku.webp",
   featuredImageAlt:
     "Dokumentacja procedury accounts payable na biurku: segregatory, laptop z procedurą AP, checklista i schemat procesu",
   content: `<p>Kiedy przejęłam zespół accounts payable, jedną z pierwszych rzeczy, o które poprosiłam, było pokazanie mi od A do Z, jak działa proces akceptacji faktur. Odpowiedź brzmiała mniej więcej tak: „No, to zależy, kto to robi”.</p>

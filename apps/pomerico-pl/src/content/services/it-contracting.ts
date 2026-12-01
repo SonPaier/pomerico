@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybsza realizacja projektów –", text: "Szybki dostęp do niszowych specjalistów przekłada się na sprawniejsze wdrożenia i płynną realizację projektów IT." },
       { bold: "Bezpieczeństwo i zgodność z przepisami –", text: "Przejmujemy wszystkie obowiązki kadrowe, płacowe i prawne, dzięki czemu Twoje zespoły działają zgodnie z przepisami i koncentrują się na realizacji." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-operations-management.png", heading: "Szybszy dostęp do specjalistów IT wysokiej klasy", description: "Dostarczamy specjalistów w ciągu dni lub tygodni – nie miesięcy – dzięki direct search, własnym kanałom sourcingowym i silnej sieci kontaktów w IT." },

@@ -40,7 +40,7 @@ export const plSiteUrl = "https://pomerico.pl";
 
 export const plBreadcrumbHome = "Strona główna";
 export const plBreadcrumbAria: NonNullable<BreadcrumbsProps["ariaLabel"]> = "Ścieżka nawigacji";
-export const plHeroTrustImageAlt = "Zaufany partner od 2015 roku";
+export const plHeroTrustImageAlt = "Stabilność zespołu, działamy od 2015 roku, zaufany partner biznesowy";
 export const plTrustBadgesAlt = "Zaufany partner od 2015 roku – stabilność, partner biznesowy";
 export const plComparisonNotSureLabel = "Nie wiesz, co wybrać?";
 export const plCardLinkLabel = "Dowiedz się więcej";
@@ -148,7 +148,7 @@ export const plCtaSectionLabels: CTASectionLabels = {
       desc: "Ponad 2500 zrealizowanych projektów, 85% klientów współpracuje z nami długoterminowo.",
     },
   ],
-  badgesAlt: "Zaufany partner od 2015 roku – stabilność zespołu, założona w 2015 roku, partner biznesowy",
+  badgesAlt: "Stabilność zespołu, działamy od 2015 roku, zaufany partner biznesowy",
   form: plCtaFormLabels,
 };
 

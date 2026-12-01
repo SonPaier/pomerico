@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybsze efekty operacyjne –", text: "Dedykowane zespoły i profesjonalne zarządzanie szybko dostarczają gotowe rezultaty – bez opóźnień i wąskich gardeł." },
       { bold: "Przewidywalna jakość –", text: "Uzgodnione KPI są realizowane konsekwentnie, co zapewnia stabilne, przewidywalne i wysokiej jakości wyniki operacyjne." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-operations-management.png", heading: "Optymalizacja kosztów operacyjnych", description: "Dzięki skutecznym rozwiązaniom podatkowym, prawnym i operacyjnym znacząco obniżamy koszty prowadzenia działalności. Współpraca z Pomerico to inwestycja, która się zwraca." },

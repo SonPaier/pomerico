@@ -171,7 +171,7 @@ export const data: ServicePageData = {
       { bold: "Szybki start operacyjny –", text: "Uporządkowane procesy i znajomość lokalnego rynku pozwalają szybko rozpocząć i skalować działalność, bez opóźnień i ryzyk na etapie uruchamiania." },
       { bold: "Zgodność z przepisami i kontrola ryzyka –", text: "Dzięki kompleksowemu wsparciu prawnemu, podatkowemu i operacyjnemu Twoja firma działa w pełni zgodnie z przepisami, minimalizując ryzyko regulacyjne i zapewniając płynność działania." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-shield-compliance-protection.png", heading: "Kompleksowe wsparcie", description: "Obejmujemy wszystkie kluczowe aspekty wejścia na polski rynek." },

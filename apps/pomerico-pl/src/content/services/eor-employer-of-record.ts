@@ -88,7 +88,7 @@ export const data: ServicePageData = {
       { bold: "Szybki onboarding i start pracy –", text: "Dostęp do najlepszych specjalistów w Polsce i Europie przy minimalnym czasie przygotowań i pełnym wsparciu operacyjnym." },
       { bold: "Bezpieczne i zgodne z przepisami działanie –", text: "Przejmujemy wszystkie obowiązki związane z zatrudnieniem, płacami i regulacjami, zapewniając płynną i wolną od ryzyka współpracę." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-person-growth-performance.png", heading: "Zrozumienie Twoich potrzeb rekrutacyjnych", description: "Zbieramy informacje o stanowisku, poziomie doświadczenia, zakresie obowiązków, oczekiwanym wynagrodzeniu i wymogach formalnych. Otrzymujesz jasny obraz terminów i kosztów." },

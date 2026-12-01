@@ -8,7 +8,7 @@ export const caseStudiesListingHero = {
   description:
     "Zobacz, jak Pomerico pomaga firmom z całej Europy budować wydajne zespoły, wchodzić na nowe rynki i zmieniać sposób działania HR. Każde case study pokazuje nasze praktyczne podejście i mierzalne efekty.",
   iconList: [] as { bold?: string; text: string }[],
-  trustImage: "/images/pomerico-trusted-partner-badges.svg",
+  trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
 };
 
 export const allCaseStudyCards: CaseStudyCard[] = [

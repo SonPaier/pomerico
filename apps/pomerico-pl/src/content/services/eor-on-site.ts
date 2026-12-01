@@ -14,7 +14,7 @@ export const data: ServicePageData = {
       { bold: "Szybkie uruchomienie zespołu –", text: "Budujesz i skalujesz zespoły stacjonarne w Polsce bez zakładania oddziału czy spółki." },
       { bold: "Sprawne operacje i zgodność z przepisami –", text: "Bierzemy na siebie wszystkie obowiązki prawne, podatkowe i kadrowe, zapewniając płynną i zgodną z przepisami pracę na miejscu." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-operations-management.png", heading: "Opis roli i wymagań na miejscu", description: "Zbieramy szczegółowe informacje o Twoich potrzebach i wymaganiach. Otrzymujesz jasny plan kosztów, kroków formalnych i harmonogramu onboardingu." },

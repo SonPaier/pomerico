@@ -14,7 +14,7 @@ export const data: IndustryPageData = {
       { bold: "Szybkie uruchamianie zespołów –", text: "budujemy i skalujemy zespoły do projektów logistycznych, fulfillmentu i automatyzacji – bez przestojów operacyjnych." },
       { bold: "Niezawodność i zgodność z przepisami –", text: "zespoły są w pełni przeszkolone, zintegrowane i działają zgodnie ze standardami operacyjnymi, co gwarantuje stabilne i bezpieczne wyniki." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   services: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Outsourcing procesów rekrutacyjnych (RPO)", description: "Rekrutacja specjalistów i menedżerów, w tym trudno dostępnych profili technicznych." },

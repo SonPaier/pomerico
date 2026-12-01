@@ -14,7 +14,7 @@ export const data: IndustryPageData = {
       { bold: "Szybsza realizacja projektów –", text: "błyskawicznie wdrażamy inżynierów, techników i personel operacyjny, aby cele produkcyjne były realizowane bez opóźnień." },
       { bold: "Niezawodność operacyjna –", text: "zespoły są w pełni przeszkolone, zintegrowane i monitorowane, co zapewnia stałą wydajność i zgodność ze standardami branżowymi." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   servicesHeading: "Nasze usługi dla produkcji i przemysłu",
   services: [

@@ -21,7 +21,7 @@ export const data: ServicePageData & {
       { bold: "Szybsze efekty operacyjne –", text: "Zespoły budujemy i wdrażamy w tygodnie, a nie miesiące, zapewniając natychmiastową produktywność i płynną integrację z Twoimi operacjami." },
       { bold: "Przewidywalna jakość –", text: "Stabilne, zmotywowane zespoły z rotacją na poziomie 0–7% gwarantują stałą jakość, efektywność i powodzenie projektów." },
     ],
-    trustImage: "/images/pomerico-trusted-partner-badges.svg",
+    trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Dostęp do najlepszych specjalistów w UE", description: "Polska słynie z wysoko wykwalifikowanych kadr, świetnych uczelni i silnej kultury inżynierskiej. Zespoły nearshore zapewniają wysoką produktywność i jakość na poziomie zachodnich standardów." },

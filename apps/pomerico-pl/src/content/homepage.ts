@@ -142,4 +142,4 @@ export const homepageTestimonials: Testimonial[] = [
 
 // ── Mapa ─────────────────────────────────────────────────
 
-export const mapImage = "/images/pomerico-services-map-europe.png";
+export const mapImage = "/images/pomerico-zasieg-dzialania-mapa.webp";
