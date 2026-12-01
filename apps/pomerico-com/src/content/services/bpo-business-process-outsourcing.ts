@@ -26,11 +26,11 @@ export const data: ServicePageData = {
     heading: "Who is our BPO for?",
     description: "Our BPO solutions are designed for organizations that want to save time, reduce costs, and focus on what truly drives their business growth. We take over operations so your teams can concentrate on strategy, innovation, and scaling.",
     items: [
-      { bold: "Are growing dynamically -", text: "And need scalable operational support (e.g. HR, Finance, IT)." },
-      { bold: "Want to reduce employment costs -", text: "Without compromising service quality." },
-      { bold: "Operate internationally -", text: "And need a trusted local partner in Poland who understands compliance, market specifics, and culture." },
-      { bold: "Have complex processes -", text: "That need automation, standardization, or fresh optimization." },
-      { bold: "Seek a partner, not a vendor -", text: "Someone who understands their goals and takes full responsibility for results." },
+      { bold: "Companies that are growing dynamically -", text: "and need scalable operational support (e.g. HR, Finance, IT)." },
+      { bold: "Companies that want to reduce employment costs -", text: "without compromising service quality." },
+      { bold: "Companies that operate internationally -", text: "and need a trusted local partner in Poland who understands compliance, market specifics, and culture." },
+      { bold: "Companies that have complex processes -", text: "that need automation, standardization, or fresh optimization." },
+      { bold: "Companies that seek a partner, not a vendor -", text: "Someone who understands their goals and takes full responsibility for results." },
     ],
   },
   tagline: {

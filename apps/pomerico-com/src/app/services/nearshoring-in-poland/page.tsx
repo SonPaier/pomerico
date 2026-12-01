@@ -98,14 +98,6 @@ export default function Page() {
                     height={87}
                     className="max-w-[80px] shrink-0"
                   />
-                  <Image
-                    src="/images/clutch-doodle.svg"
-                    alt="We work with companies that"
-                    width={180}
-                    height={87}
-                    className="max-w-[180px]"
-                    unoptimized
-                  />
                 </div>
               </div>
               <div>
