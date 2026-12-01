@@ -90,14 +90,13 @@ export const data: ServicePageData = {
   },
   targetAudience: {
     heading: "Who Is AI Transformation For?",
-    // The "We work with companies that" intro is the handwritten doodle shown under the heading (same as other service pages).
     description: "",
     items: [
-      { bold: "Run finance teams or shared service centres –", text: "AP, AR, record-to-report, controlling and reporting with high volumes." },
-      { bold: "Have busy HR and recruitment teams –", text: "onboarding, HR documentation, recurring employee questions and recruitment administration." },
-      { bold: "Already have AI tools –", text: "but their teams still do most of the daily work the same way as before." },
-      { bold: "Work under rules set by headquarters –", text: "group IT and compliance must approve every new tool and pilot. Because we work within your existing setup, that approval is easier." },
-      { bold: "Want to grow without more manual work –", text: "and would rather free up capacity than hire for repetitive tasks." },
+      { bold: "Companies that run finance teams or shared service centres –", text: "AP, AR, record-to-report, controlling and reporting with high volumes." },
+      { bold: "Companies that have busy HR and recruitment teams –", text: "onboarding, HR documentation, recurring employee questions and recruitment administration." },
+      { bold: "Companies that already have AI tools –", text: "but their teams still do most of the daily work the same way as before." },
+      { bold: "Companies that work under rules set by headquarters –", text: "group IT and compliance must approve every new tool and pilot. Because we work within your existing setup, that approval is easier." },
+      { bold: "Companies that want to grow without more manual work –", text: "and would rather free up capacity than hire for repetitive tasks." },
     ],
   },
   tagline: {
