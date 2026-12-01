@@ -178,6 +178,9 @@ export const plServicePageLabels: ServicePageTemplateLabels = {
   clutchDoodleAlt: "We work with companies that",
 };
 
+/** Polska grafika „Współpracujemy z firmami, które” (zamiast angielskiej clutch-doodle.svg). */
+export const plWeWorkWithDoodleAlt = "Współpracujemy z firmami, które";
+
 export const plIndustryPageLabels: IndustryPageTemplateLabels = {
   ...plPageTemplateCommonLabels,
   breadcrumbIndustries: "Branże",
