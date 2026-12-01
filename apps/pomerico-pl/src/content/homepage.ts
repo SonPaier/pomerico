@@ -125,7 +125,7 @@ export const homepageTestimonials: Testimonial[] = [
   },
   {
     quote:
-      "Pomerico wyróżnia się niezawodnością i efektywnością. Ich skuteczność w obszarze HR, marketingu i innych strategicznych obszarach zasługuje na uznanie. To najlepsza firma, z jaką miałem przyjemność współpracować w tej branży.",
+      "Pomerico wyróżnia się niezawodnością i efektywnością. Ich skuteczność w HR, marketingu i innych obszarach strategicznych zasługuje na uznanie. To najlepsza firma, z jaką miałem przyjemność współpracować w tej branży.",
     author: "Mikołaj Piec",
     role: "Właściciel",
     company: "Mera Automatic",

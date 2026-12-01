@@ -47,7 +47,7 @@ export const managementTeam: TeamMember[] = [
   {
     name: "Igor Nalepka",
     role: "Tech Lead",
-    bio: "Tech Lead i FullStack Developer z doświadczeniem w projektowaniu, tworzeniu i utrzymaniu nowoczesnych systemów oprogramowania. Specjalizuje się w architekturze oprogramowania, rozwoju produktów IT i strategii technologicznej, łącząc praktyczną wiedzę inżynierską z umiejętnością realizacji projektów. Odpowiada za techniczny rozwój produktów, jakość oprogramowania oraz koordynację prac frontendowych i backendowych. Ściśle współpracuje z Project Managerami i interesariuszami biznesowymi, przekładając wymagania na skalowalne i niezawodne rozwiązania – zwłaszcza w obszarze nowoczesnych platform CRM i sprzedażowych. Aktywnie wykorzystuje narzędzia AI w procesie wytwarzania oprogramowania, aby zwiększać efektywność i jakość dostarczanych rozwiązań.",
+    bio: "Tech Lead i Full-stack Developer z doświadczeniem w projektowaniu, tworzeniu i utrzymaniu nowoczesnych systemów oprogramowania. Specjalizuje się w architekturze oprogramowania, rozwoju produktów IT i strategii technologicznej, łącząc praktyczną wiedzę inżynierską z umiejętnością realizacji projektów. Odpowiada za techniczny rozwój produktów, jakość oprogramowania oraz koordynację prac frontendowych i backendowych. Ściśle współpracuje z Project Managerami i interesariuszami biznesowymi, przekładając wymagania na skalowalne i niezawodne rozwiązania – zwłaszcza w obszarze nowoczesnych platform CRM i sprzedażowych. Aktywnie wykorzystuje narzędzia AI w procesie wytwarzania oprogramowania, aby zwiększać efektywność i jakość dostarczanych rozwiązań.",
     image: "/images/igor-nalepka.webp",
   },
   {

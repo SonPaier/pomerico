@@ -1,6 +1,6 @@
 export const accountsPayableOnboardingMistakes = {
   title:
-    "Onboarding w Accounts Payable: 7 błędów, których warto unikać w pierwszych tygodniach nowej osoby w zespole",
+    "Onboarding w Accounts Payable: 7 błędów, których warto unikać w pierwszych tygodniach pracy nowej osoby w zespole",
   preheading: "Accounts Payable Manager w Pomerico",
   date: "21/10/2026",
   author: {

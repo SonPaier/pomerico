@@ -71,7 +71,7 @@ export default function GDPRPage() {
 
           <ol>
             <li>
-              Administratorem Państwa danych osobowych (dalej: Dane Osobowe) jest <strong>Pomerico Group Sp. z o. o.</strong> z siedzibą w Gdańsku (80-755), przy ul. Szafarnia 11/F8, wpisana do Krajowego Rejestru Sądowego pod numerem 0000586439, NIP: 5842745186.
+              Administratorem Państwa danych osobowych (dalej: Dane Osobowe) jest <strong>Pomerico Group Sp. z o.o.</strong> z siedzibą w Gdańsku (80-755), przy ul. Szafarnia 11/F8, wpisana do Krajowego Rejestru Sądowego pod numerem 0000586439, NIP: 5842745186.
             </li>
             <li>
               W sprawach związanych z przetwarzaniem Danych Osobowych przez naszą spółkę prosimy o kontakt drogą elektroniczną. Nasz adres e-mail: <a href="mailto:office@pomerico.com">office@pomerico.com</a>
@@ -137,8 +137,8 @@ export default function GDPRPage() {
           <h2>Klauzula informacyjna – REKRUTACJA</h2>
 
           <ol>
-            <li>Aplikując do <strong>Pomerico Group Sp. z o. o.</strong>, przekazują nam Państwo swoje dane osobowe, w związku z czym stajemy się ich administratorem.</li>
-            <li>Kontakt z nami: Pomerico Group Sp. z o. o. z siedzibą w Gdańsku (80-755), przy ul. Szafarnia 11/F8, wpisana do Krajowego Rejestru Sądowego pod numerem 0000586439, adres e-mail: <a href="mailto:recruitment@pomerico.com">recruitment@pomerico.com</a></li>
+            <li>Aplikując do <strong>Pomerico Group Sp. z o.o.</strong>, przekazują nam Państwo swoje dane osobowe, w związku z czym stajemy się ich administratorem.</li>
+            <li>Kontakt z nami: Pomerico Group Sp. z o.o. z siedzibą w Gdańsku (80-755), przy ul. Szafarnia 11/F8, wpisana do Krajowego Rejestru Sądowego pod numerem 0000586439, adres e-mail: <a href="mailto:recruitment@pomerico.com">recruitment@pomerico.com</a></li>
             <li>Jako agencja zatrudnienia przetwarzamy Państwa dane osobowe w celu prowadzenia rekrutacji na rzecz naszych Klientów – Państwa potencjalnych pracodawców – lub na potrzeby rekrutacji wewnętrznych.</li>
             <li>Podstawą prawną przetwarzania Państwa danych przez nas i naszych Klientów jest art. 22<sup>1</sup> § 1 Kodeksu pracy, a w zakresie wykraczającym poza ten przepis – dobrowolnie wyrażona przez Państwa zgoda.</li>
             <li>Państwa dane osobowe będą przetwarzane wyłącznie w celu przeprowadzenia przez nas procesu rekrutacji na stanowisko, na które Państwo aplikowali.</li>

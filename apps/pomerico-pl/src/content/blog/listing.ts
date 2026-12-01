@@ -44,7 +44,7 @@ export const blogPosts: BlogPostCard[] = [
   {
     slug: "accounts-payable-onboarding-mistakes",
     title:
-      "Onboarding w Accounts Payable: 7 błędów, których warto unikać w pierwszych tygodniach nowej osoby w zespole",
+      "Onboarding w Accounts Payable: 7 błędów, których warto unikać w pierwszych tygodniach pracy nowej osoby w zespole",
     description:
       "7 najczęstszych błędów w onboardingu w Accounts Payable – i co działa zamiast nich: mentor, plan dzień po dniu, checklista dostępów i cotygodniowe rozmowy.",
     image: "/images/accounts-payable-onboarding-mistakes.webp",

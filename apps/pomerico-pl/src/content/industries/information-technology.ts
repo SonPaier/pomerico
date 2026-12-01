@@ -4,11 +4,11 @@ export const data: IndustryPageData = {
   slug: "information-technology",
   title: "Technologie informatyczne",
   metaDescription:
-    "Pomerico dostarcza ekspertów i dedykowane zespoły IT w modelu body leasing, RPO i outsourcingu – rozwiązania dopasowane do potrzeb firm globalnych.",
+    "Pomerico dostarcza ekspertów i dedykowane zespoły IT w modelach body leasingu, RPO i outsourcingu – rozwiązania dopasowane do potrzeb firm globalnych.",
   hero: {
     heading: "Outsourcing IT",
     description:
-      "<p><strong>Pomerico dostarcza ekspertów i dedykowane zespoły IT w modelu body leasing, RPO i outsourcingu – z rozwiązaniami dopasowanymi do potrzeb firm działających globalnie.</strong></p><p>Specjalizujemy się w Big Data, AI, DevOps, wsparciu IT i tworzeniu oprogramowania. Pomagamy firmom szybko skalować projekty, uzupełniać luki kompetencyjne i skracać czas realizacji. Nasze zespoły mają nie tylko wysokie kompetencje techniczne, ale też w pełni integrują się z Twoimi procesami, co zapewnia płynną współpracę i realny wpływ na wyniki.</p><p>Niezależnie od tego, czy potrzebujesz w pełni dedykowanego zespołu, specjalistów na żądanie, czy rozwiązania hybrydowego, Pomerico zapewnia szybkość, niezawodność i doskonałość operacyjną – a Twoja organizacja może skupić się na inicjatywach strategicznych i innowacjach.</p>",
+      "<p><strong>Pomerico dostarcza ekspertów i dedykowane zespoły IT w modelach body leasingu, RPO i outsourcingu – z rozwiązaniami dopasowanymi do potrzeb firm działających globalnie.</strong></p><p>Specjalizujemy się w Big Data, AI, DevOps, wsparciu IT i tworzeniu oprogramowania. Pomagamy firmom szybko skalować projekty, uzupełniać luki kompetencyjne i skracać czas realizacji. Nasze zespoły mają nie tylko wysokie kompetencje techniczne, ale też w pełni integrują się z Twoimi procesami, co zapewnia płynną współpracę i realny wpływ na wyniki.</p><p>Niezależnie od tego, czy potrzebujesz w pełni dedykowanego zespołu, specjalistów na żądanie, czy rozwiązania hybrydowego, Pomerico zapewnia szybkość, niezawodność i doskonałość operacyjną – a Twoja organizacja może skupić się na inicjatywach strategicznych i innowacjach.</p>",
     iconList: [
       { bold: "Elastyczne skalowanie zespołów IT –", text: "szybko wdrażaj specjalistów IT zgodnie z potrzebami projektu, bez opóźnień związanych z rekrutacją wewnętrzną." },
       { bold: "Szybsza realizacja projektów –", text: "skróć time-to-market dzięki ekspertom w Big Data, AI, DevOps i tworzeniu oprogramowania." },
