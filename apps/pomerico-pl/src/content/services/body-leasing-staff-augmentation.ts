@@ -35,7 +35,7 @@ export const data: ServicePageData = {
       { bold: "Globalnych firm rozwijających się w Polsce lub regionie CEE –", text: "Staff augmentation pozwala zatrudniać polskich ekspertów bez zakładania lokalnej spółki – w oparciu o naszą infrastrukturę prawną i kadrową." },
       { bold: "Startupów i scale-upów w fazie szybkiego wzrostu –", text: "Gdy zespół musi rosnąć wraz z roadmapą produktu, pipeline’em sprzedażowym lub potrzebami operacyjnymi – od razu i elastycznie." },
       { bold: "Organizacji zmagających się z wysoką rotacją lub trudnościami rekrutacyjnymi –", text: "Pomerico zapewnia stabilne zespoły z roczną rotacją na poziomie 0–7%, co gwarantuje ciągłość wiedzy i przewidywalną realizację." },
-      { bold: "Firm, które chcą obniżyć koszty bez utraty jakości –", text: "Otrzymujesz specjalistów najwyższej klasy w konkurencyjnych stawkach – bez długoterminowych umów, kosztów płacowych i obciążeń prawnych." },
+      { bold: "Firm, które chcą obniżyć koszty bez utraty jakości –", text: "Otrzymujesz specjalistów najwyższej klasy po konkurencyjnych stawkach – bez długoterminowych umów, kosztów płacowych i obciążeń prawnych." },
     ],
   },
   tagline: {

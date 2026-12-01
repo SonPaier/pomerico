@@ -6,7 +6,7 @@ export const data: CaseStudyPageData = {
   slug: "comprehensive-hr-transformation-driving-growth",
   title: "Transformacja HR w Datumo: kompleksowy projekt strategiczny",
   metaDescription:
-    "Jak Pomerico przeprowadziło dla Datumo ponad 17-etapową transformację HR: systemy rekrutacji, employer branding, struktura organizacyjna i wskaźniki HR.",
+    "Jak Pomerico przeprowadziło dla Datumo transformację HR obejmującą ponad 17 etapów: systemy rekrutacji, employer branding, struktura organizacyjna i wskaźniki HR.",
   industry: "Technologie",
   client: "Datumo",
   image: "/images/datumo-case-study-logo.jpg",

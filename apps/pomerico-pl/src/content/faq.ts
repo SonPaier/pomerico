@@ -94,7 +94,7 @@ const moreFaqItems: FAQItem[] = [
   {
     question: "Czy mogę zacząć od jednego specjalisty i rozbudować zespół później?",
     answer:
-      "Oczywiście. Wielu naszych klientów zaczyna od jednego stanowiska lub jednej funkcji, a następnie stopniowo rozbudowuje większe zespoły. Nasze modele są w pełni skalowalne.",
+      "Oczywiście. Wielu naszych klientów zaczyna od jednego stanowiska lub jednej funkcji, a następnie stopniowo rozbudowuje zespół. Nasze modele są w pełni skalowalne.",
   },
   {
     question: "Jakie błędy najczęściej popełnia się przy outsourcingu?",

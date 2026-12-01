@@ -313,7 +313,7 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     "Organizacje outsourcujące całe działy: HR, finanse, IT, back office, marketing.",
     "Firmy potrzebujące rzetelnych specjalistów finansowych zintegrowanych z istniejącymi procesami, z pełną zgodnością z przepisami.",
     "Rozwijające się firmy, które potrzebują strategicznego wsparcia HR – od rekrutacji po retencję i rozwój organizacji.",
-    "Zespoły, które szybko potrzebują konkretnych specjalistów – IT, finanse, HR, operacje – na krótko lub długoterminowo.",
+    "Zespoły, które szybko potrzebują konkretnych specjalistów – IT, finanse, HR, operacje – krótko- lub długoterminowo.",
     "Firmy, które chcą zatrudniać na stałe i szukają partnera do rekrutacji end-to-end.",
     "Firmy wykorzystujące wykwalifikowane kadry w Polsce i lokalizację w UE do efektywnego kosztowo budowania zespołów zdalnych.",
     "Zagraniczne firmy uruchamiające działalność w Polsce – od założenia spółki po zatrudnienie pierwszego lokalnego zespołu.",

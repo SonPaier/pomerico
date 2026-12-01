@@ -51,9 +51,9 @@ export const data: CaseStudyPageData = {
 <p>Klient zatrudnił kandydata, który spełniał wszystkie wymagania stanowiska.</p>
 <p>Nowy <b>Service Network Manager</b> szybko zaaklimatyzował się w organizacji, od pierwszych dni skutecznie zarządzając i inicjując usprawnienia procesów.</p>
 <p>Po około <b>sześciu miesiącach</b>, zgodnie z planem sukcesji, oficjalnie objął stanowisko <b>Service Directora</b>.</p>
-<p>Dzięki tak zaplanowanemu przejściu <b>Apex Thermo King</b> przeprowadził płynną zmianę na stanowisku lidera bez żadnych zakłóceń w działalności serwisowej.</p>
+<p>Dzięki tak zaplanowanemu przejściu <b>Apex Thermo King</b> przeprowadziła płynną zmianę na stanowisku lidera bez żadnych zakłóceń w działalności serwisowej.</p>
 <p>Zatrudniając właściwą osobę, firma zyskała doświadczonego lidera, który od razu podniósł jakość serwisu i efektywność operacyjną w całej sieci.</p>
-<p>Co ważne, rekrutacja przebiegła sprawnie i dyskretnie – od uruchomienia do akceptacji oferty przez kandydata minęło niewiele czasu – dzięki czemu Apex Thermo King szybko obsadził to strategiczne stanowisko.</p>
+<p>Co ważne, rekrutacja przebiegła sprawnie i dyskretnie – od uruchomienia do akceptacji oferty przez kandydata minęło niewiele czasu – dzięki czemu Apex Thermo King szybko obsadziła to strategiczne stanowisko.</p>
 <p><b>Wnioski</b></p>
 <ul>
 <li><b>Skuteczność spersonalizowanego podejścia:</b> starannie zaplanowana strategia rekrutacyjna, łącząca <b>direct search</b> z <b>wielowymiarową oceną kandydatów</b>, pozwoliła skutecznie obsadzić wysoko wyspecjalizowane stanowisko kierownicze.</li>

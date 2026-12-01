@@ -47,7 +47,7 @@ export const data: CaseStudyPageData = {
 <ul>
 <li>posiadał wymagane uprawnienia i doświadczenie branżowe,</li>
 <li>mógł rozpocząć pracę <b>dokładnie wtedy, gdy klient tego potrzebował</b>,</li>
-<li>miał doświadczenie <b>zarówno w projektach przemysłowych, jak i publicznych</b> (np. rozbudowy szpitali, instalacje w fabrykach),</li>
+<li>miał doświadczenie <b>zarówno w projektach przemysłowych, jak i publicznych</b> (np. rozbudowy szpitali, instalacje w fabrykach).</li>
 </ul>
 <p>W pełni rozumiał ograniczony w czasie i kontraktowy charakter roli, co było kluczowe dla powodzenia projektu.</p>
 <p><strong>Najważniejsze wnioski:</strong></p>
