@@ -160,7 +160,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Do you support tax and legal matters?",
-    answer: "We manage accounting, controlling, financial reporting, receivables, and audit preparation. Many of our international clients rely on us to fully replace or enhance their finance departments - ensuring stability, compliance, and efficiency."
+    answer: "Yes. Our legal and tax advisory covers employment contracts and labour law compliance, GDPR, payroll taxes and ZUS, tax optimisation for employees and contractors, and entity setup in Poland. Learn more in <a href=\"/services/business-consulting-tax-law\">Business Consulting, Tax & Law</a>."
   },
   {
     question: "Do you automate finance processes?",

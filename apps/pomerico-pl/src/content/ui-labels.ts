@@ -174,8 +174,6 @@ export const plServicePageLabels: ServicePageTemplateLabels = {
   breadcrumbServices: "Usługi",
   targetAudiencePreheading: "POMERICO GROUP",
   clutchBadgeAlt: "Zweryfikowany partner Clutch – Top HR Outsourcing Company, Polska 2023",
-  // Na pomerico.pl bez grafiki „We work with companies that” (decyzja z 1.12.2026).
-  clutchDoodleAlt: null,
 };
 
 export const plIndustryPageLabels: IndustryPageTemplateLabels = {

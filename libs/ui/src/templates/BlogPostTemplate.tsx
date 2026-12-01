@@ -128,7 +128,7 @@ export function BlogPostTemplate({
       name: l.publisherName,
       logo: {
         "@type": "ImageObject",
-        url: `${siteUrl}/images/pomerico-group-logo.png`,
+        url: `${siteUrl}/images/pomerico-group-logo-brand-colors.png`,
       },
     },
     mainEntityOfPage: {

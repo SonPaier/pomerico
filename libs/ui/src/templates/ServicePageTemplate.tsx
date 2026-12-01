@@ -21,8 +21,6 @@ export interface ServicePageTemplateLabels extends PageTemplateCommonLabels {
   /** Small red label above the target-audience heading */
   targetAudiencePreheading: string;
   clutchBadgeAlt: string;
-  /** Alt of the "We work with companies that" doodle; null hides the doodle (used by pomerico.pl). */
-  clutchDoodleAlt: string | null;
 }
 
 export const SERVICE_PAGE_TEMPLATE_LABELS_EN: ServicePageTemplateLabels = {
@@ -30,7 +28,6 @@ export const SERVICE_PAGE_TEMPLATE_LABELS_EN: ServicePageTemplateLabels = {
   breadcrumbServices: "Services",
   targetAudiencePreheading: "POMERICO GROUP",
   clutchBadgeAlt: "Clutch verified partner – Top HR Outsourcing Company, Poland 2023",
-  clutchDoodleAlt: "We work with companies that",
 };
 
 function TargetAudienceSection({
@@ -44,7 +41,7 @@ function TargetAudienceSection({
   description: string;
   items?: { bold?: string; text: string }[];
   clutchBadge: string;
-  labels: Pick<ServicePageTemplateLabels, "targetAudiencePreheading" | "clutchBadgeAlt" | "clutchDoodleAlt">;
+  labels: Pick<ServicePageTemplateLabels, "targetAudiencePreheading" | "clutchBadgeAlt">;
 }) {
   return (
     <section className="py-20">
@@ -69,16 +66,6 @@ function TargetAudienceSection({
                 height={87}
                 className="max-w-[80px] shrink-0"
               />
-              {labels.clutchDoodleAlt !== null && (
-                <Image
-                  src="/images/clutch-doodle.svg"
-                  alt={labels.clutchDoodleAlt}
-                  width={180}
-                  height={87}
-                  className="max-w-[180px]"
-                  unoptimized
-                />
-              )}
             </div>
           </div>
           <div>
@@ -173,7 +160,7 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
 
       {/* Tagline + Testimonial — split view when both exist */}
       {data.tagline && data.testimonials && data.testimonials.length > 0 ? (
-        <section className="bg-primary-blue py-20 text-white">
+        <section className="bg-primary-blue py-14 text-white">
           <div className="mx-auto max-w-7xl px-6">
             <div className="grid items-center gap-12 lg:grid-cols-2">
               <div>
@@ -192,10 +179,11 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
                 )}
               </div>
               <div className="rounded-lg bg-white p-8">
-                <div className="mb-4 text-4xl font-bold text-primary-red">&ldquo;&rdquo;</div>
+                <div aria-hidden="true" className="mb-2 font-heading text-5xl font-bold leading-none text-primary-red">&ldquo;</div>
                 <p className="text-sm italic leading-relaxed text-dark/70">
                   {data.testimonials[0].quote}
                 </p>
+                <div aria-hidden="true" className="mt-2 text-right font-heading text-5xl font-bold leading-none text-primary-red">&rdquo;</div>
                 <div className="mt-6 border-t border-dark/10 pt-4">
                   <p className="font-heading text-sm font-bold text-primary-red">
                     {data.testimonials[0].author}

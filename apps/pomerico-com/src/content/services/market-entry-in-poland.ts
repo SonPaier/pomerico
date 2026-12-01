@@ -183,12 +183,12 @@ export const data: ServicePageData = {
     heading: "Who is our Market Entry in Poland for?",
     description: "Our Market Entry in Poland service is designed for international organizations that want to start operating in Poland quickly, compliantly, and without unnecessary complexity. We provide a complete solution - from legal, tax, and HR setup to operational and administrative support - so you can focus on building your business, not bureaucracy.",
     items: [
-      { bold: "Plan to expand to Poland -", text: "And need a local partner to handle legal, tax, and HR compliance." },
-      { bold: "Are opening a greenfield site -", text: "A new factory, warehouse or operations centre in Poland that needs a full team recruited, employed and onboarded before go-live." },
-      { bold: "Want to test the Polish market -", text: "Before establishing a legal entity." },
-      { bold: "Seek to hire and manage local talent -", text: "(Marketing, finance, IT, operations) Without opening a company in Poland." },
-      { bold: "Value flexibility and cost efficiency -", text: "While maintaining full control and transparency of their operations." },
-      { bold: "Look for a partner, not just a provider -", text: "Someone who understands their goals, acts locally, and delivers measurable results." },
+      { bold: "Companies that plan to expand to Poland -", text: "and need a local partner to handle legal, tax, and HR compliance." },
+      { bold: "Companies that are opening a greenfield site -", text: "A new factory, warehouse or operations centre in Poland that needs a full team recruited, employed and onboarded before go-live." },
+      { bold: "Companies that want to test the Polish market -", text: "before establishing a legal entity." },
+      { bold: "Companies that seek to hire and manage local talent -", text: "(marketing, finance, IT, operations) without opening a company in Poland." },
+      { bold: "Companies that value flexibility and cost efficiency -", text: "while maintaining full control and transparency of their operations." },
+      { bold: "Companies that look for a partner, not just a provider -", text: "Someone who understands their goals, acts locally, and delivers measurable results." },
     ],
   },
   tagline: {

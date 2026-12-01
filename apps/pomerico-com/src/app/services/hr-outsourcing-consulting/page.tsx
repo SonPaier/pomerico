@@ -90,14 +90,6 @@ export default function Page() {
                     height={87}
                     className="max-w-[80px] shrink-0"
                   />
-                  <Image
-                    src="/images/clutch-doodle.svg"
-                    alt="We work with companies that"
-                    width={180}
-                    height={87}
-                    className="max-w-[180px]"
-                    unoptimized
-                  />
                 </div>
               </div>
               <div>
@@ -113,7 +105,7 @@ export default function Page() {
 
       {/* Tagline + Testimonial — split view */}
       {data.tagline && testimonial && (
-        <section className="bg-primary-blue py-20 text-white">
+        <section className="bg-primary-blue py-14 text-white">
           <div className="mx-auto max-w-7xl px-6">
             <div className="grid items-center gap-12 lg:grid-cols-2">
               {/* Left — tagline */}
@@ -134,10 +126,11 @@ export default function Page() {
               </div>
               {/* Right — testimonial */}
               <div className="rounded-lg bg-white p-8">
-                <div className="mb-4 text-4xl font-bold text-primary-red">&ldquo;&rdquo;</div>
+                <div aria-hidden="true" className="mb-2 font-heading text-5xl font-bold leading-none text-primary-red">&ldquo;</div>
                 <p className="text-sm italic leading-relaxed text-dark/70">
                   {testimonial.quote}
                 </p>
+                <div aria-hidden="true" className="mt-2 text-right font-heading text-5xl font-bold leading-none text-primary-red">&rdquo;</div>
                 <div className="mt-6 border-t border-dark/10 pt-4">
                   <p className="font-heading text-sm font-bold text-primary-red">
                     {testimonial.author}

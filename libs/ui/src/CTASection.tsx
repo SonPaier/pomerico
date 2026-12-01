@@ -17,7 +17,7 @@ export const CTA_SECTION_LABELS_EN: CTASectionLabels = {
   points: [
     { title: "We act as your internal team", desc: "We are not an agency. We take full responsibility for people and processes." },
     { title: "Scale when you need it", desc: "Hire faster, more flexibly, and without long-term commitments." },
-    { title: "Efficiency proven by numbers", desc: "2 500+ projects delivered, 85% of clients in long-term cooperation." },
+    { title: "Efficiency proven by numbers", desc: "2,500+ projects delivered, 85% of clients in long-term cooperation." },
   ],
   badgesAlt: "Trusted partner since 2015 – Team Stability, Founded in 2015, Business Partner",
 };
