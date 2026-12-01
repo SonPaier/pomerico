@@ -70,7 +70,7 @@ export const data: ServicePageData & {
   testimonials: [
     {
       quote: "Niejednokrotnie wykazali się lojalnością i realizowali zadania ponad nasze oczekiwania, podejmując decyzje korzystne dla pracodawcy, a niekoniecznie we własnym interesie. Zanim zaczęliśmy współpracę z Pomerico, współpracowaliśmy z wieloma innymi agencjami. Na podstawie naszych doświadczeń mogę z pełnym przekonaniem potwierdzić, że to najbardziej rzetelna, skuteczna i godna zaufania firma.",
-      author: "Michał Karopowicz",
+      author: "Michał Karpowicz",
       role: "COO",
       company: "Babord VAP",
     },

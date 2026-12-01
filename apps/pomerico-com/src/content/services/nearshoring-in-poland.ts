@@ -70,7 +70,7 @@ export const data: ServicePageData & {
   testimonials: [
     {
       quote: "They demonstrated loyalty on more than one occasion and carried out tasks exceeding our expectations, making decisions that were appropriate for the employer, not necessarily in their own interest. Before we started working with Pomerico, we had collaborated with many other agencies. I can confidently confirm, based on our experience, that this is the most reliable, effective, and trustworthy company.",
-      author: "Micha\u0142 Karopowicz",
+      author: "Micha\u0142 Karpowicz",
       role: "COO",
       company: "Babord VAP",
     },
