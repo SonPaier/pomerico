@@ -22,7 +22,6 @@ import {
   plCtaSectionLabels,
   plHeroTrustImageAlt,
   plServicePageLabels,
-  plWeWorkWithDoodleAlt,
   plSiteUrl,
 } from "@/content/ui-labels";
 import { submitContactForm } from "@/app/actions/contact";
@@ -101,14 +100,6 @@ export default function Page() {
                     width={80}
                     height={87}
                     className="max-w-[80px] shrink-0"
-                  />
-                  <Image
-                    src="/images/wspolpracujemy-z-firmami.webp"
-                    alt={plWeWorkWithDoodleAlt}
-                    width={180}
-                    height={87}
-                    sizes="180px"
-                    className="max-w-[180px]"
                   />
                 </div>
               </div>

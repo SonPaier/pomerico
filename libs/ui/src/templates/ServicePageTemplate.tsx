@@ -21,7 +21,8 @@ export interface ServicePageTemplateLabels extends PageTemplateCommonLabels {
   /** Small red label above the target-audience heading */
   targetAudiencePreheading: string;
   clutchBadgeAlt: string;
-  clutchDoodleAlt: string;
+  /** Alt of the "We work with companies that" doodle; null hides the doodle (used by pomerico.pl). */
+  clutchDoodleAlt: string | null;
 }
 
 export const SERVICE_PAGE_TEMPLATE_LABELS_EN: ServicePageTemplateLabels = {
@@ -68,14 +69,16 @@ function TargetAudienceSection({
                 height={87}
                 className="max-w-[80px] shrink-0"
               />
-              <Image
-                src="/images/clutch-doodle.svg"
-                alt={labels.clutchDoodleAlt}
-                width={180}
-                height={87}
-                className="max-w-[180px]"
-                unoptimized
-              />
+              {labels.clutchDoodleAlt !== null && (
+                <Image
+                  src="/images/clutch-doodle.svg"
+                  alt={labels.clutchDoodleAlt}
+                  width={180}
+                  height={87}
+                  className="max-w-[180px]"
+                  unoptimized
+                />
+              )}
             </div>
           </div>
           <div>
