@@ -26,7 +26,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     industry: "Technologie",
     industries: ["information-technology"],
     summary:
-      "Pomerico przeprowadziło dla Datumo ponad 17-etapową transformację HR obejmującą systemy rekrutacji, employer branding, projektowanie struktury organizacyjnej i wskaźniki efektywności.",
+      "Pomerico przeprowadziło dla Datumo transformację HR obejmującą ponad 17 etapów: systemy rekrutacji, employer branding, projektowanie struktury organizacyjnej i wskaźniki efektywności.",
     image: "/images/datumo-case-study-logo.jpg",
   },
   {

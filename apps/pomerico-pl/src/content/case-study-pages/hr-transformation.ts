@@ -56,7 +56,7 @@ export const data: CaseStudyPageData = {
 <ul>
 <li>Opracowanie <b>matryc kompetencji</b> dla kluczowych stanowisk (L2).</li>
 <li>Zdefiniowanie profili idealnych kandydatów.</li>
-<li>Wdrożenie <b>KPI efektywności rekrutacji</b> (np. koszt zatrudnienia, ROI rekrutacji).</li>
+<li>Wdrożenie <b>KPI efektywności rekrutacji</b> (np. koszt rekrutacji na jedną zatrudnioną osobę, ROI rekrutacji).</li>
 <li>Zaprojektowanie <b>ścieżek kariery</b> i planów rozwoju dla pracowników L2.</li>
 </ul>
 <p><b>Narzędzia i procesy</b></p>

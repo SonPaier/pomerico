@@ -25,7 +25,7 @@ export const data: ServicePageData = {
   services: {
     heading: "Usługi outsourcingu finansów w Polsce",
     cards: [
-      { icon: "/images/icon-checklist-task-management.png", heading: "AP / AR / RTR", description: "Accounts Payable w ramach procesu Procure-to-Pay (PTP / P2P), Accounts Receivable w ramach Order-to-Cash (OTC / O2C) oraz Record-to-Report (RTR / R2R). Obejmuje faktury, uzgodnienia, przebiegi płatności, windykację, rozliczenia wewnątrzgrupowe i zamknięcia okresów." },
+      { icon: "/images/icon-checklist-task-management.png", heading: "AP / AR / RTR", description: "Accounts Payable w ramach procesu Procure-to-Pay (PTP / P2P), Accounts Receivable w ramach Order-to-Cash (OTC / O2C) oraz Record-to-Report (RTR / R2R). Obejmuje faktury, uzgodnienia, realizację płatności zbiorczych, windykację, księgowanie transakcji wewnątrzgrupowych i zamknięcia okresów." },
       { icon: "/images/icon-gears-system-integration.png", heading: "Migracje SAP i przenoszenie procesów do SSC", description: "Wsparcie migracji SAP FI/CO i S/4HANA, transfer wiedzy, przejęcie procesów i organizacja pracy po migracji. Doświadczenie obejmuje harmonizację AP/RTR po fuzjach oraz testowanie przepływów w Coupa, Ariba i OCR." },
       { icon: "/images/icon-chart-growth-scalability.png", heading: "Controlling i IFRS", description: "Budżetowanie, prognozowanie, analiza odchyleń, modele alokacji kosztów oraz raportowanie zgodnie z MSSF (IFRS) i lokalnymi standardami rachunkowości." },
       { icon: "/images/icon-workflow-process-automation.png", heading: "AI i automatyzacja finansów", description: "Wsparcie usprawnień w finansach i controllingu z wykorzystaniem AI, Pythona, SQL, RPA, Power Query, VBA, R i Power BI." },

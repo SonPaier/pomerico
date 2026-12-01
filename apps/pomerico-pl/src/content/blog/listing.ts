@@ -13,7 +13,7 @@ export const blogPosts: BlogPostCard[] = [
     title:
       "AI Act w HR i rekrutacji: co już wolno, a czego nie",
     description:
-      "AI Act w HR: rozpoznawanie emocji jest już zakazane, selekcja CV od 2 grudnia 2027 r. staje się systemem wysokiego ryzyka, a RODO obowiązuje już dziś. Od czego zacząć.",
+      "AI Act w HR: rozpoznawanie emocji w miejscu pracy jest już co do zasady zakazane, od 2 grudnia 2027 r. mają obowiązywać wymogi dla systemów AI wysokiego ryzyka stosowanych m.in. do selekcji CV, a RODO obowiązuje już dziś. Od czego zacząć.",
     image: "/images/ai-act-in-hr-and-recruitment-featured.webp",
     date: "23/11/2026",
     author: "Sebastian Kunc i Olga Zabieglik",

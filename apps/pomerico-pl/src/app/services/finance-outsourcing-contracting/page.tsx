@@ -7,7 +7,7 @@ import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
 import { plServicePageLabels, plSiteUrl } from "@/content/ui-labels";
 
-const metaTitle = "Outsourcing finansów w Polsce – AP/AR | Pomerico";
+const metaTitle = "Outsourcing finansów w Polsce – AP/AR i controlling | Pomerico";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },

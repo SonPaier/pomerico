@@ -3,7 +3,7 @@ import type { FAQItem } from "@pomerico/content";
 export const faqHero = {
   heading: "Najczęściej zadawane pytania o outsourcing w Polsce",
   description:
-    "Outsourcing, czyli Business Process Outsourcing (BPO), polega na przekazaniu wybranych procesów biznesowych do Pomerico – to my bierzemy pełną odpowiedzialność za ich realizację. Możesz powierzyć nam HR, płace, finanse, wsparcie IT, administrację, a nawet operacje sprzedażowe. Nasi klienci zyskują gotowe do działania zespoły i procesy bez konieczności budowania wewnętrznych działów.",
+    "Outsourcing procesów biznesowych (BPO) polega na przekazaniu wybranych procesów biznesowych do Pomerico – to my bierzemy pełną odpowiedzialność za ich realizację. Możesz powierzyć nam HR, płace, finanse, wsparcie IT, administrację, a nawet operacje sprzedażowe. Nasi klienci zyskują gotowe do działania zespoły i procesy bez konieczności budowania wewnętrznych działów.",
 };
 
 // Pierwsze 7 pytań z FAQ pomerico.com (pokazywane na stronie głównej).
