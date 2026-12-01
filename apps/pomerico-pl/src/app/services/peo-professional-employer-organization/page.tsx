@@ -104,18 +104,14 @@ export default function Page() {
                     __html: data.targetAudience.description,
                   }}
                 />
-                <div className="mt-8 flex items-center gap-4 rounded-lg border border-dark/5 bg-gray-bg/50 px-4 py-3 max-w-sm">
+                <div className="mt-8 flex items-center justify-between max-w-sm">
                   <Image
                     src={clutchBadge}
-                    alt="Zweryfikowany partner Clutch"
+                    alt={plServicePageLabels.clutchBadgeAlt}
                     width={80}
                     height={87}
-                    className="max-w-[80px]"
+                    className="max-w-[80px] shrink-0"
                   />
-                  <div>
-                    <p className="font-ui text-xs font-semibold text-dark/60">Top HR Outsourcing Company</p>
-                    <p className="font-ui text-xs text-dark/50">Clutch, Polska 2023</p>
-                  </div>
                 </div>
               </div>
               <div>

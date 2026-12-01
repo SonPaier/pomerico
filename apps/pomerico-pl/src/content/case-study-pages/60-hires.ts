@@ -23,6 +23,7 @@ export const data: CaseStudyPageData = {
     author: "Michał Karpowicz",
     role: "COO",
     company: "Babord VAP",
+    companyLogo: "/images/babord-logo-trimmed.webp",
   },
 
   goal: `<p>Babord VAP, firma zajmująca się przetwórstwem ryb, powierzyła nam przeprowadzenie szeroko zakrojonej rekrutacji <b>60 pracowników</b> w związku z uruchomieniem nowej linii produkcyjnej.<br />(W ramach długoletniej współpracy z tym klientem zrekrutowaliśmy dotąd ponad <b>100 pracowników</b> – nie tylko na stanowiska produkcyjne, ale także administracyjne, HR i kierownicze).</p>

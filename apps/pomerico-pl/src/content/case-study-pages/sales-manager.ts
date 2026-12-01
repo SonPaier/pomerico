@@ -24,6 +24,7 @@ export const data: CaseStudyPageData = {
     author: "Bartosz Jankowski",
     role: "CEO",
     company: "Kardex",
+    companyLogo: "/images/kardex-logo-trimmed.webp",
   },
 
   goal: `<p>Kardex, jeden z wiodących na świecie dostawców rozwiązań do automatyzacji magazynów, zwrócił się do nas ze strategicznie kluczowym zadaniem – rekrutacją Country Sales Managera.</p>

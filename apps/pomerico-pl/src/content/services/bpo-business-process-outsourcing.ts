@@ -63,6 +63,7 @@ export const data: ServicePageData = {
       author: "Julia Kasparek-Guzik",
       role: "Dyrektor operacyjna",
       company: "Datumo",
+      companyLogo: "/images/datumo-logo-trimmed.webp",
     },
   ],
   caseStudySlugs: [

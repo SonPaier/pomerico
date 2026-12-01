@@ -24,6 +24,7 @@ export const data: CaseStudyPageData = {
     author: "Julia Kasparek-Guzik",
     role: "Dyrektor operacyjna",
     company: "Datumo",
+    companyLogo: "/images/datumo-logo-trimmed.webp",
   },
 
   goal: `<p><strong>Czas trwania:</strong> ponad 12 miesięcy<br /><strong>Zakres:</strong> HR – rekrutacja, employer branding, struktury organizacyjne, zarządzanie, motywacja</p>

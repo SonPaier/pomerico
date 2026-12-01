@@ -52,6 +52,7 @@ export const data: IndustryPageData = {
       author: "Michał Karpowicz",
       role: "COO",
       company: "Babord VAP",
+      companyLogo: "/images/babord-logo-trimmed.webp",
     },
   ],
   trustedLogos: [

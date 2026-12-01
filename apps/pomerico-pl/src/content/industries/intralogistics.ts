@@ -43,6 +43,7 @@ export const data: IndustryPageData = {
       author: "Tadeusz Kęsik",
       role: "Head of CSS Department",
       company: "SSI Schäfer",
+      companyLogo: "/images/ssi-schaefer-logo-trimmed.webp",
     },
   ],
   trustedLogos: [
