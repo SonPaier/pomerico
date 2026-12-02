@@ -31,7 +31,7 @@ export const data: CaseStudyPageData = {
 
   results: `<ul>
 <li>A team with a full spectrum of technical competencies was successfully hired – from classic maintenance specialists to experts integrating physical devices with IT and automation layers.</li>
-<li>During the first year, employee turnover was 0%, with only one person leaving the team.</li>
+<li>In the first year, only one person left the team - 34 of the 35 specialists stayed on board.</li>
 <li>Thanks to effective cooperation and operational precision, the client avoided contractual penalties, and the team started work even before the warehouse's full launch. The project was evaluated by SSI Schäfer's headquarters as exemplary, leading to further collaborations with Pomerico.</li>
 </ul>
 <p><strong>Key Takeaways:</strong></p>
