@@ -14,7 +14,7 @@ export const payTransparencyBeforeTheActEntersIntoForce = {
     },
     {
       name: "Olga Zabieglik",
-      role: "Partner ds. prawnych",
+      role: "Legal Partner",
       photo: "/images/olga-zabieglik-blog-avatar.webp",
       email: "rozwoj@pomerico.pl",
     },
