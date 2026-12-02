@@ -31,8 +31,8 @@ export const contactWiktoria: ContactPerson = {
     { label: phones.pl.display, href: phones.pl.href },
   ],
   email: {
-    label: "consult@pomerico.com",
-    href: "mailto:consult@pomerico.com",
+    label: "rozwoj@pomerico.pl",
+    href: "mailto:rozwoj@pomerico.pl",
   },
   linkedin: { href: "https://www.linkedin.com/in/wiktoriawierzbicka/" },
   photo: "/images/wiktoria-wierzbicka-contact-portrait.webp",

@@ -10,9 +10,9 @@ export const contactDetails = {
   // Na pomerico.pl pokazujemy wyłącznie polski numer telefonu.
   phones: [{ label: `Tel.: ${phones.pl.display}`, href: phones.pl.href, flag: "pl" }],
   emails: [
-    { label: "Dla kandydatów:", address: "recruitment@pomerico.com" },
-    { label: "Dla klientów B2B:", address: "consult@pomerico.com" },
-    { label: "W pozostałych sprawach:", address: "office@pomerico.com" },
+    { label: "Dla kandydatów:", address: "rekrutacja@pomerico.pl" },
+    { label: "Dla klientów B2B:", address: "rozwoj@pomerico.pl" },
+    { label: "W pozostałych sprawach:", address: "biuro@pomerico.pl" },
   ],
   company: {
     name: "Pomerico Group Sp. z o.o.",
