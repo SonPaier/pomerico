@@ -11,7 +11,7 @@ export const hiringInPoland = {
       linkedin:
         "https://www.linkedin.com/in/wiktoriawierzbicka/?isSelfProfile=true",
       phone: "+48 794 165 506",
-      email: "consult@pomerico.com",
+      email: "rozwoj@pomerico.pl",
     },
     {
       name: "Sebastian Kunc",
@@ -19,7 +19,7 @@ export const hiringInPoland = {
       photo: "/images/sebastian-kunc-general-manager-blog-avatar.webp",
       linkedin: "https://www.linkedin.com/in/sebastian-kunc/",
       phone: "+48 727 906 253",
-      email: "consult@pomerico.com",
+      email: "rozwoj@pomerico.pl",
     },
   ],
   featuredImage: "/images/hiring-in-poland.webp",

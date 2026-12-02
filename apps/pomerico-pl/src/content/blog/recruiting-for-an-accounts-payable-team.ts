@@ -9,7 +9,7 @@ export const recruitingForAnAccountsPayableTeam = {
     photo: "/images/joanna-wlodarczyk-expert-blog-avatar.webp",
     linkedin: "https://www.linkedin.com/in/joanna-w%C5%82odarczyk-4b257b164/",
     phone: "+48 794 165 506",
-    email: "consult@pomerico.com",
+    email: "rozwoj@pomerico.pl",
   },
   featuredImage: "/images/recruiting-for-an-accounts-payable-team.webp",
   featuredImageAlt: "Rozmowa kwalifikacyjna na stanowisko w dziale Accounts Payable",

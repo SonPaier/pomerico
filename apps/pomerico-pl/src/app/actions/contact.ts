@@ -93,7 +93,7 @@ export async function submitContactForm(formData: FormData): Promise<ContactResu
   const missing = REQUIRED_ENV.filter((k) => !process.env[k]);
   if (missing.length) {
     console.error("Contact form misconfigured, missing env:", missing.join(", "));
-    return { success: false, error: "Wysyłka wiadomości jest chwilowo niedostępna. Napisz bezpośrednio na office@pomerico.com.", code: "not_configured" };
+    return { success: false, error: "Wysyłka wiadomości jest chwilowo niedostępna. Napisz bezpośrednio na biuro@pomerico.pl.", code: "not_configured" };
   }
 
   const port = Number(process.env.SMTP_PORT);
@@ -152,7 +152,7 @@ export async function submitContactForm(formData: FormData): Promise<ContactResu
     });
   } catch (err) {
     console.error("SMTP send failed:", err);
-    return { success: false, error: "Nie udało się teraz wysłać wiadomości. Spróbuj ponownie lub napisz na office@pomerico.com.", code: "send_failed" };
+    return { success: false, error: "Nie udało się teraz wysłać wiadomości. Spróbuj ponownie lub napisz na biuro@pomerico.pl.", code: "send_failed" };
   }
 
   return { success: true };

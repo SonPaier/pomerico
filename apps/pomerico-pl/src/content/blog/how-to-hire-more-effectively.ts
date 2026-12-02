@@ -8,7 +8,7 @@ export const howToHireMoreEffectively = {
       "/images/sebastian-kunc-general-manager-blog-avatar.webp",
     linkedin: "https://www.linkedin.com/in/sebastian-kunc/",
     phone: "+48 727 906 253",
-    email: "consult@pomerico.com",
+    email: "rozwoj@pomerico.pl",
   },
   featuredImage:
     "/images/pomerico-hero-background.webp",

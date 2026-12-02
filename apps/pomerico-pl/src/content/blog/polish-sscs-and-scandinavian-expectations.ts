@@ -9,7 +9,7 @@ export const polishSscsAndScandinavianExpectations = {
     photo: "/images/wiktoria-wierzbicka-blog-avatar.webp",
     linkedin: "https://www.linkedin.com/in/wiktoriawierzbicka/",
     phone: "+48 794 165 506",
-    email: "consult@pomerico.com",
+    email: "rozwoj@pomerico.pl",
   },
   featuredImage: "/images/polish-sscs-and-scandinavian-expectations-featured.webp",
   featuredImageAlt:

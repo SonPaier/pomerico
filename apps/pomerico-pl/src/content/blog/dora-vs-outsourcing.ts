@@ -8,7 +8,7 @@ export const doraVsOutsourcing = {
     photo: "/images/wiktoria-wierzbicka-operations-manager.webp",
     linkedin: "https://www.linkedin.com/in/wiktoriawierzbicka/",
     phone: "+48 794 165 506",
-    email: "consult@pomerico.com",
+    email: "rozwoj@pomerico.pl",
   },
   featuredImage: "/images/dora-compliance-outsourcing-article.webp",
   featuredImageAlt:

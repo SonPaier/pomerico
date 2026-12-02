@@ -9,7 +9,7 @@ export const accountsPayableProcessDocumentation = {
     photo: "/images/joanna-wlodarczyk-expert-blog-avatar.webp",
     linkedin: "https://www.linkedin.com/in/joanna-w%C5%82odarczyk-4b257b164/",
     phone: "+48 794 165 506",
-    email: "consult@pomerico.com",
+    email: "rozwoj@pomerico.pl",
   },
   featuredImage: "/images/procedury-accounts-payable-na-biurku.webp",
   featuredImageAlt:

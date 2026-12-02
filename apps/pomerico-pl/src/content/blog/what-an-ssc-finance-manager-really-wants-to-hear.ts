@@ -10,7 +10,7 @@ export const whatAnSscFinanceManagerReallyWantsToHear = {
     linkedin:
       "https://www.linkedin.com/in/wiktoriawierzbicka/?isSelfProfile=true",
     phone: "+48 794 165 506",
-    email: "consult@pomerico.com",
+    email: "rozwoj@pomerico.pl",
   },
   featuredImage: "/images/what-an-ssc-finance-manager-really-wants-to-hear.webp",
   featuredImageAlt:

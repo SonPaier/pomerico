@@ -94,7 +94,7 @@ export default function RootLayout({
           topBarPhones={[
             { label: "PL", number: phones.pl.display },
           ]}
-          topBarEmail="office@pomerico.com"
+          topBarEmail="biuro@pomerico.pl"
           ariaLabels={plHeaderAriaLabels}
         />
         <main id="main-content">{children}</main>
