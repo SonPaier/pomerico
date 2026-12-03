@@ -1,9 +1,10 @@
 import type { ServiceCard, IconListItem } from "@pomerico/content";
+import { aiTransformationCard } from "./ai-transformation";
 
 export const servicesListingHero = {
   heading: "Usługi outsourcingowe w Polsce",
   description:
-    "W Pomerico pomagamy firmom z całej Europy budować wydajne zespoły, usprawniać operacje i w pełni wykorzystywać potencjał wzrostu. Nasze kompleksowe usługi odpowiadają na realne wyzwania biznesowe – od skalowania zespołów i poprawy efektywności operacyjnej po zapewnienie zgodności z przepisami i wsparcie transformacji cyfrowej.",
+    "W Pomerico pomagamy firmom z całej Europy budować wydajne zespoły, usprawniać operacje i w pełni wykorzystywać potencjał wzrostu. Nasze kompleksowe usługi odpowiadają na realne wyzwania biznesowe – od skalowania zespołów i poprawy efektywności operacyjnej po zapewnienie zgodności z przepisami i wsparcie transformacji AI.",
   iconList: [
     { bold: "Szybsza i sprawniejsza", text: "realizacja kluczowych procesów biznesowych" },
     { bold: "Mniejsza złożoność", text: "operacyjna i obciążenie administracyjne" },
@@ -15,6 +16,7 @@ export const servicesListingHero = {
 };
 
 export const allServiceCards: ServiceCard[] = [
+  aiTransformationCard,
   { icon: "/images/icon-target-bpo-outsourcing.png", heading: "BPO – outsourcing procesów biznesowych", description: "Przejmujemy całe procesy biznesowe, abyś mógł skupić się na kluczowej strategii. Od operacji back office po obsługę klienta – nasze zespoły zapewniają mierzalny wzrost efektywności.", href: "/oferta/outsourcing-procesow-biznesowych-bpo/" },
   { icon: "/images/icon-shield-trusted-by-candidates.png", heading: "PEO – Professional Employer Organization", description: "Dzielisz obowiązki pracodawcy, zachowując pełną kontrolę operacyjną. Zajmujemy się płacami, benefitami i zgodnością z przepisami, a Ty zarządzasz swoim zespołem.", href: "/oferta/peo/" },
   { icon: "/images/icon-effectiveness-employee-growth.png", heading: "Outsourcing finansów i kontraktowanie", description: "Uporządkowane operacje finansowe z zachowaniem zgodności z przepisami i rzetelnym raportowaniem. Zapewniamy wykwalifikowanych specjalistów finansowych, którzy wpisują się w Twoje procesy i szybciej dostarczają wyniki.", href: "/oferta/outsourcing-finansow/" },

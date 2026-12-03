@@ -25,6 +25,7 @@
 
 ## Usługi
 
+- Transformacja AI: ocena gotowości na AI, mapowanie i dokumentowanie procesów, standaryzacja przed automatyzacją, business case dla zastosowań AI, pilotaże AI w systemach klienta w finansach, HR i rekrutacji oraz rekrutacja inżynierów AI do projektów klientów. Pomerico sam korzysta z Claude i ChatGPT. W HR i rekrutacji decyzje o zatrudnieniu i dotyczące ludzi podejmują ludzie. https://pomerico.pl/oferta/transformacja-ai/
 - BPO – outsourcing procesów biznesowych: pełne przejęcie procesów HR, finansowych, IT i administracyjnych z dedykowanymi zespołami i realizacją KPI
 - Outsourcing finansów i kontraktowanie: księgowość, controlling, płace, finanse operacyjne, kompetencje SAP/SQL/Python
 - Usługi rekrutacyjne / RPO: rekrutacja end-to-end, Direct Search, Executive Search, employer branding

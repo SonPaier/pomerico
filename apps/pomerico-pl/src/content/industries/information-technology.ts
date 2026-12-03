@@ -1,4 +1,5 @@
 import type { IndustryPageData } from "@pomerico/content";
+import { aiInYourBackOffice } from "./shared-sections";
 
 export const data: IndustryPageData = {
   slug: "information-technology",
@@ -24,6 +25,7 @@ export const data: IndustryPageData = {
     { icon: "/images/icon-gears-system-integration.png", heading: "EOR / EOR + On Site", description: "Zatrudniaj specjalistów IT w Polsce bez zakładania lokalnej spółki. Pełne, zgodne z prawem zatrudnienie w Polsce. Płace, benefity i compliance po naszej stronie. Idealne przy ekspansji w UE i zespołach pilotażowych." },
     { icon: "/images/icon-gears-system-integration.png", heading: "Nearshoring w Polsce", description: "Buduj całe zespoły IT w Polsce – jakość na poziomie UE przy niższych kosztach. Koszty operacyjne niższe o 30–40%. Programiści, DevOps, Data, QA, Cloud. W pełni zarządzane przez Pomerico." },
   ],
+  extraSections: [aiInYourBackOffice],
   tagline: {
     heading: "Wzmacniamy zespoły IT. Przyspieszamy wyniki. Dostarczamy realny efekt.",
     description: "Szybkie wdrożenie, stabilne zespoły i przewidywalne koszty – Twoje projekty IT przyspieszają bez ryzyka.",

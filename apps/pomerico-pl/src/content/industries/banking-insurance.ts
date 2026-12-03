@@ -8,7 +8,7 @@ export const data: IndustryPageData = {
   hero: {
     heading: "Bankowość i ubezpieczenia",
     description:
-      "Od <b>2015 roku</b> wspieramy banki, firmy ubezpieczeniowe i fintechy w transformacji cyfrowej i rozwoju operacyjnym. Nasze doświadczenie i unikalne know-how czynią nas silnym partnerem dla instytucji finansowych działających w ściśle regulowanym otoczeniu.",
+      "Łączymy zespoły finansowe działające zgodnie z przepisami z procesami wspieranymi przez AI, projektowanymi z myślą o DORA i AI Act. Nasze doświadczenie i unikalne know-how czynią nas silnym partnerem dla instytucji finansowych działających w ściśle regulowanym otoczeniu.",
     iconList: [
       { bold: "Sprawne operacje finansowe –", text: "Pomerico zarządza compliance, płacami i procesami HR, dzięki czemu banki i ubezpieczyciele mogą skupić się na kluczowej działalności." },
       { bold: "Szybsza transformacja cyfrowa –", text: "błyskawiczne wdrożenie wykwalifikowanych specjalistów przyspiesza projekty w obszarze fintech, bankowości i ubezpieczeń." },

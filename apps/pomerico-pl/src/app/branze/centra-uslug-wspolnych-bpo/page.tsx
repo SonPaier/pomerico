@@ -10,6 +10,7 @@ import { CaseStudyGrid } from "@pomerico/ui";
 import { SectionHeader } from "@pomerico/ui";
 import { ProcessSection } from "@pomerico/ui";
 import { Breadcrumbs } from "@pomerico/ui";
+import { ContentSection } from "@pomerico/ui";
 import { allCaseStudyCards } from "@/content/case-studies";
 import { submitContactForm } from "@/app/actions/contact";
 import { faqItems } from "@/content/faq";
@@ -70,6 +71,11 @@ export default function SharedServicesBpoPage() {
           </div>
         </section>
       )}
+
+      {/* Dodatkowe sekcje tekstowe (transformacja AI dla SSC) */}
+      {data.extraSections?.map((section) => (
+        <ContentSection key={section.heading} data={section} />
+      ))}
 
       {/* Hasło + opinia */}
       {data.tagline && testimonial && (

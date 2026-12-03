@@ -12,6 +12,7 @@ export const mainNav: NavItem[] = [
     label: "Usługi",
     href: "/oferta/",
     children: [
+      { label: "Transformacja AI", href: "/oferta/transformacja-ai/" },
       { label: "BPO – outsourcing procesów biznesowych", href: "/oferta/outsourcing-procesow-biznesowych-bpo/" },
       { label: "Outsourcing finansów i kontraktowanie", href: "/oferta/outsourcing-finansow/" },
       { label: "Nearshoring w Polsce", href: "/oferta/nearshoring-w-polsce/" },
@@ -57,6 +58,7 @@ export const footerCompanyLinks: NavLink[] = [
 ];
 
 export const footerServiceLinks: NavLink[] = [
+  { label: "Transformacja AI", href: "/oferta/transformacja-ai/" },
   { label: "Nearshoring w Polsce", href: "/oferta/nearshoring-w-polsce/" },
   { label: "Doradztwo biznesowe / podatki i prawo", href: "/oferta/consulting-biznesowy/" },
   { label: "Wejście na rynek polski", href: "/oferta/wejscie-na-rynek-polski/" },

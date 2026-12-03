@@ -1,8 +1,10 @@
 import type { ServiceCard, Testimonial } from "@pomerico/content";
+import { aiTransformationCard } from "./services/ai-transformation";
 
 // ── Karty usług („W czym się specjalizujemy?”) ──────────
 
 export const homepageServiceCards: ServiceCard[] = [
+  aiTransformationCard,
   {
     icon: "/images/icon-person-growth-performance.png",
     heading: "Outsourcing finansów i kontraktowanie",

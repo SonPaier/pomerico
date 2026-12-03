@@ -45,6 +45,12 @@ export const data: ServicePageData = {
         heading: "Offboarding i outplacement",
         description: "Uporządkowany offboarding w ramach outsourcingu HR w Polsce: wypowiedzenia i dokumentacja zakończenia współpracy zgodnie z polskim prawem pracy, zarządzanie procesem przekazania obowiązków, checklisty zwrotu sprzętu i odbierania dostępów, rozliczenie końcowe skoordynowane z płacami. Exit interviews z raportem o przyczynach odejść. Wsparcie przy restrukturyzacji: planowanie zwolnień, plany komunikacji i przygotowanie menedżerów do trudnych rozmów. Programy outplacementu dla odchodzących pracowników: doradztwo zawodowe, pomoc przy CV i profilu LinkedIn, przygotowanie do rozmów kwalifikacyjnych i aktywne wsparcie na rynku pracy.",
       },
+      {
+        icon: "/images/icon-brain-knowledge-expertise.png",
+        heading: "AI w HR",
+        description: "Pomoc w przygotowaniu polityki AI i przegląd narzędzi HR, z których korzystacie, z uwzględnieniem AI Act.",
+        link: { label: "AI Act w HR i rekrutacji", href: "/blog/ai-act-w-hr-i-rekrutacji/" },
+      },
     ],
   },
   targetAudience: {

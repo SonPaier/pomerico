@@ -1,4 +1,5 @@
 import type { IndustryPageData } from "@pomerico/content";
+import { aiInYourBackOffice } from "./shared-sections";
 
 export const data: IndustryPageData = {
   slug: "manufacturing-industry",
@@ -31,6 +32,7 @@ export const data: IndustryPageData = {
     { icon: "/images/icon-handshake-partnership.png", heading: "Niezawodność operacyjna", description: "Stabilne, w pełni przeszkolone i zgodne z przepisami zespoły zapewniają powtarzalną realizację, minimalną rotację i przewidywalne wyniki." },
     { icon: "/images/icon-strategy-market-entry.png", heading: "Elastyczność i skalowalność", description: "Dopasowuj wielkość zespołu, kompetencje i zakres prac na bieżąco, aby szybko reagować na zmiany rynkowe i potrzeby projektów." },
   ],
+  extraSections: [aiInYourBackOffice],
   tagline: {
     heading: "Pomerico dostarcza stabilne zespoły, szybkie efekty i mierzalne rezultaty.",
     description: "Rotacja na poziomie 0–7%, zespoły wdrożone w kilka tygodni, przejrzyste koszty.",

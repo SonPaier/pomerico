@@ -119,7 +119,7 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
           <div className="mx-auto max-w-7xl px-6">
             <SectionHeader
               heading={l.benefitsHeading}
-              subtitle={l.benefitsSubtitle}
+              subtitle={data.benefitsSubtitle ?? l.benefitsSubtitle}
             />
             <ServiceCardGrid cards={data.benefits} linkLabel={l.cardLinkLabel} />
           </div>
@@ -203,8 +203,11 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
         <>
           {data.tagline && (
             <TaglineSection
+              preheading={data.tagline.preheading}
               heading={data.tagline.heading}
               description={data.tagline.description}
+              ctaLabel={data.tagline.cta?.label}
+              ctaHref={data.tagline.cta?.href}
             />
           )}
           {data.testimonials && data.testimonials.length > 0 && (
@@ -217,6 +220,8 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
       {data.process && (
         <ProcessSection
           heading={data.process.heading ?? l.processHeading}
+          intro={data.process.intro}
+          link={data.process.link}
           steps={data.process.steps}
         />
       )}
@@ -225,7 +230,7 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
       {data.details && (
         <section className="bg-gray-bg py-20">
           <div className="mx-auto max-w-7xl px-6">
-            <SectionHeader heading={data.details.heading} />
+            <SectionHeader heading={data.details.heading} subtitle={data.details.subtitle} />
             <ServiceCardGrid cards={data.details.cards} linkLabel={l.cardLinkLabel} />
           </div>
         </section>

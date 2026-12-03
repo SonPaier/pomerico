@@ -30,6 +30,15 @@ export const data: IndustryPageData = {
     { icon: "/images/icon-person-growth-performance.png", heading: "Optymalizacja kosztów", description: "Niższe koszty stałe i zoptymalizowane koszty operacyjne przy zachowaniu wysokiej jakości usług." },
     { icon: "/images/icon-gears-operations-management.png", heading: "Przewidywalne rezultaty", description: "Niska rotacja, w pełni przeszkolone zespoły i powtarzalna jakość realizacji gwarantują przewidywalne wyniki." },
   ],
+  extraSections: [
+    {
+      heading: "Transformacja AI w centrach usług wspólnych",
+      paragraphs: [
+        "Jeśli Twoje centrum ma już narzędzia AI, a codzienna praca w AP, AR czy raportowaniu wygląda tak samo jak wcześniej, zaczynamy od procesu: opisujemy go, uzgadniamy jeden sposób pracy, szacujemy, gdzie AI pomoże, i prowadzimy pilotaż w Twoich systemach. Jeśli zmiana wymaga dodatkowych rąk do pracy, możemy zapewnić zespół do obsługi procesu, zanim Twój zespół się dostosuje.",
+      ],
+      link: { label: "Zobacz transformację AI", href: "/oferta/transformacja-ai/" },
+    },
+  ],
   tagline: {
     heading: "Z Pomerico SSC i BPO stają się proste",
     description: "Skup się na swoim biznesie, a resztą zajmiemy się my – rzetelne zespoły SSC/BPO gotowe do pracy od pierwszego dnia.",

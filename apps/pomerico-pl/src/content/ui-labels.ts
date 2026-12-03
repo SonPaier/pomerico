@@ -101,6 +101,7 @@ export const plFormTopics = [
   "Szukam pracy",
   "Oferuję usługi",
   "Jestem klientem B2B – bezpłatna wycena i/lub konsultacja",
+  "Transformacja AI",
   "Inne",
 ] as const;
 
@@ -244,7 +245,7 @@ const row = (feature: string, cells: ServiceComparisonCell[]): ServiceComparison
 const category = (label: string): ServiceComparisonRow => ({ kind: "category", label });
 
 // Kolejność kolumn: EOR | EOR + On Site | PEO | BPO | Outsourcing finansów | Outsourcing HR |
-// Body leasing | RPO / rekrutacja | Nearshoring | Wejście na rynek | Doradztwo biznesowe | Kontraktowanie IT
+// Body leasing | RPO / rekrutacja | Nearshoring | Wejście na rynek | Doradztwo biznesowe | Kontraktowanie IT | Transformacja AI
 const plServiceComparisonColumns: ServiceComparisonColumn[] = [
   { badge: "Zatrudnienie", name: "EOR", desc: "Employer of Record – Pomerico jest formalnym pracodawcą", href: "/oferta/employer-of-record-eor/", group: "employment" },
   { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR z dedykowanym zarządzaniem i koordynacją na miejscu", href: "/oferta/eor-on-site/", group: "employment" },
@@ -258,46 +259,47 @@ const plServiceComparisonColumns: ServiceComparisonColumn[] = [
   { badge: "Doradztwo", name: "Wejście na rynek", desc: "Wsparcie prawne, podatkowe i kadrowe przy starcie działalności w Polsce", href: "/oferta/wejscie-na-rynek-polski/", group: "advisory" },
   { badge: "Doradztwo", name: "Doradztwo biznesowe", desc: "Podatki i prawo – doradztwo w zakresie polskich przepisów i compliance", href: "/oferta/consulting-biznesowy/", group: "advisory" },
   { badge: "IT i technologie", name: "Kontraktowanie IT", desc: "Specjaliści IT do projektów i stałej pracy technologicznej", href: "/oferta/it-contracting/", group: "it" },
+  { badge: "Doradztwo", name: "Transformacja AI", desc: "Doradztwo i pilotaż", href: "/oferta/transformacja-ai/", group: "advisory" },
 ];
 
 const plServiceComparisonRows: ServiceComparisonRow[] = [
   category("Zatrudnienie i kwestie prawne"),
-  row("Bez konieczności zakładania spółki", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N("Niewymagane"), Y(), P("Wspieramy"), P("Tylko doradztwo"), Y()]),
-  row("Pomerico jest formalnym pracodawcą", [Y("Tak – w pełni"), Y("Tak – w pełni"), P("Wspólnie"), Y(), Y(), P("Opcjonalnie"), Y(), N(), Y(), N(), N(), Y()]),
-  row("Klient zachowuje status pracodawcy", [N(), N(), Y(), N(), N(), P("Opcjonalnie"), N(), Y(), N(), Y("Tak – po uruchomieniu"), Y(), N()]),
-  row("Pełna zgodność z prawem UE i polskim", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Częściowo"), Y(), Y("Tak – kluczowy obszar"), Y("Tak – kluczowy obszar"), Y()]),
+  row("Bez konieczności zakładania spółki", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N("Niewymagane"), Y(), P("Wspieramy"), P("Tylko doradztwo"), Y(), T("–")]),
+  row("Pomerico jest formalnym pracodawcą", [Y("Tak – w pełni"), Y("Tak – w pełni"), P("Wspólnie"), Y(), Y(), P("Opcjonalnie"), Y(), N(), Y(), N(), N(), Y(), T("–")]),
+  row("Klient zachowuje status pracodawcy", [N(), N(), Y(), N(), N(), P("Opcjonalnie"), N(), Y(), N(), Y("Tak – po uruchomieniu"), Y(), N(), T("–")]),
+  row("Pełna zgodność z prawem UE i polskim", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Częściowo"), Y(), Y("Tak – kluczowy obszar"), Y("Tak – kluczowy obszar"), Y(), T("–")]),
 
   category("HR i płace"),
-  row("Płace obsługiwane przez Pomerico", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), N(), N(), Y()]),
-  row("Administracja HR (umowy, urlopy, benefity)", [Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Kluczowa usługa"), Y("Pełna"), N(), Y("Pełna"), P("Tylko na starcie"), N(), Y("Pełna")]),
-  row("Dedykowany HR Business Partner", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Na życzenie"), Y(), P("Na życzenie"), N(), Y()]),
-  row("Kierownik / koordynator na miejscu", [N(), Y("Tak – kluczowa cecha"), N(), P("Opcjonalnie"), N(), P("Opcjonalnie"), N(), N(), Y(), N(), N(), N()]),
+  row("Płace obsługiwane przez Pomerico", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), N(), N(), Y(), T("–")]),
+  row("Administracja HR (umowy, urlopy, benefity)", [Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Kluczowa usługa"), Y("Pełna"), N(), Y("Pełna"), P("Tylko na starcie"), N(), Y("Pełna"), T("–")]),
+  row("Dedykowany HR Business Partner", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Na życzenie"), Y(), P("Na życzenie"), N(), Y(), T("–")]),
+  row("Kierownik / koordynator na miejscu", [N(), Y("Tak – kluczowa cecha"), N(), P("Opcjonalnie"), N(), P("Opcjonalnie"), N(), N(), Y(), N(), N(), N(), T("–")]),
 
   category("Talenty i rekrutacja"),
-  row("Rekrutacja w cenie (bez dodatkowych opłat)", [Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), P("W pakiecie"), Y("Tak – bezpłatnie"), Y("Kluczowa usługa"), Y("Tak – bezpłatnie"), P("Opcjonalnie"), N(), Y("Tak – bezpłatnie")]),
-  row("Direct search / dostęp do ukrytego rynku", [Y(), Y(), Y(), P("Wybiórczo"), Y(), Y(), Y(), Y(), Y(), N(), N(), Y()]),
-  row("Onboarding prowadzony przez Pomerico", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), N(), N(), Y()]),
+  row("Rekrutacja w cenie (bez dodatkowych opłat)", [Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), Y("Tak – bezpłatnie"), P("W pakiecie"), Y("Tak – bezpłatnie"), Y("Kluczowa usługa"), Y("Tak – bezpłatnie"), P("Opcjonalnie"), N(), Y("Tak – bezpłatnie"), T("–")]),
+  row("Direct search / dostęp do ukrytego rynku", [Y(), Y(), Y(), P("Wybiórczo"), Y(), Y(), Y(), Y(), Y(), N(), N(), Y(), T("–")]),
+  row("Onboarding prowadzony przez Pomerico", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), N(), N(), Y(), T("–")]),
 
   category("Elastyczność i skala"),
-  row("Minimalna skala współpracy", [T("1 osoba"), T("1 osoba"), T("1 osoba"), T("1 proces"), T("1 osoba"), T("1 funkcja"), T("1 osoba"), T("1 stanowisko"), T("1 zespół"), T("1 projekt"), T("1 projekt"), T("1 osoba")]),
-  row("Typowy czas uruchomienia", [T("1–3 tygodnie"), T("2–4 tygodnie"), T("1–3 tygodnie"), T("2–4 tygodnie"), T("1–2 tygodnie"), T("1–2 tygodnie"), T("Kilka dni"), T("2–6 tygodni"), T("4–8 tygodni"), T("4–12 tygodni"), T("1–2 tygodnie"), T("Kilka dni – 1 tydzień")]),
-  row("Skalowanie bez długoterminowych zobowiązań", [Y(), Y(), Y(), P("Umiarkowane"), Y(), Y(), Y("Wysoka elastyczność"), P("Per projekt"), Y(), N("Jednorazowo"), P("Per zlecenie"), Y("Wysoka elastyczność")]),
-  row("Praca zdalna / hybrydowa / stacjonarna", [Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), P("Decyduje klient"), Y("Wszystkie modele"), P("Preferowana stacjonarna"), P("Zdalna / hybrydowa"), Y("Wszystkie modele")]),
+  row("Minimalna skala współpracy", [T("1 osoba"), T("1 osoba"), T("1 osoba"), T("1 proces"), T("1 osoba"), T("1 funkcja"), T("1 osoba"), T("1 stanowisko"), T("1 zespół"), T("1 projekt"), T("1 projekt"), T("1 osoba"), T("–")]),
+  row("Typowy czas uruchomienia", [T("1–3 tygodnie"), T("2–4 tygodnie"), T("1–3 tygodnie"), T("2–4 tygodnie"), T("1–2 tygodnie"), T("1–2 tygodnie"), T("Kilka dni"), T("2–6 tygodni"), T("4–8 tygodni"), T("4–12 tygodni"), T("1–2 tygodnie"), T("Kilka dni – 1 tydzień"), T("–")]),
+  row("Skalowanie bez długoterminowych zobowiązań", [Y(), Y(), Y(), P("Umiarkowane"), Y(), Y(), Y("Wysoka elastyczność"), P("Per projekt"), Y(), N("Jednorazowo"), P("Per zlecenie"), Y("Wysoka elastyczność"), T("–")]),
+  row("Praca zdalna / hybrydowa / stacjonarna", [Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), P("Decyduje klient"), Y("Wszystkie modele"), P("Preferowana stacjonarna"), P("Zdalna / hybrydowa"), Y("Wszystkie modele"), T("–")]),
 
   category("Rozliczenia i koszty"),
-  row("Stała miesięczna faktura (przewidywalny koszt)", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Za projekt"), Y(), P("Za projekt"), P("Per zlecenie"), Y()]),
-  row("Oszczędności względem Europy Zachodniej", [T("Do 40%"), T("Do 40%"), T("Do 40%"), T("30–50%"), T("30–45%"), T("30–40%"), T("Do 40%"), T("Zmienne"), T("Do 50%"), T("Nie dotyczy"), T("Nie dotyczy"), T("Do 50%")]),
-  row("Brak ukrytych kosztów administracji i compliance", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), P("Stały zakres"), P("Stały zakres"), Y()]),
+  row("Stała miesięczna faktura (przewidywalny koszt)", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Za projekt"), Y(), P("Za projekt"), P("Per zlecenie"), Y(), T("–")]),
+  row("Oszczędności względem Europy Zachodniej", [T("Do 40%"), T("Do 40%"), T("Do 40%"), T("30–50%"), T("30–45%"), T("30–40%"), T("Do 40%"), T("Zmienne"), T("Do 50%"), T("Nie dotyczy"), T("Nie dotyczy"), T("Do 50%"), T("–")]),
+  row("Brak ukrytych kosztów administracji i compliance", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), P("Stały zakres"), P("Stały zakres"), Y(), T("–")]),
 
   category("Zarządzanie procesami"),
-  row("Pełna odpowiedzialność Pomerico za proces", [N(), N(), N(), Y(), Y(), Y(), N(), P("Proces rekrutacji"), P("Zarządzanie zespołem"), Y("Tak – uruchomienie"), P("Doradztwo"), N()]),
-  row("Klient zarządza bieżącymi zadaniami i celami", [Y(), Y(), Y(), N("Nie – Pomerico"), P("Wspólnie"), P("Wspólnie"), Y(), Y(), Y(), Y(), Y(), Y()]),
-  row("Raportowanie KPI / SLA w cenie", [P("Co miesiąc"), Y("Pełne KPI/SLA"), P("Co miesiąc"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), P("Co miesiąc"), P("Per projekt"), P("Co miesiąc"), P("Według kamieni milowych"), P("Per zlecenie"), P("Per projekt")]),
+  row("Pełna odpowiedzialność Pomerico za proces", [N(), N(), N(), Y(), Y(), Y(), N(), P("Proces rekrutacji"), P("Zarządzanie zespołem"), Y("Tak – uruchomienie"), P("Doradztwo"), N(), T("–")]),
+  row("Klient zarządza bieżącymi zadaniami i celami", [Y(), Y(), Y(), N("Nie – Pomerico"), P("Wspólnie"), P("Wspólnie"), Y(), Y(), Y(), Y(), Y(), Y(), T("–")]),
+  row("Raportowanie KPI / SLA w cenie", [P("Co miesiąc"), Y("Pełne KPI/SLA"), P("Co miesiąc"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), P("Co miesiąc"), P("Per projekt"), P("Co miesiąc"), P("Według kamieni milowych"), P("Per zlecenie"), P("Per projekt"), T("–")]),
 
   category("Doradztwo i wejście na rynek"),
-  row("Wsparcie przy zakładaniu i rejestracji spółki", [N(), N(), N(), N(), N(), N(), N(), N(), N(), Y("Tak – kluczowe"), P("Doradztwo"), N()]),
-  row("Doradztwo podatkowe i prawne (polskie przepisy)", [P("Compliance"), P("Compliance"), P("Compliance"), N(), P("Prawo finansowe"), P("Prawo pracy"), N(), N(), N(), Y("Tak – kluczowe"), Y("Tak – kluczowe"), N()]),
-  row("Doradztwo strategiczne i rozwojowe", [N(), N(), N(), N(), N(), P("Strategia HR"), N(), N(), N(), Y("Tak – kluczowe"), Y("Tak – kluczowe"), N()]),
+  row("Wsparcie przy zakładaniu i rejestracji spółki", [N(), N(), N(), N(), N(), N(), N(), N(), N(), Y("Tak – kluczowe"), P("Doradztwo"), N(), T("–")]),
+  row("Doradztwo podatkowe i prawne (polskie przepisy)", [P("Compliance"), P("Compliance"), P("Compliance"), N(), P("Prawo finansowe"), P("Prawo pracy"), N(), N(), N(), Y("Tak – kluczowe"), Y("Tak – kluczowe"), N(), T("–")]),
+  row("Doradztwo strategiczne i rozwojowe", [N(), N(), N(), N(), N(), P("Strategia HR"), N(), N(), N(), Y("Tak – kluczowe"), Y("Tak – kluczowe"), N(), T("–")]),
 ];
 
 export const plServiceComparisonLabels: ServiceComparisonLabels = {
@@ -327,6 +329,7 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     "Zagraniczne firmy uruchamiające działalność w Polsce – od założenia spółki po zatrudnienie pierwszego lokalnego zespołu.",
     "Międzynarodowe firmy, które potrzebują wsparcia w zakresie polskiego prawa podatkowego, regulacji i strategii biznesowej.",
     "Firmy potrzebujące doświadczonych programistów, inżynierów lub tech leadów do projektów lub stałej pracy IT.",
+    "–",
   ],
   learnMoreLink: "Dowiedz się więcej",
   bestForLabel: "Dla kogo",

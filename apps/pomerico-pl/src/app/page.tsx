@@ -10,7 +10,7 @@ import { ArrowRightIcon, heroFadeMaskStyle } from "@pomerico/ui";
 import { ServiceCardGrid } from "@pomerico/ui";
 import { CaseStudyGrid } from "@pomerico/ui";
 import { SectionHeader } from "@pomerico/ui";
-import { faqItems } from "@/content/faq";
+import { faqItems, homepageAiFaqItem } from "@/content/faq";
 import { counters, clientLogos } from "@/content/shared";
 import {
   homepageServiceCards,
@@ -23,7 +23,7 @@ import { plImageCarouselAriaLabels, plTestimonialCarouselProps } from "@/content
 
 const TITLE = "Outsourcing BPO i finansów w Polsce | Pomerico";
 const DESCRIPTION =
-  "Outsourcing BPO i finansów w Polsce: zespoły finansowe, rekrutacja, Employer of Record i outsourcing HR dla firm międzynarodowych. Siedziba w Gdańsku.";
+  "Outsourcing BPO i finansów w Polsce: zespoły finansowe, rekrutacja, Employer of Record i outsourcing HR dla firm międzynarodowych. Siedziba w Gdańsku. Pomagamy też zespołom korzystać z AI w finansach, HR i rekrutacji.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -236,7 +236,7 @@ export default function Home() {
               Najczęściej zadawane pytania
             </h2>
           </div>
-          <Accordion items={faqItems} defaultOpen={0} />
+          <Accordion items={[homepageAiFaqItem, ...faqItems]} defaultOpen={0} />
           <div className="mt-8 text-center">
             <Link
               href="/faq/"

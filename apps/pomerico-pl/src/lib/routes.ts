@@ -32,6 +32,7 @@ export const ROUTES: ReadonlyArray<readonly [pl: string, en: string]> = [
   ["/oferta/wejscie-na-rynek-polski", "/services/market-entry-in-poland"],
   ["/oferta/nearshoring-w-polsce", "/services/nearshoring-in-poland"],
   ["/oferta/peo", "/services/peo-professional-employer-organization"],
+  ["/oferta/transformacja-ai", "/services/ai-transformation"],
 
   ["/branze", "/industries"],
   ["/branze/bankowosc-i-ubezpieczenia", "/industries/banking-insurance"],

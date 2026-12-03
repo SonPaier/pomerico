@@ -8,7 +8,7 @@ export const data: ServicePageData = {
   hero: {
     heading: "BPO – outsourcing procesów biznesowych w Polsce",
     description:
-      "<p>Usługa BPO w Pomerico oznacza przejęcie pełnej odpowiedzialności za wybrane procesy operacyjne w Twojej firmie – np. HR, administrację, finanse czy wsparcie IT. Otrzymujesz gotowe rezultaty bez angażowania własnych zasobów. Pomerico zapewnia dedykowany zespół specjalistów, profesjonalne zarządzanie i gwarantuje realizację uzgodnionych KPI.</p>",
+      "<p>Usługa BPO w Pomerico oznacza przejęcie pełnej odpowiedzialności za wybrane procesy operacyjne w Twojej firmie – np. HR, administrację, finanse czy wsparcie IT. Otrzymujesz gotowe rezultaty bez angażowania własnych zasobów. Pomerico zapewnia dedykowany zespół specjalistów, profesjonalne zarządzanie i gwarantuje realizację uzgodnionych KPI.</p><p>Za Twoją zgodą wykorzystujemy AI do powtarzalnych kroków w procesach, które dla Ciebie prowadzimy. Każdy wynik sprawdza i zatwierdza człowiek.</p>",
     iconList: [
       { bold: "Mniejsze obciążenie zespołu –", text: "Pomerico bierze pełną odpowiedzialność za procesy HR, finansowe, IT i administracyjne, dzięki czemu Twój zespół może skupić się na priorytetach strategicznych." },
       { bold: "Szybsze efekty operacyjne –", text: "Dedykowane zespoły i profesjonalne zarządzanie szybko dostarczają gotowe rezultaty – bez opóźnień i wąskich gardeł." },
@@ -110,5 +110,9 @@ export const faqItems: FAQItem[] = [
   {
     question: "Czy mogę połączyć BPO z innymi usługami, takimi jak PEO, płace czy rekrutacja?",
     answer: "Tak, wielu klientów korzysta z modelu łączonego. Pomerico działa jako jeden partner w zakresie HR, płac, kwestii prawnych, rekrutacji i operacji."
+  },
+  {
+    question: "Czy w BPO korzystacie z AI?",
+    answer: "Tylko tam, gdzie to pomaga i gdzie się na to zgadzasz. AI przejmuje powtarzalne kroki, a nasz zespół sprawdza i zatwierdza każdy wynik."
   },
 ];

@@ -1,4 +1,5 @@
 import type { IndustryPageData } from "@pomerico/content";
+import { aiInYourBackOffice } from "./shared-sections";
 
 export const data: IndustryPageData = {
   slug: "intralogistics",
@@ -22,6 +23,7 @@ export const data: IndustryPageData = {
     { icon: "/images/icon-person-growth-performance.png", heading: "EOR / PEO", description: "Pełne wsparcie prawne, podatkowe i kadrowe, które pozwala szybko i zgodnie z przepisami zatrudniać w Polsce bez zakładania lokalnej spółki." },
     { icon: "/images/icon-checklist-regulatory-compliance.png", heading: "Wejście na rynek", description: "Pomagamy firmom wejść na rynek polski w modelu doradczym lub outsourcingowym. Działamy jako Twój lokalny partner w Polsce." },
   ],
+  extraSections: [aiInYourBackOffice],
   tagline: {
     heading: "Firmy z branży intralogistycznej wybierają Pomerico, bo budujemy stabilne, wydajne zespoły – a nie tylko obsadzamy stanowiska.",
     description: "Dostarczamy gotowych do pracy specjalistów w ciągu kilku tygodni, ograniczamy rotację i zapewniamy płynną integrację – przy przejrzystych, stałych opłatach i bez ukrytych kosztów.",

@@ -1,4 +1,5 @@
 import type { FAQItem } from "@pomerico/content";
+import { faqItems as aiTransformationFaqItems } from "./services/ai-transformation";
 
 export const faqHero = {
   heading: "Najczęściej zadawane pytania o outsourcing w Polsce",
@@ -111,3 +112,13 @@ const moreFaqItems: FAQItem[] = [
 
 /** Pełna lista pytań (strona /faq/) – kolejność jak na pomerico.com. */
 export const allFaqItems: FAQItem[] = [...faqItems, ...moreFaqItems];
+
+// FAQ na stronie głównej: pierwsze pytanie, przed pytaniami ogólnymi.
+export const homepageAiFaqItem: FAQItem = {
+  question: "Czy pomagacie firmom korzystać z AI?",
+  answer:
+    "Tak, w finansach, HR i rekrutacji. Przeglądamy proces, uzgadniamy jeden sposób pracy i prowadzimy pilotaż AI w Waszych systemach. Sami też korzystamy w pracy z Claude i ChatGPT.",
+};
+
+// Kategoria „Transformacja AI” na /faq/: pierwsze 5 pytań z /oferta/transformacja-ai/, w identycznym brzmieniu.
+export const aiTransformationFaqCategory: FAQItem[] = aiTransformationFaqItems.slice(0, 5);

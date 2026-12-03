@@ -6,7 +6,7 @@ import { Accordion } from "@pomerico/ui/client";
 import { ImageCarousel } from "@pomerico/ui/client";
 import { FaqJsonLd } from "@pomerico/ui";
 import { clientLogos } from "@/content/shared";
-import { faqHero, allFaqItems } from "@/content/faq";
+import { faqHero, allFaqItems, aiTransformationFaqCategory } from "@/content/faq";
 import { plImageCarouselAriaLabels } from "@/content/ui-labels";
 
 const TITLE = "FAQ – outsourcing, BPO i EOR w Polsce | Pomerico";
@@ -24,7 +24,7 @@ export const metadata: Metadata = withOgImage({
 export default function FAQPage() {
   return (
     <>
-      <FaqJsonLd items={allFaqItems} />
+      <FaqJsonLd items={[...allFaqItems, ...aiTransformationFaqCategory]} />
       {/* Hero w kolorze marki, płynnie przechodzący w biel nad karuzelą logotypów */}
       <section
         className="pt-16 pb-44 text-white"
@@ -62,6 +62,16 @@ export default function FAQPage() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-6">
           <Accordion items={allFaqItems} />
+        </div>
+      </section>
+
+      {/* Kategoria: Transformacja AI */}
+      <section className="bg-gray-bg py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 className="mb-10 font-heading text-3xl font-bold text-dark lg:text-4xl">
+            Transformacja AI
+          </h2>
+          <Accordion items={aiTransformationFaqCategory} />
         </div>
       </section>
     </>
