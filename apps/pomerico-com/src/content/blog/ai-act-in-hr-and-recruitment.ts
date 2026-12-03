@@ -30,7 +30,7 @@ export const aiActInHrAndRecruitment = {
 <li><strong>The GDPR already applies now:</strong> decisions based solely on automated processing which produce legal effects concerning a candidate or similarly significantly affect them are, as a rule, prohibited, subject to the exceptions and safeguards set out in Article 22 GDPR.</li>
 <li><strong>The Digital Omnibus postponed the deadlines, but did not cancel anything.</strong> The time until December 2027 is time for taking an inventory, talking to providers and preparing people.</li>
 </ul>
-<p><em>Legal status as of 5 November 2026. The text was verified by [Olga Zabieglik, attorney-at-law (radca prawny), Pomerico Group]</em></p>
+<p><em>Legal status as of 5 November 2026. The text was verified by [Olga Zabieglik, attorney-at-law, Pomerico Group]</em></p>
 <h2>What applies and from when</h2>
 <p>The AI Act (Regulation (EU) 2024/1689) applies in stages. In July 2026, Regulation (EU) 2026/1744 entered into force, amending the timeline of obligations for high-risk systems and Article 4. It did not repeal the prohibitions concerning AI or the rules on uses in employment. In Poland, the Act on Artificial Intelligence Systems has been in force since 11 August 2026, with some of its provisions in force since 28 October 2026.</p>
 <table>
