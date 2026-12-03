@@ -23,12 +23,12 @@ export const metadata: Metadata = withOgImage({
 });
 import { ImageCarousel } from "@pomerico/ui/client";
 import { clientLogos } from "@/content/shared";
-import { faqHero, faqItems } from "@/content/faq";
+import { faqHero, faqItems, aiTransformationFaqCategory } from "@/content/faq";
 
 export default function FAQPage() {
   return (
     <>
-      <FaqJsonLd items={faqItems} />
+      <FaqJsonLd items={[...faqItems, ...aiTransformationFaqCategory]} />
       {/* Hero */}
       {/* Brand-blue hero (as on other pages) that fades softly into white towards the logo carousel */}
       <section
@@ -67,6 +67,16 @@ export default function FAQPage() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-6">
           <Accordion items={faqItems} />
+        </div>
+      </section>
+
+      {/* Category: AI Transformation */}
+      <section className="bg-gray-bg py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 className="mb-10 font-heading text-3xl font-bold text-dark lg:text-4xl">
+            AI Transformation
+          </h2>
+          <Accordion items={aiTransformationFaqCategory} />
         </div>
       </section>
 
