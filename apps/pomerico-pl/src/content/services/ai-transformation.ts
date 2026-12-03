@@ -17,11 +17,11 @@ export const data: ServicePageData = {
   hero: {
     heading: "Transformacja AI",
     description:
-      "<p><b>Mniej powtarzalnej pracy. AI wbudowana w to, jak Twoje zespoły już pracują.</b></p><p>Pomerico wspiera transformację AI w zespołach finansów, HR i rekrutacji w firmach międzynarodowych i centrach usług wspólnych (SSC). Mapujemy i standaryzujemy procesy, wskazujemy kroki, w których AI może przejąć powtarzalną pracę, i prowadzimy pilotaże AI w Twoich systemach.</p><p>Znamy te procesy od środka: Pomerico prowadzi procesy finansowe, HR i rekrutacyjne dla klientów międzynarodowych, a nasz zespół na co dzień korzysta z narzędzi AI, takich jak Claude i ChatGPT. Gdy praca wykracza poza kompetencje techniczne Twojego zespołu, możemy też zapewnić inżynierów AI.</p>",
+      "<p><b>Mniej powtarzalnej pracy. AI wbudowana w to, jak Twoje zespoły już pracują.</b></p><p>Pomerico wspiera transformację AI w zespołach finansów, HR i rekrutacji w firmach międzynarodowych i centrach usług wspólnych (SSC). Mapujemy i standaryzujemy procesy, wskazujemy kroki, w których AI może przejąć powtarzalną pracę, i prowadzimy pilotaże AI w Twoich systemach.</p><p>Znamy te procesy od środka: Pomerico realizuje zadania z zakresu finansów, HR i rekrutacji dla klientów międzynarodowych, a nasz zespół na co dzień korzysta z narzędzi AI, takich jak Claude i ChatGPT. Gdy praca wykracza poza kompetencje techniczne Twojego zespołu, możemy też zapewnić inżynierów AI.</p>",
     iconList: [
       { bold: "Uporządkowane procesy –", text: "Pomerico mapuje i standaryzuje procesy finansowe, HR i rekrutacyjne przed jakąkolwiek automatyzacją, dzięki czemu AI działa według jednego, uzgodnionego sposobu pracy." },
       { bold: "Szybsza praca rutynowa –", text: "AI przejmuje powtarzalne kroki, a Twój zespół ma więcej czasu na wyjątki i jakość." },
-      { bold: "Bezpieczne i zgodne z przepisami użycie AI –", text: "AI wdrażamy zgodnie z zasadami IT Twojej firmy, z uwzględnieniem RODO i AI Act, a każdą decyzję dotyczącą ludzi podejmuje człowiek." },
+      { bold: "Rzetelne i zgodne z przepisami korzystanie z AI –", text: "AI wdrażamy zgodnie z zasadami IT Twojej firmy, z uwzględnieniem RODO i AI Act, a każdą decyzję dotyczącą ludzi podejmuje człowiek." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
@@ -35,9 +35,9 @@ export const data: ServicePageData = {
     },
     {
       icon: "/images/icon-folders-document-management.png",
-      heading: "Proces opisany na piśmie",
+      heading: "Spisany proces",
       description:
-        "Zanim zaczniemy pracę z AI, opisujemy proces i uzgadniamy go z Twoim zespołem. Nowe osoby i przekazania obowiązków opierają się potem na tym samym opisie.",
+        "Zanim zaczniemy pracę z AI, opisujemy proces i uzgadniamy go z Twoim zespołem. Nowe osoby i osoby przejmujące obowiązki pracują potem według tego samego opisu.",
     },
     {
       icon: "/images/icon-shield-compliance-protection.png",
@@ -61,13 +61,13 @@ export const data: ServicePageData = {
         icon: "/images/icon-checklist-compliance-audit.png",
         heading: "Ocena gotowości na AI",
         description:
-          "Analizujemy jeden proces lub zespół: jak przebiega praca, z jakich systemów i danych korzysta i gdzie AI może pomóc już dziś.",
+          "Analizujemy jeden proces lub zespół: jak przebiega praca, jakie systemy i dane są w niej wykorzystywane i gdzie AI może pomóc już dziś.",
       },
       {
         icon: "/images/icon-workflow-process-automation.png",
         heading: "Mapowanie i standaryzacja procesów",
         description:
-          "Opisujemy krok po kroku, jak naprawdę przebiega praca, wskazujemy, gdzie ucieka czas, i uzgadniamy jeden sposób działania: szablony, zasady, ścieżki akceptacji i jasno określonych właścicieli.",
+          "Opisujemy krok po kroku, jak naprawdę przebiega praca, wskazujemy, gdzie ucieka czas, i uzgadniamy jeden sposób działania: szablony, zasady, ścieżki akceptacji i jasny podział odpowiedzialności.",
       },
       {
         icon: "/images/icon-chart-growth-scalability.png",
@@ -79,7 +79,7 @@ export const data: ServicePageData = {
         icon: "/images/icon-gears-system-integration.png",
         heading: "Pilotaż AI w Twoich systemach",
         description:
-          "Wdrażamy asystentów AI lub automatyzacje dla jednego procesu na Twoich kontach, a potem porównujemy wynik z tym, jak proces działał wcześniej.",
+          "Wdrażamy asystentów AI lub automatyzacje dla jednego procesu w środowisku Twojej firmy, a potem porównujemy wynik z tym, jak proces działał wcześniej.",
       },
       {
         icon: "/images/icon-brain-it-expertise.png",
@@ -96,15 +96,15 @@ export const data: ServicePageData = {
       { bold: "Firmy z zespołami finansowymi lub centrami usług wspólnych –", text: "AP, AR, record-to-report, controlling i raportowanie przy dużej liczbie transakcji." },
       { bold: "Firmy z mocno obciążonymi zespołami HR i rekrutacji –", text: "onboarding, dokumentacja HR, powtarzające się pytania pracowników i administracja rekrutacji." },
       { bold: "Firmy, które mają już narzędzia AI –", text: "ale ich zespoły wciąż wykonują większość codziennej pracy tak samo jak wcześniej." },
-      { bold: "Firmy działające według zasad ustalonych przez centralę –", text: "każde nowe narzędzie i pilotaż musi zatwierdzić grupowe IT i compliance. Pracujemy w Waszym obecnym środowisku, więc takie zatwierdzenie jest łatwiejsze." },
-      { bold: "Firmy, które chcą rosnąć bez dokładania pracy ręcznej –", text: "i wolą odciążyć zespół, niż zatrudniać do powtarzalnych zadań." },
+      { bold: "Firmy działające według zasad ustalonych przez centralę –", text: "każde nowe narzędzie i każdy pilotaż muszą zatwierdzić dział IT i compliance grupy. Pracujemy w Twoim obecnym środowisku, więc łatwiej uzyskać tę zgodę." },
+      { bold: "Firmy, które chcą rosnąć bez dokładania pracy ręcznej –", text: "i wolą odciążyć zespół, zamiast zatrudniać nowe osoby do powtarzalnych zadań." },
     ],
   },
   tagline: {
     preheading: "AI Act",
     heading: "AI w HR i rekrutacji: co dziś wolno",
     description:
-      "Systemy AI służące do selekcji lub oceny kandydatów należą do kategorii wysokiego ryzyka, a wymogi wobec nich obowiązują od 2 grudnia 2027 roku. RODO obowiązuje już teraz. Nasza Legal Partner i nasz CEO wyjaśniają, co to oznacza dla zespołów HR.",
+      "Systemy AI służące do selekcji lub oceny kandydatów należą do kategorii wysokiego ryzyka, a zasadnicze wymogi wobec nich mają być stosowane od 2 grudnia 2027 r. RODO obowiązuje już teraz. Co to oznacza dla zespołów HR, wyjaśniają Legal Partner i CEO Pomerico.",
     cta: { label: "Przeczytaj artykuł", href: "/blog/ai-act-w-hr-i-rekrutacji/" },
   },
   process: {
@@ -119,13 +119,13 @@ export const data: ServicePageData = {
       { number: "01.", heading: "Pierwsza rozmowa", description: "Twoje cele, proces, który chcesz zmienić, i ograniczenia. Bezpłatnie." },
       { number: "02.", heading: "Ocena gotowości na AI", description: "Analizujemy proces, systemy i dane oraz rekomendujemy pierwszy pilotaż." },
       { number: "03.", heading: "Standaryzacja procesu", description: "Przed jakąkolwiek automatyzacją uzgadniamy jeden sposób pracy." },
-      { number: "04.", heading: "Pilotaż na jednym procesie", description: "W Twoich systemach, z porównaniem do tego, jak proces działał wcześniej. Czas trwania ustalamy z Tobą." },
+      { number: "04.", heading: "Pilotaż na jednym procesie", description: "Prowadzony w Twoich systemach; wyniki porównujemy z tym, jak proces działał wcześniej. Czas trwania ustalamy z Tobą." },
       { number: "05.", heading: "Wdrożenie i przekazanie", description: "Rozszerzamy to, co się sprawdziło, przygotowujemy dokumentację i przekazujemy rozwiązanie Twojemu zespołowi." },
     ],
   },
   details: {
     heading: "Gdzie AI pomaga najpierw",
-    subtitle: "Dobre miejsca na start z AI w pracy back office.",
+    subtitle: "Od tych obszarów warto zacząć wdrażanie AI w back office.",
     cards: [
       {
         icon: "/images/icon-checklist-task-management.png",
@@ -136,7 +136,7 @@ export const data: ServicePageData = {
       {
         icon: "/images/icon-id-card-employee-documentation.png",
         heading: "Operacje HR",
-        description: "Onboarding, HR helpdesk, dokumentacja, polityki.",
+        description: "Onboarding, HR helpdesk, dokumentacja, polityki i regulaminy.",
       },
       {
         icon: "/images/icon-recruitment-talent-search.png",
@@ -157,7 +157,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "Co obejmuje ocena gotowości na AI i ile kosztuje?",
     answer:
-      "Analizujemy jeden proces lub zespół: jak przebiega praca, z jakich systemów i danych korzysta i gdzie AI może pomóc. Otrzymujesz opis procesu, listę zastosowań AI z szacowanym nakładem pracy i korzyściami oraz rekomendację pierwszego pilotażu. Zakres i cenę ustalamy po pierwszej rozmowie.",
+      "Analizujemy jeden proces lub zespół: jak przebiega praca, jakie systemy i dane są w niej wykorzystywane i gdzie AI może pomóc. Otrzymujesz opis procesu, listę zastosowań AI z szacowanym nakładem pracy i korzyściami oraz rekomendację pierwszego pilotażu. Zakres i cenę ustalamy po pierwszej rozmowie.",
   },
   {
     question: "Czy przed wdrożeniem AI trzeba opisać procesy?",
@@ -167,7 +167,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "Z jakich narzędzi AI korzystacie?",
     answer:
-      "W naszej pracy używamy Claude i ChatGPT. W projektach u klientów zaczynamy od narzędzi, które już macie, a nowe dobieramy razem z Waszym działem IT.",
+      "Sami na co dzień korzystamy z narzędzi Claude i ChatGPT. W projektach u klientów zaczynamy od narzędzi, z których już korzystasz, a nowe dobieramy razem z Twoim działem IT.",
   },
   {
     question: "Czy pracujecie z SAP?",
@@ -177,21 +177,21 @@ export const faqItems: FAQItem[] = [
   {
     question: "Jak dbacie o bezpieczeństwo danych?",
     answer:
-      "Pracujemy w Waszych systemach i zgodnie z Waszymi politykami bezpieczeństwa, przestrzegamy RODO, a każdą decyzję dotyczącą ludzi podejmuje człowiek.",
+      "Pracujemy w Twoich systemach i zgodnie z Twoimi politykami bezpieczeństwa, przestrzegamy RODO, a każdą decyzję dotyczącą ludzi podejmuje człowiek.",
   },
   {
     question: "Czy AI w rekrutacji jest dozwolona w świetle AI Act?",
-    answer: `Tak, pod pewnymi warunkami. Systemy służące do selekcji lub oceny kandydatów należą do kategorii wysokiego ryzyka, a wymogi wobec nich obowiązują od 2 grudnia 2027 roku. Więcej w naszym artykule <a href="/blog/ai-act-w-hr-i-rekrutacji/" class="${linkClass}">AI Act w HR i rekrutacji</a>.`,
+    answer: `Tak, pod pewnymi warunkami. Systemy służące do selekcji lub oceny kandydatów należą do kategorii wysokiego ryzyka, a zasadnicze wymogi wobec nich mają być stosowane od 2 grudnia 2027 r. Więcej w naszym artykule <a href="/blog/ai-act-w-hr-i-rekrutacji/" class="${linkClass}">AI Act w HR i rekrutacji</a>.`,
   },
   {
     question: "Czy AI zastąpi nasz zespół?",
     answer:
-      "Naszym celem jest odciążenie Twojego zespołu. Ludzie poświęcają mniej czasu na powtarzalne kroki, a więcej na wyjątki i jakość, a decyzje dotyczące ludzi zostają w rękach ludzi.",
+      "Naszym celem jest odciążenie Twojego zespołu. Ludzie poświęcają mniej czasu na powtarzalne kroki, a więcej na wyjątki i jakość. Decyzje dotyczące ludzi nadal podejmują ludzie.",
   },
   {
     question: "Jak mierzycie efekty?",
     answer:
-      "Przed pilotażem sprawdzamy, jak działa proces: wolumeny, czas obsługi, błędy i poprawki. Po pilotażu porównujemy te same wskaźniki, więc widać, co się zmieniło.",
+      "Przed pilotażem mierzymy, jak działa proces: wolumeny, czas obsługi, błędy i poprawki. Po pilotażu porównujemy te same wskaźniki, więc widać, co się zmieniło.",
   },
   {
     question: "Czy możecie zapewnić inżynierów AI do naszego projektu?",

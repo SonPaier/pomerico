@@ -34,7 +34,7 @@ export const data: IndustryPageData = {
     {
       heading: "Transformacja AI w centrach usług wspólnych",
       paragraphs: [
-        "Jeśli Twoje centrum ma już narzędzia AI, a codzienna praca w AP, AR czy raportowaniu wygląda tak samo jak wcześniej, zaczynamy od procesu: opisujemy go, uzgadniamy jeden sposób pracy, szacujemy, gdzie AI pomoże, i prowadzimy pilotaż w Twoich systemach. Jeśli zmiana wymaga dodatkowych rąk do pracy, możemy zapewnić zespół do obsługi procesu, zanim Twój zespół się dostosuje.",
+        "Jeśli Twoje centrum ma już narzędzia AI, a codzienna praca w AP, AR czy raportowaniu wygląda tak samo jak wcześniej, zaczynamy od procesu: opisujemy go, uzgadniamy jeden sposób pracy, szacujemy, gdzie AI pomoże, i prowadzimy pilotaż w Twoich systemach. Jeśli zmiana wymaga dodatkowych rąk do pracy, możemy zapewnić dodatkowe osoby do obsługi procesu, dopóki Twój zespół się nie dostosuje.",
       ],
       link: { label: "Zobacz transformację AI", href: "/oferta/transformacja-ai/" },
     },

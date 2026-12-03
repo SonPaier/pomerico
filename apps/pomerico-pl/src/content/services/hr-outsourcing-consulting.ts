@@ -48,7 +48,7 @@ export const data: ServicePageData = {
       {
         icon: "/images/icon-brain-knowledge-expertise.png",
         heading: "AI w HR",
-        description: "Pomoc w przygotowaniu polityki AI i przegląd narzędzi HR, z których korzystacie, z uwzględnieniem AI Act.",
+        description: "Pomoc w przygotowaniu polityki AI i przegląd narzędzi HR, z których korzysta Twoja firma, z uwzględnieniem AI Act.",
         link: { label: "AI Act w HR i rekrutacji", href: "/blog/ai-act-w-hr-i-rekrutacji/" },
       },
     ],

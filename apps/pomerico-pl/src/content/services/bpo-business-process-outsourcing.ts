@@ -113,6 +113,6 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Czy w BPO korzystacie z AI?",
-    answer: "Tylko tam, gdzie to pomaga i gdzie się na to zgadzasz. AI przejmuje powtarzalne kroki, a nasz zespół sprawdza i zatwierdza każdy wynik."
+    answer: "Tylko tam, gdzie to pomaga, i tylko za Twoją zgodą. AI przejmuje powtarzalne kroki, a nasz zespół sprawdza i zatwierdza każdy wynik."
   },
 ];
