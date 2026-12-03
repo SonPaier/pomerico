@@ -67,10 +67,10 @@ export const data: ServicePageData = {
     },
   ],
   caseStudySlugs: [
-    "hedepys-seamless-launch-in-poland-with-pomerico",
-    "60-hires-1600-applications-40000-people-reached",
-    "comprehensive-hr-transformation-driving-growth",
-    "recruiting-a-strategic-country-sales-manager-for-market-expansion",
+    "hedepy",
+    "60-zatrudnien-1600-aplikacji",
+    "transformacja-hr-datumo",
+    "country-sales-manager-kardex",
   ],
 };
 

@@ -18,6 +18,8 @@ import { PAGE_TEMPLATE_COMMON_LABELS_EN, type PageTemplateCommonLabels } from ".
 
 export interface ServicePageTemplateLabels extends PageTemplateCommonLabels {
   breadcrumbServices: string;
+  /** Services listing link (breadcrumb) */
+  servicesHref: string;
   /** Small red label above the target-audience heading */
   targetAudiencePreheading: string;
   clutchBadgeAlt: string;
@@ -26,6 +28,7 @@ export interface ServicePageTemplateLabels extends PageTemplateCommonLabels {
 export const SERVICE_PAGE_TEMPLATE_LABELS_EN: ServicePageTemplateLabels = {
   ...PAGE_TEMPLATE_COMMON_LABELS_EN,
   breadcrumbServices: "Services",
+  servicesHref: "/services",
   targetAudiencePreheading: "POMERICO GROUP",
   clutchBadgeAlt: "Clutch verified partner – Top HR Outsourcing Company, Poland 2023",
 };
@@ -103,7 +106,7 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbServices, href: "/services" },
+          { label: l.breadcrumbServices, href: l.servicesHref },
           { label: data.title },
         ]}
         siteUrl={siteUrl}

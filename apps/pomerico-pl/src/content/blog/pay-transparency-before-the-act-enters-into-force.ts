@@ -51,7 +51,7 @@ export const payTransparencyBeforeTheActEntersIntoForce = {
 <h2>Zegar już tyka</h2>
 <p>Paradoks obecnej sytuacji polega na tym, że opóźnienie legislacyjne daje przewagę tym, którzy zaczną teraz. Wartościowanie stanowisk i budowę siatki płac można dziś przeprowadzić spokojniej, we własnym tempie i z udziałem zespołu - zamiast odkładać te prace do momentu ogłoszenia ustawy i realizować je w projektowanym sześciomiesięcznym okresie na dostosowanie, równolegle z setkami innych firm szukających w tym czasie ekspertów.</p>
 <p>Jawność wynagrodzeń to temat, w którym prawo, HR i operacje muszą zagrać razem - i dokładnie tak do niego podchodzimy. W Pomerico łączymy doradztwo prawne, wartościowanie stanowisk i budowę siatek płac z codziennym wsparciem HR, w modelu dopasowanym do skali firmy i z przekazaniem narzędzi oraz wiedzy do środka organizacji. Dla firm wchodzących na polski rynek przeprowadzamy ten proces od pierwszego zatrudnienia - tak, by już na starcie uwzględnić obowiązujące wymogi i przygotować się na projektowane zmiany.</p>
-<p><strong>Chcesz sprawdzić, jak daleko Twoja organizacja jest od gotowości? Umów bezpłatną konsultację - przejdziemy przez Twoją sytuację punkt po punkcie i wskażemy, od czego zacząć: <a href="/contact">pomerico.pl/contact</a>.</strong></p>`,
+<p><strong>Chcesz sprawdzić, jak daleko Twoja organizacja jest od gotowości? Umów bezpłatną konsultację - przejdziemy przez Twoją sytuację punkt po punkcie i wskażemy, od czego zacząć: <a href="/kontakt/">pomerico.pl/kontakt</a>.</strong></p>`,
   faq: {
     title: "FAQ: jawność wynagrodzeń w Polsce",
     items: [

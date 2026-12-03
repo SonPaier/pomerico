@@ -13,7 +13,7 @@ export const caseStudiesListingHero = {
 
 export const allCaseStudyCards: CaseStudyCard[] = [
   {
-    slug: "hedepys-seamless-launch-in-poland-with-pomerico",
+    slug: "hedepy",
     title: "Wejście na rynek bez komplikacji: sprawny start Hedepy w Polsce z Pomerico",
     industry: "Opieka zdrowotna / terapia online",
     summary:
@@ -21,7 +21,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     image: "/images/hedepy-case-study-logo.jpg",
   },
   {
-    slug: "comprehensive-hr-transformation-driving-growth",
+    slug: "transformacja-hr-datumo",
     title: "Transformacja HR w Datumo: kompleksowy projekt strategiczny",
     industry: "Technologie",
     industries: ["information-technology"],
@@ -30,7 +30,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     image: "/images/datumo-case-study-logo.jpg",
   },
   {
-    slug: "recruiting-a-strategic-country-sales-manager-for-market-expansion",
+    slug: "country-sales-manager-kardex",
     title: "Rekrutacja strategicznego lidera sprzedaży na potrzeby ekspansji rynkowej",
     industry: "Intralogistyka / automatyzacja magazynów",
     industries: ["intralogistics"],
@@ -39,7 +39,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     image: "/images/kardex-logo.png",
   },
   {
-    slug: "60-hires-1600-applications-40000-people-reached",
+    slug: "60-zatrudnien-1600-aplikacji",
     title: "60 zatrudnionych, 1600 aplikacji, 40 000 osób w zasięgu",
     industry: "Przetwórstwo spożywcze / produkcja",
     industries: ["manufacturing-industry"],
@@ -48,7 +48,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     image: "/images/babord-case-study-logo.png",
   },
   {
-    slug: "how-we-secured-a-quality-control-expert-in-just-weeks",
+    slug: "ekspert-kontroli-jakosci",
     title: "Jak w kilka tygodni pozyskaliśmy eksperta ds. kontroli jakości",
     industry: "Budownictwo przemysłowe",
     industries: ["manufacturing-industry"],
@@ -57,7 +57,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     image: "/images/joong-won-poland-logo.png",
   },
   {
-    slug: "building-a-multidisciplinary-maintenance-team-for-automated-warehousing",
+    slug: "zespol-utrzymania-ruchu-magazyn",
     title: "Budowa interdyscyplinarnego zespołu utrzymania ruchu dla zautomatyzowanego magazynu",
     industry: "Intralogistyka / magazynowanie",
     industries: ["intralogistics"],
@@ -66,7 +66,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     image: "/images/ssi-schaefer-case-study-logo.png",
   },
   {
-    slug: "how-pomerico-ensured-a-successful-succession-and-hired-the-ideal-service-network-leader",
+    slug: "sukcesja-lidera-sieci-serwisowej",
     title:
       "Jak Pomerico zapewniło udaną sukcesję i zatrudniło idealnego lidera sieci serwisowej",
     industry: "Chłodnictwo transportowe / motoryzacja",

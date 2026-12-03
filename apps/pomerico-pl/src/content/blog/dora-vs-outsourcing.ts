@@ -17,7 +17,7 @@ export const doraVsOutsourcing = {
 <p>Krótka odpowiedź brzmi: tak, outsourcing finansowy nadal ma sens. Jednak warunki, na jakich powinien być realizowany, zmieniły się na tyle, że zasługują na rzetelne omówienie – bez marketingowego lukru i bez straszenia biurokracją. Temu służy ten artykuł.</p>
 
 <h2>1. Czym jest DORA – a czym nie jest</h2>
-<p>DORA, czyli rozporządzenie UE 2022/2554 w sprawie operacyjnej odporności cyfrowej sektora finansowego, ma na celu ujednolicenie zasad zarządzania ryzykiem ICT w całej europejskiej branży finansowej. Obejmuje bardzo szeroki krąg podmiotów: <a href="/industries/banking-insurance">banki, zakłady ubezpieczeń</a>, instytucje płatnicze, fundusze inwestycyjne, dostawców usług w zakresie kryptoaktywów oraz – co istotne – zewnętrznych dostawców usług ICT wspierających te podmioty.</p>
+<p>DORA, czyli rozporządzenie UE 2022/2554 w sprawie operacyjnej odporności cyfrowej sektora finansowego, ma na celu ujednolicenie zasad zarządzania ryzykiem ICT w całej europejskiej branży finansowej. Obejmuje bardzo szeroki krąg podmiotów: <a href="/branze/bankowosc-i-ubezpieczenia/">banki, zakłady ubezpieczeń</a>, instytucje płatnicze, fundusze inwestycyjne, dostawców usług w zakresie kryptoaktywów oraz – co istotne – zewnętrznych dostawców usług ICT wspierających te podmioty.</p>
 <p>Na wstępie kluczowe jest zrozumienie jednej rzeczy: DORA nie jest regulacją zakazującą outsourcingu. Wręcz przeciwnie – zakłada, że instytucje finansowe będą korzystać z zewnętrznych dostawców, i reguluje, jak taką współpracą zarządzać.</p>
 <p>Środek ciężkości rozporządzenia stanowią przede wszystkim:</p>
 <ul>
@@ -94,7 +94,7 @@ export const doraVsOutsourcing = {
 </ul>
 
 <h2>7. Kilka słów o tym, jak podchodzimy do tego w Pomerico</h2>
-<p>W Pomerico od lat budujemy <a href="/services/finance-outsourcing-contracting">modele outsourcingu finansowego</a> dla europejskich firm – w tym dla podmiotów regulowanych działających w sektorze finansowym. Dobrze znamy te pytania, bo zadają je nasi klienci: CFO, Heads of Finance i Heads of Back Office, którzy szukają partnera zdolnego do pracy w środowisku regulowanym.</p>
+<p>W Pomerico od lat budujemy <a href="/oferta/outsourcing-finansow/">modele outsourcingu finansowego</a> dla europejskich firm – w tym dla podmiotów regulowanych działających w sektorze finansowym. Dobrze znamy te pytania, bo zadają je nasi klienci: CFO, Heads of Finance i Heads of Back Office, którzy szukają partnera zdolnego do pracy w środowisku regulowanym.</p>
 <p>W praktyce oznacza to, że nasi klienci mogą oczekiwać od nas m.in.:</p>
 <ul>
 <li>przejrzystości w zakresie używanych systemów ICT i naszego łańcucha podwykonawców,</li>

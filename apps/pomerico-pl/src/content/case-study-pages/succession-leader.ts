@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "Sukcesja i lider sieci serwisowej Thermo King | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "how-pomerico-ensured-a-successful-succession-and-hired-the-ideal-service-network-leader",
+  slug: "sukcesja-lidera-sieci-serwisowej",
   title:
     "Jak Pomerico zapewniło udaną sukcesję i zatrudniło idealnego lidera sieci serwisowej",
   metaDescription:

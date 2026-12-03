@@ -7,6 +7,8 @@ interface ContactInfoProps {
   contextMessage?: string;
   label?: string;
   ctaLabel?: string;
+  /** Target of the consultation button */
+  ctaHref?: string;
 }
 
 export function ContactInfo({
@@ -14,6 +16,7 @@ export function ContactInfo({
   contextMessage,
   label = "Contact us",
   ctaLabel = "Book a Free Consultation",
+  ctaHref = "/contact#book-consultation",
 }: ContactInfoProps) {
   return (
     <div className="min-w-[320px] rounded-lg border border-dark/5 bg-white p-8">
@@ -82,7 +85,7 @@ export function ContactInfo({
       </div>
 
       <Link
-        href="/contact#book-consultation"
+        href={ctaHref}
         className="mt-5 block w-full rounded bg-primary-red px-4 py-2.5 text-center font-ui text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:bg-primary-red/90"
       >
         {ctaLabel}

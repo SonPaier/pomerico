@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { plAlternates } from "@/lib/routes";
 import Link from "next/link";
 import Image from "next/image";
 import { CounterSection } from "@pomerico/ui/client";
@@ -27,7 +28,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: "/" },
+  alternates: plAlternates("/"),
   openGraph: { title: TITLE, description: DESCRIPTION },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
@@ -66,13 +67,13 @@ export default function Home() {
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
-                href="/contact#book-consultation"
+                href="/kontakt/#book-consultation"
                 className="inline-flex items-center gap-2 rounded bg-primary-red px-8 py-4 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-primary-red/90"
               >
                 Umów konsultację
               </Link>
               <Link
-                href="/services"
+                href="/oferta/"
                 className="inline-flex items-center gap-2 rounded border border-white px-8 py-4 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/10"
               >
                 Nasze kompetencje
@@ -102,7 +103,7 @@ export default function Home() {
           <ServiceCardGrid cards={homepageServiceCards} linkLabel="Dowiedz się więcej" />
           <div className="mt-10 text-center">
             <Link
-              href="/services"
+              href="/oferta/"
               className="inline-flex items-center gap-2 rounded border border-primary-blue px-8 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-primary-blue transition-colors hover:bg-primary-blue hover:text-white"
             >
               Zobacz wszystkie usługi
@@ -206,6 +207,8 @@ export default function Home() {
         viewLabel="Zobacz case study"
         tagline="Precyzyjne rozwiązania dla nowoczesnego biznesu."
         exploreLabel="Zobacz wszystkie realizacje"
+        basePath="/realizacje"
+        pathSuffix="/"
         defaultTag="CASE STUDY"
       />
 
@@ -236,7 +239,7 @@ export default function Home() {
           <Accordion items={faqItems} defaultOpen={0} />
           <div className="mt-8 text-center">
             <Link
-              href="/faq"
+              href="/faq/"
               className="inline-flex items-center gap-2 font-ui text-sm font-semibold text-primary-blue hover:underline"
             >
               Zobacz wszystkie pytania

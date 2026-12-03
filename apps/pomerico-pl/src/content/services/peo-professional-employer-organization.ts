@@ -192,9 +192,9 @@ export const peoComparisonTable: ComparisonTableProps = {
     },
   ],
   ctaLabel: "Porozmawiaj z nami – bezpłatna konsultacja →",
-  ctaHref: "/contact",
+  ctaHref: "/kontakt/",
   ctaSecondaryLabel: "Dowiedz się więcej o EOR →",
-  ctaSecondaryHref: "/services/eor-employer-of-record",
+  ctaSecondaryHref: "/oferta/employer-of-record-eor/",
   footnote:
     "Nadal masz wątpliwości? W praktyce większość firm, które dopiero wchodzą do Polski, zaczyna od EOR ze względu na szybkość i prostotę, a po założeniu własnej spółki przechodzi na PEO. Pomerico wspiera oba etapy – i przejście między nimi.",
   notSureLabel: plComparisonNotSureLabel,
@@ -256,10 +256,10 @@ export const data: ServicePageData = {
     },
   ],
   caseStudySlugs: [
-    "hedepys-seamless-launch-in-poland-with-pomerico",
-    "comprehensive-hr-transformation-driving-growth",
-    "recruiting-a-strategic-country-sales-manager-for-market-expansion",
-    "60-hires-1600-applications-40000-people-reached",
+    "hedepy",
+    "transformacja-hr-datumo",
+    "country-sales-manager-kardex",
+    "60-zatrudnien-1600-aplikacji",
   ],
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import { heroFadeStyle } from "@pomerico/ui";
 import { Accordion } from "@pomerico/ui/client";
@@ -15,7 +16,7 @@ const DESCRIPTION =
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: "/faq" },
+  alternates: plAlternates("/faq/"),
   openGraph: { title: TITLE, description: DESCRIPTION },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 });

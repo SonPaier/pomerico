@@ -15,6 +15,8 @@ import { PAGE_TEMPLATE_COMMON_LABELS_EN, type PageTemplateCommonLabels } from ".
 
 export interface IndustryPageTemplateLabels extends PageTemplateCommonLabels {
   breadcrumbIndustries: string;
+  /** Industries listing link (breadcrumb) */
+  industriesHref: string;
   trustedBy: string;
   /** Used when the page data has no `servicesHeading` */
   servicesHeading: string;
@@ -23,6 +25,7 @@ export interface IndustryPageTemplateLabels extends PageTemplateCommonLabels {
 export const INDUSTRY_PAGE_TEMPLATE_LABELS_EN: IndustryPageTemplateLabels = {
   ...PAGE_TEMPLATE_COMMON_LABELS_EN,
   breadcrumbIndustries: "Industries",
+  industriesHref: "/industries",
   trustedBy: "Trusted by industry leaders",
   servicesHeading: "Our Services",
 };
@@ -52,7 +55,7 @@ export function IndustryPageTemplate({ data, allCaseStudyCards, submitAction, fa
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbIndustries, href: "/industries" },
+          { label: l.breadcrumbIndustries, href: l.industriesHref },
           { label: data.title },
         ]}
         siteUrl={siteUrl}

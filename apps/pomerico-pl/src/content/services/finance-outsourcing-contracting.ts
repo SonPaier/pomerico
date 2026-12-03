@@ -138,10 +138,10 @@ export const data: ServicePageData = {
     },
   ],
   caseStudySlugs: [
-    "hedepys-seamless-launch-in-poland-with-pomerico",
-    "comprehensive-hr-transformation-driving-growth",
-    "recruiting-a-strategic-country-sales-manager-for-market-expansion",
-    "60-hires-1600-applications-40000-people-reached",
+    "hedepy",
+    "transformacja-hr-datumo",
+    "country-sales-manager-kardex",
+    "60-zatrudnien-1600-aplikacji",
   ],
 };
 
@@ -160,7 +160,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Czy wspieracie w sprawach podatkowych i prawnych?",
-    answer: "Tak. Nasze doradztwo prawne i podatkowe obejmuje umowy o pracę i zgodność z prawem pracy, RODO, podatki od wynagrodzeń i ZUS, optymalizację podatkową dla pracowników i współpracowników oraz zakładanie spółki w Polsce. Więcej informacji znajdziesz na stronie <a href=\"/services/business-consulting-tax-law\">Doradztwo biznesowe, podatkowe i prawne</a>."
+    answer: "Tak. Nasze doradztwo prawne i podatkowe obejmuje umowy o pracę i zgodność z prawem pracy, RODO, podatki od wynagrodzeń i ZUS, optymalizację podatkową dla pracowników i współpracowników oraz zakładanie spółki w Polsce. Więcej informacji znajdziesz na stronie <a href=\"/oferta/consulting-biznesowy/\">Doradztwo biznesowe, podatkowe i prawne</a>."
   },
   {
     question: "Czy automatyzujecie procesy finansowe?",

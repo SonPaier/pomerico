@@ -16,7 +16,7 @@ export const whatAnSscFinanceManagerReallyWantsToHear = {
   featuredImageAlt:
     "Dwoje specjalistów ds. finansów przeglądających dokumenty w nowoczesnym biurze",
   content: `<p>Rozmawiam z menedżerami finansowymi regularnie. Nie tylko po to, żeby powiedzieć im, co oferuje Pomerico – przede wszystkim po to, żeby zrozumieć, jak wygląda ich praca od środka.</p>
-<p>Po dziesiątkach takich rozmów z osobami zarządzającymi zespołami F&amp;A w <a href="/industries/shared-services-bpo">polskich centrach usług wspólnych</a> – SSC, BSC, GBS – mam jedno wyraźne spostrzeżenie:</p>
+<p>Po dziesiątkach takich rozmów z osobami zarządzającymi zespołami F&amp;A w <a href="/branze/centra-uslug-wspolnych-bpo/">polskich centrach usług wspólnych</a> – SSC, BSC, GBS – mam jedno wyraźne spostrzeżenie:</p>
 <p><strong>Większość rozmów partnerskich zaczyna się od złego miejsca. I obie strony to czują.</strong></p>
 <p>Ten artykuł jest próbą nazwania tego wprost – bez owijania w bawełnę.</p>
 
@@ -51,7 +51,7 @@ export const whatAnSscFinanceManagerReallyWantsToHear = {
 
 <h2>Co z tego wynika dla współpracy z Pomerico?</h2>
 <p>Nie piszę tego artykułu, żeby powiedzieć, że Pomerico robi wszystko inaczej niż konkurencja. Piszę go, bo te zasady są dla nas punktem wyjścia – nie celem do osiągnięcia.</p>
-<p>Zanim komukolwiek zaproponujemy współpracę, staramy się zrozumieć, czy w ogóle ma sens. Nie każde SSC potrzebuje <a href="/services/finance-outsourcing-contracting">tego, co oferujemy</a>. Nie każdy moment jest właściwy. I nie każda rozmowa powinna kończyć się ofertą.</p>
+<p>Zanim komukolwiek zaproponujemy współpracę, staramy się zrozumieć, czy w ogóle ma sens. Nie każde SSC potrzebuje <a href="/oferta/outsourcing-finansow/">tego, co oferujemy</a>. Nie każdy moment jest właściwy. I nie każda rozmowa powinna kończyć się ofertą.</p>
 <p>Ale jeśli jesteś finance managerem i czytasz ten artykuł z myślą „to brzmi jak opis mojego ostatniego spotkania z dostawcą” – to może właśnie warto porozmawiać o tym, jak ta rozmowa mogłaby wyglądać inaczej.</p>`,
   faq: {
     title: "FAQ: współpraca z finance managerami w SSC",

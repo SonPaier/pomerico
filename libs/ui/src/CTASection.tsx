@@ -6,6 +6,8 @@ export interface CTASectionLabels {
   intro: string;
   points: { title: string; desc: string }[];
   badgesAlt: string;
+  /** Trust badges graphic under the points (rendered white) */
+  badgesImage: string;
   /** Texts of the form on the right */
   form?: Partial<CTAFormLabels>;
 }
@@ -20,6 +22,7 @@ export const CTA_SECTION_LABELS_EN: CTASectionLabels = {
     { title: "Efficiency proven by numbers", desc: "2,500+ projects delivered, 85% of clients in long-term cooperation." },
   ],
   badgesAlt: "Trusted partner since 2015 – Team Stability, Founded in 2015, Business Partner",
+  badgesImage: "/images/pomerico-trusted-partner-badges.svg",
 };
 
 export interface CTASectionProps {
@@ -61,7 +64,7 @@ export function CTASection({ submitAction, labels }: CTASectionProps) {
 
             <div className="mt-10 border-t border-white/10 pt-8">
               <Image
-                src="/images/pomerico-trusted-partner-badges.svg"
+                src={l.badgesImage}
                 alt={l.badgesAlt}
                 width={384}
                 height={60}

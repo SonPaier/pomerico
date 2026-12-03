@@ -13,6 +13,10 @@ export interface CaseStudyGridProps {
   exploreLabel?: string;
   /** Tag shown when a card has no industry */
   defaultTag?: string;
+  /** Path of the case studies listing; cards link to `${basePath}/${slug}${pathSuffix}` */
+  basePath?: string;
+  /** "/" on sites with trailing-slash URLs (pomerico.pl) */
+  pathSuffix?: string;
 }
 
 export function CaseStudyGrid({
@@ -23,6 +27,8 @@ export function CaseStudyGrid({
   tagline = "High-precision solutions for the modern corporate landscape.",
   exploreLabel = "Explore All Insights",
   defaultTag = "CASE STUDY",
+  basePath = "/case-studies",
+  pathSuffix = "",
 }: CaseStudyGridProps) {
   return (
     <section className="bg-gray-bg py-20">
@@ -41,7 +47,7 @@ export function CaseStudyGrid({
             return (
               <Link
                 key={cs.slug}
-                href={`/case-studies/${cs.slug}`}
+                href={`${basePath}/${cs.slug}${pathSuffix}`}
                 className={`group flex flex-col justify-between rounded-lg border border-dark/5 bg-white p-8 transition-all hover:border-primary-blue/20 ${
                   isLarge ? "sm:row-span-1" : ""
                 } ${
@@ -87,7 +93,7 @@ export function CaseStudyGrid({
             {tagline}
           </p>
           <Link
-            href="/case-studies"
+            href={`${basePath}${pathSuffix}`}
             className="inline-flex items-center gap-2 rounded-lg bg-primary-blue px-8 py-3.5 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-primary-blue/90"
           >
             {exploreLabel}

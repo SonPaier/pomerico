@@ -7,7 +7,7 @@ export const faqHero = {
 };
 
 // Pierwsze 7 pytań z FAQ pomerico.com (pokazywane na stronie głównej).
-// Pełna lista (strona /faq): allFaqItems na końcu pliku.
+// Pełna lista (strona /faq/): allFaqItems na końcu pliku.
 
 export const faqItems: FAQItem[] = [
   {
@@ -109,5 +109,5 @@ const moreFaqItems: FAQItem[] = [
   },
 ];
 
-/** Pełna lista pytań (strona /faq) – kolejność jak na pomerico.com. */
+/** Pełna lista pytań (strona /faq/) – kolejność jak na pomerico.com. */
 export const allFaqItems: FAQItem[] = [...faqItems, ...moreFaqItems];

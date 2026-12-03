@@ -62,6 +62,11 @@ function formatDisplayDate(date: string, locale: string): string {
 export interface BlogPostTemplateLabels {
   breadcrumbHome: string;
   breadcrumbBlog: string;
+  /** Blog listing link (breadcrumb) */
+  blogHref: string;
+  /** Post URL = postPathPrefix + slug + pathSuffix (links to other posts, JSON-LD) */
+  postPathPrefix: string;
+  pathSuffix: string;
   breadcrumbAria: string;
   writtenBy: string;
   linkedin: string;
@@ -76,6 +81,9 @@ export interface BlogPostTemplateLabels {
 export const BLOG_POST_TEMPLATE_LABELS_EN: BlogPostTemplateLabels = {
   breadcrumbHome: "Home",
   breadcrumbBlog: "Blog",
+  blogHref: "/blog",
+  postPathPrefix: "/blog/",
+  pathSuffix: "",
   breadcrumbAria: "Breadcrumb",
   writtenBy: "Written by",
   linkedin: "LinkedIn",
@@ -133,7 +141,7 @@ export function BlogPostTemplate({
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${siteUrl}/blog/${slug}`,
+      "@id": `${siteUrl}${l.postPathPrefix}${slug}${l.pathSuffix}`,
     },
   };
 
@@ -147,7 +155,7 @@ export function BlogPostTemplate({
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbBlog, href: "/blog" },
+          { label: l.breadcrumbBlog, href: l.blogHref },
           { label: post.title },
         ]}
         siteUrl={siteUrl}
@@ -279,7 +287,7 @@ export function BlogPostTemplate({
             {relatedPosts.map((p) => (
               <Link
                 key={p.slug}
-                href={`/blog/${p.slug}`}
+                href={`${l.postPathPrefix}${p.slug}${l.pathSuffix}`}
                 className="group block overflow-hidden rounded-lg border border-dark/5 bg-white transition-colors hover:border-primary-blue/20"
               >
                 <div className="relative aspect-[2/1] overflow-hidden">

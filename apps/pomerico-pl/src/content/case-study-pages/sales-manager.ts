@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "Rekrutacja Country Sales Managera dla Kardex | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "recruiting-a-strategic-country-sales-manager-for-market-expansion",
+  slug: "country-sales-manager-kardex",
   title: "Rekrutacja strategicznego Country Sales Managera na potrzeby ekspansji rynkowej",
   metaDescription:
     "Jak Pomerico zrekrutowało Country Sales Managera dla Kardex w procesie executive search – ponad 1600 kandydatów i trzech najlepszych finalistów.",

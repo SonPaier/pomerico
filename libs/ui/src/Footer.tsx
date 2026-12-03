@@ -49,6 +49,8 @@ export interface FooterProps {
   labels?: {
     contactUs?: string;
     bookConsultation?: string;
+    /** Target of the consultation button (default /contact#book-consultation) */
+    bookConsultationHref?: string;
     consentPreferences?: string;
     linkedinAria?: string;
     clutchAlt?: string;
@@ -87,6 +89,7 @@ export function Footer({
             person={contactPerson}
             label={labels?.contactUs}
             ctaLabel={labels?.bookConsultation}
+            ctaHref={labels?.bookConsultationHref}
           />
         </div>
       </div>

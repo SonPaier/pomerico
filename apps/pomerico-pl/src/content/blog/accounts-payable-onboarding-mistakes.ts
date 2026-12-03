@@ -15,7 +15,7 @@ export const accountsPayableOnboardingMistakes = {
   featuredImageAlt:
     "Dwie osoby z zespołu wspólnie sprawdzają fakturę przy biurku w biurze",
   content: `<p>Kieruję zespołem Accounts Payable i jedno wiem na pewno: pierwsze tygodnie nowej osoby w zespole kształtują jakość jej pracy na wiele miesięcy – a często na lata.</p>
-<p>W poprzednim artykule pisałam o tym, <a href="/blog/recruiting-for-an-accounts-payable-team">na co zwracam uwagę, rekrutując do zespołu AP</a>. Zatrudnienie właściwej osoby to jednak tylko połowa sukcesu. Ten tekst dotyczy drugiej połowy: błędów, które najczęściej widzę w onboardingu w AP, i tego, co u nas sprawdza się zamiast nich.</p>
+<p>W poprzednim artykule pisałam o tym, <a href="/blog/rekrutacja-do-zespolu-accounts-payable/">na co zwracam uwagę, rekrutując do zespołu AP</a>. Zatrudnienie właściwej osoby to jednak tylko połowa sukcesu. Ten tekst dotyczy drugiej połowy: błędów, które najczęściej widzę w onboardingu w AP, i tego, co u nas sprawdza się zamiast nich.</p>
 
 <h2>Błąd 1: Onboarding skupiony wyłącznie na narzędziach</h2>
 <p>Nowa osoba dostaje dostępy do systemów, konto e-mail, może krótkie szkolenie z ERP – i na tym koniec. Problem w tym, że AP to nie tylko „wklepywanie faktur”. To rozumienie, jak dokumenty przepływają przez całą organizację: kto co akceptuje, dlaczego dany dostawca ma inne terminy płatności i jak wygląda proces wyjaśniania rozbieżności.</p>
@@ -95,5 +95,5 @@ export const accountsPayableOnboardingMistakes = {
     ],
   },
   contentAfterFaq: `<h2>Budujesz lub rozbudowujesz zespół AP w Polsce?</h2>
-<p>W Pomerico Group pomagamy międzynarodowym firmom budować zespoły finansowe w Polsce – poprzez <a href="/services/recruitment-services-rpo">rekrutację specjalistów finansowych</a> oraz <a href="/services/finance-outsourcing-contracting">outsourcing i kontraktowanie w finansach</a>, w tym specjalistów Accounts Payable. Jeśli Twój dział AP działa pod presją, przeczytaj artykuł <a href="/blog/accounts-payable-under-pressure">Accounts Payable pod presją</a> lub <a href="/contact#book-consultation">umów bezpłatną konsultację</a> z naszym zespołem.</p>`,
+<p>W Pomerico Group pomagamy międzynarodowym firmom budować zespoły finansowe w Polsce – poprzez <a href="/oferta/agencja-rekrutacyjna/">rekrutację specjalistów finansowych</a> oraz <a href="/oferta/outsourcing-finansow/">outsourcing i kontraktowanie w finansach</a>, w tym specjalistów Accounts Payable. Jeśli Twój dział AP działa pod presją, przeczytaj artykuł <a href="/blog/accounts-payable-pod-presja/">Accounts Payable pod presją</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a> z naszym zespołem.</p>`,
 };

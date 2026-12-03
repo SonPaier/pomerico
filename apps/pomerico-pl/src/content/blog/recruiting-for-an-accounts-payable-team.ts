@@ -15,7 +15,7 @@ export const recruitingForAnAccountsPayableTeam = {
   featuredImageAlt: "Rozmowa kwalifikacyjna na stanowisko w dziale Accounts Payable",
   content: `<h2>Kogo naprawdę szukam, rekrutując do zespołu Accounts Payable</h2>
 <p>Rekrutując nowe osoby, łatwo zauważyć, że instynktownie szuka się tych samych słów: „SAP”, „Excel”, „terminowe płatności”. Ale gdy się nad tym zastanowić – to nie jest lista, która mówi mi cokolwiek o człowieku. To lista, która mówi tylko, czego ktoś się nauczył. A po latach zarządzania pracą w AP (Accounts Payable, czyli rozliczaniu zobowiązań wobec dostawców) wiem już, że umiejętności techniczne to najłatwiejszy element tej układanki. Resztę znacznie trudniej dostrzec na papierze.</p>
-<p>Postanowiłam więc spisać, na co faktycznie zwracam uwagę, gdy <a href="/services/recruitment-services-rpo">rekrutuję kogoś do zespołu odpowiedzialnego za zobowiązania</a>. Nie jako gotowy przepis, bo taki nie istnieje, ale jako coś, co może się przydać innym liderom AP – albo osobom, które zastanawiają się, czy ta ścieżka kariery jest dla nich.</p>
+<p>Postanowiłam więc spisać, na co faktycznie zwracam uwagę, gdy <a href="/oferta/agencja-rekrutacyjna/">rekrutuję kogoś do zespołu odpowiedzialnego za zobowiązania</a>. Nie jako gotowy przepis, bo taki nie istnieje, ale jako coś, co może się przydać innym liderom AP – albo osobom, które zastanawiają się, czy ta ścieżka kariery jest dla nich.</p>
 
 <h2>Dokładność, która nie jest perfekcjonizmem</h2>
 <p>Na pierwszy rzut oka wydaje się, że dobry specjalista AP musi być skrupulatny do przesady. I rzeczywiście – błąd w numerze rachunku bankowego czy kwocie faktury może kosztować firmę realne pieniądze i realny stres. Z czasem nauczyłam się jednak odróżniać dwie rzeczy: dokładność i perfekcjonizm.</p>
@@ -42,7 +42,7 @@ export const recruitingForAnAccountsPayableTeam = {
 <p>Równie ważne jak to, co sprawdzam, jest to, czego świadomie nie traktuję jako wymogu. Nie oczekuję wszechstronnego doświadczenia w każdym obszarze AP – wolę kogoś z solidnymi podstawami, kto chce się rozwijać, niż osobę, która wie wszystko, ale brakuje jej ciekawości. Nie oczekuję też, że ktoś będzie idealnie pewny siebie na rozmowie. Stres w procesie rekrutacji jest naturalny i wolę zobaczyć autentyczną, trochę zdenerwowaną osobę niż wyuczoną prezentację.</p>
 
 <h2>Na koniec</h2>
-<p>Dla mnie rekrutacja do AP przypomina trochę kompletowanie zespołu, który ma strzec pieniędzy firmy, a jednocześnie codziennie rozmawiać z ludźmi po obu stronach – wewnątrz i na zewnątrz organizacji. <a href="/blog/accounts-payable-onboarding-mistakes">Luki w umiejętnościach technicznych da się uzupełnić</a>. Trudniej wykształcić dokładność połączoną ze spokojem, uczciwość i gotowość do zadawania pytań. I właśnie te cechy po tylu latach mówią mi, czy dana osoba sprawdzi się w tym zespole na dłużej, czy tylko przez pierwsze kilka miesięcy.</p>`,
+<p>Dla mnie rekrutacja do AP przypomina trochę kompletowanie zespołu, który ma strzec pieniędzy firmy, a jednocześnie codziennie rozmawiać z ludźmi po obu stronach – wewnątrz i na zewnątrz organizacji. <a href="/blog/bledy-w-onboardingu-accounts-payable/">Luki w umiejętnościach technicznych da się uzupełnić</a>. Trudniej wykształcić dokładność połączoną ze spokojem, uczciwość i gotowość do zadawania pytań. I właśnie te cechy po tylu latach mówią mi, czy dana osoba sprawdzi się w tym zespole na dłużej, czy tylko przez pierwsze kilka miesięcy.</p>`,
   faq: {
     title: "FAQ: rekrutacja do zespołu Accounts Payable",
     items: [

@@ -21,13 +21,13 @@ export default function NotFound() {
             Strona główna
           </Link>
           <Link
-            href="/services"
+            href="/oferta/"
             className="inline-flex items-center gap-2 rounded border border-primary-blue px-6 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-primary-blue transition-colors hover:bg-primary-blue hover:text-white"
           >
             Nasze usługi
           </Link>
           <Link
-            href="/contact"
+            href="/kontakt/"
             className="inline-flex items-center gap-2 rounded border border-primary-blue px-6 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-primary-blue transition-colors hover:bg-primary-blue hover:text-white"
           >
             Kontakt

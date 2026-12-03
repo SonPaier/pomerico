@@ -9,32 +9,31 @@ import {
 
 const baseUrl = "https://pomerico.pl";
 
-// Blog posts and case studies – same slugs as on pomerico.com (Polish versions live at the
-// same paths). Dates are the English publication dates, "DD/MM/YYYY".
+// Blog posts and case studies – Polish slugs (see src/lib/routes.ts); URLs end with "/". Dates are the English publication dates, "DD/MM/YYYY".
 // TODO: once src/content/blog/listing.ts and src/content/case-studies/listing.ts exist in
 // this app, build these lists from them instead.
 const blogPosts: { slug: string; date: string }[] = [
-  { slug: "ai-act-in-hr-and-recruitment", date: "23/11/2026" },
-  { slug: "pay-transparency-before-the-act-enters-into-force", date: "18/11/2026" },
-  { slug: "accounts-payable-process-documentation", date: "27/10/2026" },
-  { slug: "accounts-payable-onboarding-mistakes", date: "21/10/2026" },
-  { slug: "polish-sscs-and-scandinavian-expectations", date: "13/10/2026" },
-  { slug: "recruiting-for-an-accounts-payable-team", date: "08/10/2026" },
-  { slug: "what-an-ssc-finance-manager-really-wants-to-hear", date: "06/10/2026" },
-  { slug: "hiring-in-poland", date: "30/09/2026" },
-  { slug: "accounts-payable-under-pressure", date: "03/06/2026" },
-  { slug: "how-to-hire-more-effectively", date: "24/02/2026" },
-  { slug: "dora-vs-outsourcing", date: "24/02/2026" },
+  { slug: "ai-act-w-hr-i-rekrutacji", date: "23/11/2026" },
+  { slug: "jawnosc-wynagrodzen", date: "18/11/2026" },
+  { slug: "dokumentacja-procesow-accounts-payable", date: "27/10/2026" },
+  { slug: "bledy-w-onboardingu-accounts-payable", date: "21/10/2026" },
+  { slug: "polskie-ssc-a-oczekiwania-skandynawow", date: "13/10/2026" },
+  { slug: "rekrutacja-do-zespolu-accounts-payable", date: "08/10/2026" },
+  { slug: "czego-chce-uslyszec-finance-manager-ssc", date: "06/10/2026" },
+  { slug: "zatrudnienie-w-polsce", date: "30/09/2026" },
+  { slug: "accounts-payable-pod-presja", date: "03/06/2026" },
+  { slug: "jak-rekrutowac-skuteczniej", date: "24/02/2026" },
+  { slug: "dora-a-outsourcing", date: "24/02/2026" },
 ];
 
 const caseStudies = [
-  "hedepys-seamless-launch-in-poland-with-pomerico",
-  "comprehensive-hr-transformation-driving-growth",
-  "building-a-multidisciplinary-maintenance-team-for-automated-warehousing",
-  "how-pomerico-ensured-a-successful-succession-and-hired-the-ideal-service-network-leader",
-  "how-we-secured-a-quality-control-expert-in-just-weeks",
-  "60-hires-1600-applications-40000-people-reached",
-  "recruiting-a-strategic-country-sales-manager-for-market-expansion",
+  "hedepy",
+  "transformacja-hr-datumo",
+  "zespol-utrzymania-ruchu-magazyn",
+  "sukcesja-lidera-sieci-serwisowej",
+  "ekspert-kontroli-jakosci",
+  "60-zatrudnien-1600-aplikacji",
+  "country-sales-manager-kardex",
 ];
 
 /** "DD/MM/YYYY" → Date; undefined (no <lastmod>) on a malformed or out-of-range date. */
@@ -52,14 +51,14 @@ type Entry = MetadataRoute.Sitemap[number];
 
 /** Priority and change frequency by path, as on pomerico.com. */
 function pageEntry(path: string): Entry {
-  const url = path === "/" ? baseUrl : `${baseUrl}${path}`;
+  const url = path === "/" ? `${baseUrl}/` : `${baseUrl}${path}`;
   if (path === "/") return { url, changeFrequency: "weekly", priority: 1 };
-  if (path === "/about-us" || path === "/services") return { url, changeFrequency: "monthly", priority: 0.9 };
-  if (path === "/case-studies") return { url, changeFrequency: "weekly", priority: 0.8 };
-  if (path === "/industries" || path === "/contact") return { url, changeFrequency: "monthly", priority: 0.8 };
-  if (path === "/blog") return { url, changeFrequency: "weekly", priority: 0.6 };
-  if (path === "/faq") return { url, changeFrequency: "monthly", priority: 0.5 };
-  if (path === "/privacy-policy" || path === "/gdpr-information-clause")
+  if (path === "/o-nas/" || path === "/oferta/") return { url, changeFrequency: "monthly", priority: 0.9 };
+  if (path === "/realizacje/") return { url, changeFrequency: "weekly", priority: 0.8 };
+  if (path === "/branze/" || path === "/kontakt/") return { url, changeFrequency: "monthly", priority: 0.8 };
+  if (path === "/blog/") return { url, changeFrequency: "weekly", priority: 0.6 };
+  if (path === "/faq/") return { url, changeFrequency: "monthly", priority: 0.5 };
+  if (path === "/polityka-prywatnosci/" || path === "/klauzula-informacyjna/")
     return { url, changeFrequency: "yearly", priority: 0.2 };
   return { url, changeFrequency: "monthly", priority: 0.7 }; // service and industry pages
 }
@@ -77,13 +76,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...paths.map(pageEntry),
     ...blogPosts.map((post) => ({
-      url: `${baseUrl}/blog/${post.slug}`,
+      url: `${baseUrl}/blog/${post.slug}/`,
       lastModified: parsePostDate(post.date),
       changeFrequency: "monthly" as const,
       priority: 0.5,
     })),
     ...caseStudies.map((slug) => ({
-      url: `${baseUrl}/case-studies/${slug}`,
+      url: `${baseUrl}/realizacje/${slug}/`,
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

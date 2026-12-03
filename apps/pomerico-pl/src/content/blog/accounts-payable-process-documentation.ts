@@ -36,7 +36,7 @@ export const accountsPayableProcessDocumentation = {
 <p>Takie podejście ma jeszcze jedną zaletę. Kiedy ludzie piszą procedury do własnych zadań, zaczynają dostrzegać rzeczy, które dotąd robili na autopilocie. Czasem okazuje się, że jakiś krok w ogóle nie jest potrzebny albo że dwie osoby robią to samo na dwa różne sposoby.</p>
 
 <h2>Dokumentacja to nie jednorazowy projekt</h2>
-<p>Największą pułapką jest traktowanie dokumentacji jak projektu z datą zakończenia. Zrobione, odhaczone, zapomniane. <a href="/services/bpo-business-process-outsourcing">Procesy AP</a> zmieniają się razem z systemami, dostawcami i przepisami, więc nieaktualizowana instrukcja w ciągu roku zaczyna bardziej wprowadzać w błąd, niż pomagać.</p>
+<p>Największą pułapką jest traktowanie dokumentacji jak projektu z datą zakończenia. Zrobione, odhaczone, zapomniane. <a href="/oferta/outsourcing-procesow-biznesowych-bpo/">Procesy AP</a> zmieniają się razem z systemami, dostawcami i przepisami, więc nieaktualizowana instrukcja w ciągu roku zaczyna bardziej wprowadzać w błąd, niż pomagać.</p>
 <p>U nas sprawdził się prosty nawyk: przy każdej zmianie procesu ostatnim krokiem jest aktualizacja dokumentacji – a nie miły dodatek „jak będzie czas”. Wprowadziliśmy też kwartalny przegląd instrukcji. Nie po to, żeby przepisywać wszystko od zera, ale żeby sprawdzić, czy nadal odpowiadają rzeczywistości.</p>
 
 <h2>Archiwizacja to część procesu, a nie dodatek</h2>
@@ -61,7 +61,7 @@ export const accountsPayableProcessDocumentation = {
 </ul>
 
 <h2>To się po prostu opłaca</h2>
-<p>Dobra dokumentacja AP nie jest spektakularna. Nikt nie dostaje za nią nagrody i nie trafia ona do prezentacji dla zarządu. Ale to dzięki niej <a href="/blog/accounts-payable-onboarding-mistakes">onboarding nowej osoby w zespole</a> przebiega szybciej, zastępstwa urlopowe nie zamieniają się w chaos, a audyt nie staje się wykopaliskami archeologicznymi.</p>
+<p>Dobra dokumentacja AP nie jest spektakularna. Nikt nie dostaje za nią nagrody i nie trafia ona do prezentacji dla zarządu. Ale to dzięki niej <a href="/blog/bledy-w-onboardingu-accounts-payable/">onboarding nowej osoby w zespole</a> przebiega szybciej, zastępstwa urlopowe nie zamieniają się w chaos, a audyt nie staje się wykopaliskami archeologicznymi.</p>
 <p>Gdybym miała dać jedną radę zespołom, które dopiero zaczynają porządkować swoją dokumentację, brzmiałaby tak: nie próbujcie opisać wszystkiego naraz. Zacznijcie od procesu, który generuje najwięcej pytań lub błędów, i zróbcie z niego jedną dobrą, przetestowaną instrukcję. Reszta przyjdzie z czasem – ale ten pierwszy krok pokazuje zespołowi, że to naprawdę ma sens.</p>`,
   faq: {
     title: "FAQ: dokumentacja procesów accounts payable",
@@ -90,5 +90,5 @@ export const accountsPayableProcessDocumentation = {
     ],
   },
   contentAfterFaq: `<h2>Potrzebujesz wsparcia dla zespołu AP w Polsce?</h2>
-<p>W Pomerico Group wspieramy międzynarodowe firmy w zakresie <a href="/services/finance-outsourcing-contracting">outsourcingu i kontraktowania w finansach w Polsce</a> – w tym specjalistami Accounts Payable, którzy mogą wesprzeć Twój zespół w okresach przejściowych lub podczas dłuższych nieobecności. Przeczytaj więcej o <a href="/blog/accounts-payable-under-pressure">odporności operacyjnej w AP</a> lub <a href="/contact#book-consultation">umów bezpłatną konsultację</a>.</p>`,
+<p>W Pomerico Group wspieramy międzynarodowe firmy w zakresie <a href="/oferta/outsourcing-finansow/">outsourcingu i kontraktowania w finansach w Polsce</a> – w tym specjalistami Accounts Payable, którzy mogą wesprzeć Twój zespół w okresach przejściowych lub podczas dłuższych nieobecności. Przeczytaj więcej o <a href="/blog/accounts-payable-pod-presja/">odporności operacyjnej w AP</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a>.</p>`,
 };

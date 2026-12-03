@@ -22,6 +22,10 @@ export interface CaseStudyLayoutLabels {
   results: string;
   breadcrumbHome: string;
   breadcrumbCaseStudies: string;
+  /** Case studies listing link (breadcrumb) */
+  caseStudiesHref: string;
+  /** Link of the "view all services" button */
+  servicesHref: string;
   breadcrumbAria: string;
   testimonialHeading?: string;
   testimonialCardLabels?: TestimonialCardLabels;
@@ -41,6 +45,8 @@ export const CASE_STUDY_LAYOUT_LABELS_EN: CaseStudyLayoutLabels = {
   results: "Results & Outcomes",
   breadcrumbHome: "Home",
   breadcrumbCaseStudies: "Case Studies",
+  caseStudiesHref: "/case-studies",
+  servicesHref: "/services",
   breadcrumbAria: "Breadcrumb",
 };
 
@@ -211,7 +217,7 @@ export function CaseStudyLayout({ data, allCaseStudyCards, submitAction, labels,
           heading={data.tagline.heading}
           description={data.tagline.description}
           ctaLabel={l.viewAllServices}
-          ctaHref="/services"
+          ctaHref={l.servicesHref}
         />
       )}
 
@@ -240,7 +246,7 @@ export function CaseStudyLayout({ data, allCaseStudyCards, submitAction, labels,
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbCaseStudies, href: "/case-studies" },
+          { label: l.breadcrumbCaseStudies, href: l.caseStudiesHref },
           { label: data.title },
         ]}
         siteUrl={siteUrl}

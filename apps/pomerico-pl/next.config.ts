@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // URLs end with "/" like on the old WordPress pomerico.pl (/o-nas/, /kontakt/…),
+  // so indexed addresses stay identical after the migration. /o-nas → /o-nas/ (308).
+  trailingSlash: true,
   experimental: {
     serverActions: {
       // Contact form accepts attachments (10 MB/file, 25 MB total in actions/contact.ts);

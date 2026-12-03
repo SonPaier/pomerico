@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "60 zatrudnionych dla Babord VAP – case study | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "60-hires-1600-applications-40000-people-reached",
+  slug: "60-zatrudnien-1600-aplikacji",
   title: "60 zatrudnionych, 1600 aplikacji, 40 000 osób w zasięgu",
   metaDescription:
     "Jak Pomerico zrekrutowało ponad 60 osób na nową linię przetwórstwa ryb Babord VAP – dzięki pracy z lokalną społecznością, pracy w terenie i sourcingowi.",

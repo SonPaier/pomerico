@@ -3,10 +3,10 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 
-// Links to /contact#book-consultation first land at the top of the contact
+// Links to /kontakt/#book-consultation first land at the top of the contact
 // page, then glide down to the form. The hash deliberately matches no element
 // id, so the browser doesn't jump straight there on its own.
-const CONTACT_PATH = "/contact";
+const CONTACT_PATH = "/kontakt/";
 const TRIGGER_HASH = "#book-consultation";
 const FORM_ID = "consultation-form";
 const DELAY_MS = 500;
@@ -29,7 +29,7 @@ export function ConsultationScroll() {
   const pathname = usePathname();
   const pending = useRef(false);
 
-  // Direct visit to /contact#book-consultation (typed or opened in a new tab).
+  // Direct visit to /kontakt/#book-consultation (typed or opened in a new tab).
   useEffect(() => {
     if (window.location.hash === TRIGGER_HASH) pending.current = true;
   }, []);

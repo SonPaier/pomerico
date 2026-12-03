@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import { heroFadeStyle } from "@pomerico/ui";
 import Image from "next/image";
@@ -14,7 +15,7 @@ const DESCRIPTION =
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: "/blog" },
+  alternates: plAlternates("/blog/"),
   openGraph: { title: TITLE, description: DESCRIPTION },
 });
 
@@ -59,7 +60,7 @@ export default function BlogPage() {
             {blogPosts.map((post) => (
               <Link
                 key={post.slug}
-                href={`/blog/${post.slug}`}
+                href={`/blog/${post.slug}/`}
                 className="group block overflow-hidden rounded-lg border border-dark/5 bg-white transition-colors hover:border-primary-blue/20"
               >
                 <div className="relative aspect-[2/1] overflow-hidden">

@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "Zespół utrzymania ruchu dla SSI Schäfer | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "building-a-multidisciplinary-maintenance-team-for-automated-warehousing",
+  slug: "zespol-utrzymania-ruchu-magazyn",
   title: "Budowa interdyscyplinarnego zespołu utrzymania ruchu dla zautomatyzowanego magazynu",
   metaDescription:
     "Jak Pomerico zbudowało od zera 35-osobowy zespół utrzymania ruchu dla zautomatyzowanego magazynu SSI Schäfer w 3 miesiące – w czasie o połowę krótszym od planowanego.",

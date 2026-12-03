@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "Kierownik kontroli jakości w kilka tygodni | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "how-we-secured-a-quality-control-expert-in-just-weeks",
+  slug: "ekspert-kontroli-jakosci",
   title: "Jak w kilka tygodni pozyskaliśmy eksperta ds. kontroli jakości",
   metaDescription:
     "Jak Pomerico w kilka tygodni zrekrutowało Quality Control Managera dla Joong Won Poland – po tym, jak cztery inne agencje odmówiły realizacji zlecenia.",

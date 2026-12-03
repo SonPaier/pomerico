@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
     languages: {
-      pl: "https://pomerico.pl",
+      pl: "https://pomerico.pl/",
       en: "https://pomerico.com",
       "x-default": "https://pomerico.com",
     },
@@ -90,7 +90,7 @@ export default function RootLayout({
           navigation={mainNav}
           ctaLabel="BEZPŁATNA KONSULTACJA"
           ctaLabelMobile="KONSULTACJA"
-          ctaHref="/contact#book-consultation"
+          ctaHref="/kontakt/#book-consultation"
           topBarPhones={[
             { label: "PL", number: phones.pl.display },
           ]}
@@ -111,6 +111,7 @@ export default function RootLayout({
             clutchAlt: "Odznaka Clutch – wyróżniona firma",
             contactUs: "Kontakt",
             bookConsultation: "Umów bezpłatną konsultację",
+            bookConsultationHref: "/kontakt/#book-consultation",
             consentPreferences: "Ustawienia cookies",
             linkedinAria: "Pomerico na LinkedIn",
           }}

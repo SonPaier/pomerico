@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "Transformacja HR w Datumo – case study | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "comprehensive-hr-transformation-driving-growth",
+  slug: "transformacja-hr-datumo",
   title: "Transformacja HR w Datumo: kompleksowy projekt strategiczny",
   metaDescription:
     "Jak Pomerico przeprowadziło dla Datumo transformację HR obejmującą ponad 17 etapów: systemy rekrutacji, employer branding, struktura organizacyjna i wskaźniki HR.",

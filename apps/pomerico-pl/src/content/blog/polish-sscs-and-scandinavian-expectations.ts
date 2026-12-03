@@ -14,13 +14,13 @@ export const polishSscsAndScandinavianExpectations = {
   featuredImage: "/images/polish-sscs-and-scandinavian-expectations-featured.webp",
   featuredImageAlt:
     "Sala spotkań z mapą Europy oraz symbolami euro i złotego na ścianie",
-  content: `<p>Gdy skandynawska firma decyduje się otworzyć centrum usług wspólnych w Polsce – albo <a href="/services/finance-outsourcing-contracting">przekazać procesy finansowe i HR</a> polskiemu partnerowi – pierwsza rozmowa zwykle krąży wokół kosztów.</p>
+  content: `<p>Gdy skandynawska firma decyduje się otworzyć centrum usług wspólnych w Polsce – albo <a href="/oferta/outsourcing-finansow/">przekazać procesy finansowe i HR</a> polskiemu partnerowi – pierwsza rozmowa zwykle krąży wokół kosztów.</p>
 <p>To naturalne. Różnica w wynagrodzeniach między Polską a Danią, Szwecją czy Norwegią wciąż jest znacząca. Polska gospodarka, infrastruktura biurowa w Trójmieście (Gdańsk, Gdynia, Sopot), Krakowie czy Warszawie, dostęp do wykształconych kadr ze znajomością języków – wszystko to brzmi jak gotowy business case.</p>
 <p>Jednak po kilku latach pracy na styku polskich zespołów operacyjnych i skandynawskich organizacji macierzystych widzę wyraźnie: <strong>o długoterminowym sukcesie tej współpracy rzadko decyduje to, co widać w arkuszu kosztów.</strong></p>
 <p>Decyduje kultura. A konkretniej – to, czy obie strony rozumieją, że pracują według różnych założeń co do tego, jak wygląda dobra współpraca.</p>
 
 <h2>Co Skandynawowie rozumieją przez „partnera”</h2>
-<p>W duńskim, szwedzkim i norweskim modelu pracy partnerstwo to nie <a href="/blog/what-an-ssc-finance-manager-really-wants-to-hear">słowo z oferty handlowej</a>. To opis oczekiwanej relacji między organizacjami.</p>
+<p>W duńskim, szwedzkim i norweskim modelu pracy partnerstwo to nie <a href="/blog/czego-chce-uslyszec-finance-manager-ssc/">słowo z oferty handlowej</a>. To opis oczekiwanej relacji między organizacjami.</p>
 <p>Oznacza to kilka rzeczy, które na początku nie muszą być oczywiste dla polskich zespołów SSC:</p>
 <p><strong>Płaska hierarchia po stronie klienta.</strong> Duński CFO nie oczekuje, że polska strona będzie się z nim kontaktować przez pośredników. Szwedzki Finance Director nie będzie budował relacji przez długi łańcuch eskalacji. Norweska firma oczekuje, że osoba wykonująca pracę może bezpośrednio skontaktować się z decydentem – bez formalnego pośrednictwa.</p>
 <p>Polski model organizacyjny bywa pod tym względem inny. Przyzwyczajone do hierarchii raportowania polskie zespoły często czekają na „zgodę”, by porozmawiać z kimś wyżej postawionym po stronie klienta. Skandynawowie odczytują to jako brak zaangażowania albo sygnał, że coś jest ukrywane.</p>
@@ -45,7 +45,7 @@ export const polishSscsAndScandinavianExpectations = {
 <p>Warto powiedzieć to wprost: polska kultura pracy wnosi do tej współpracy elementy, które Skandynawowie naprawdę cenią.</p>
 <p><strong>Elastyczność operacyjna.</strong> Polskie zespoły są przyzwyczajone do pracy w warunkach zmieniających się priorytetów, niestandardowych zleceń i procesów ad hoc. Skandynawska firma, która chce szybko uruchomić nową operację albo obsłużyć szczyty wolumenu, znajdzie w Polsce zdolność do szybkiego działania, której nie zawsze ma u siebie.</p>
 <p><strong>Kompetencje językowe.</strong> Polscy specjaliści F&amp;A władający angielskim, duńskim, szwedzkim czy norweskim to realny atut – i to nie przypadek. Zwłaszcza Trójmiasto, z historią powiązań z rynkiem nordyckim, kształci profesjonalistów, którzy potrafią pracować w tej kulturze.</p>
-<p><strong>Wysoki poziom wiedzy merytorycznej.</strong> Polskie uczelnie ekonomiczne i kilkanaście lat budowania <a href="/industries/shared-services-bpo">ekosystemu SSC w Polsce</a> wykształciły pokolenie finansistów, którzy rozumieją procesy end-to-end, znają MSSF (IFRS) i potrafią pracować w systemach takich jak SAP czy Workday. To nie „tani zasób”. To kompetentny zasób w niższej cenie.</p>
+<p><strong>Wysoki poziom wiedzy merytorycznej.</strong> Polskie uczelnie ekonomiczne i kilkanaście lat budowania <a href="/branze/centra-uslug-wspolnych-bpo/">ekosystemu SSC w Polsce</a> wykształciły pokolenie finansistów, którzy rozumieją procesy end-to-end, znają MSSF (IFRS) i potrafią pracować w systemach takich jak SAP czy Workday. To nie „tani zasób”. To kompetentny zasób w niższej cenie.</p>
 
 <h2>Jak to przekłada się na współpracę w praktyce</h2>
 <p>Z moich obserwacji wynika, że organizacje, którym najlepiej udaje się zbudować trwałą relację polsko-skandynawską, robią wspólnie kilka rzeczy:</p>

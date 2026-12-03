@@ -2,14 +2,14 @@ import type { BlogPostCard } from "@pomerico/content";
 
 export type { BlogPostCard };
 
-// Lista wpisów na /blog i w sekcji „Więcej artykułów” pod każdym wpisem.
+// Lista wpisów na /blog/ i w sekcji „Więcej artykułów” pod każdym wpisem.
 // Kolejność i slugi jak na pomerico.com. Daty w formacie "DD/MM/YYYY"
-// (strona /blog i BlogPostTemplate wyświetlają je w formacie pl-PL).
+// (strona /blog/ i BlogPostTemplate wyświetlają je w formacie pl-PL).
 // Tytuł wpisu służy też jako tekst alternatywny miniatury.
 
 export const blogPosts: BlogPostCard[] = [
   {
-    slug: "ai-act-in-hr-and-recruitment",
+    slug: "ai-act-w-hr-i-rekrutacji",
     title:
       "AI Act w HR i rekrutacji: co już wolno, a czego nie",
     description:
@@ -20,7 +20,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Outsourcing HR, Rekrutacja, Compliance",
   },
   {
-    slug: "pay-transparency-before-the-act-enters-into-force",
+    slug: "jawnosc-wynagrodzen",
     title:
       "Jawność wynagrodzeń: ustawy jeszcze nie ma, ale obowiązki już są. Co zrobić, zanim wejdzie w życie?",
     description:
@@ -31,7 +31,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Outsourcing HR, Compliance, Zarządzanie",
   },
   {
-    slug: "accounts-payable-process-documentation",
+    slug: "dokumentacja-procesow-accounts-payable",
     title:
       "Dokumentacja procesów Accounts Payable: dlaczego dobra procedura AP jest na wagę złota",
     description:
@@ -42,7 +42,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, Accounts Payable, Dokumentacja procesów",
   },
   {
-    slug: "accounts-payable-onboarding-mistakes",
+    slug: "bledy-w-onboardingu-accounts-payable",
     title:
       "Onboarding w Accounts Payable: 7 błędów, których warto unikać w pierwszych tygodniach pracy nowej osoby w zespole",
     description:
@@ -53,7 +53,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, Accounts Payable, Onboarding",
   },
   {
-    slug: "polish-sscs-and-scandinavian-expectations",
+    slug: "polskie-ssc-a-oczekiwania-skandynawow",
     title:
       "Polskie SSC a skandynawskie oczekiwania – dlaczego kultura liczy się bardziej niż kurs EUR/PLN",
     description:
@@ -64,7 +64,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, BPO, Shared Services",
   },
   {
-    slug: "recruiting-for-an-accounts-payable-team",
+    slug: "rekrutacja-do-zespolu-accounts-payable",
     title: "Rekrutacja w Accounts Payable",
     description:
       "Czego naprawdę szuka Accounts Payable Manager, rekrutując do zespołu Accounts Payable – dokładności, spokoju pod presją zamknięcia miesiąca, ciekawości liczb i uczciwości.",
@@ -74,7 +74,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, Księgowość, Rekrutacja, Zarządzanie",
   },
   {
-    slug: "what-an-ssc-finance-manager-really-wants-to-hear",
+    slug: "czego-chce-uslyszec-finance-manager-ssc",
     title:
       "Co Finance Manager w SSC naprawdę chce usłyszeć od partnera outsourcingowego (a czego nie)",
     description:
@@ -85,7 +85,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, BPO, Shared Services",
   },
   {
-    slug: "hiring-in-poland",
+    slug: "zatrudnienie-w-polsce",
     title:
       "Chcesz zatrudnić kogoś w Polsce? Oto co musisz zrobić, zanim podpiszesz umowę",
     description:
@@ -96,7 +96,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Outsourcing HR, EOR, Compliance",
   },
   {
-    slug: "accounts-payable-under-pressure",
+    slug: "accounts-payable-pod-presja",
     title:
       "Accounts Payable pod presją: odporność operacyjna w finansach z perspektywy lidera",
     description:
@@ -107,7 +107,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, BPO, Księgowość, Zarządzanie",
   },
   {
-    slug: "how-to-hire-more-effectively",
+    slug: "jak-rekrutowac-skuteczniej",
     title: "Jak rekrutować skuteczniej",
     description:
       "Praktyczne sposoby na skuteczniejszą rekrutację – od zdefiniowania roli i pozyskiwania kandydatów po onboarding i retencję. Eksperckie porady HR od Pomerico Group.",
@@ -117,7 +117,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Rekrutacja i HR",
   },
   {
-    slug: "dora-vs-outsourcing",
+    slug: "dora-a-outsourcing",
     title:
       "DORA a outsourcing finansowy: co naprawdę musisz wiedzieć, zanim podpiszesz kolejną umowę",
     description:

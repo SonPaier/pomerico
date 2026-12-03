@@ -69,10 +69,10 @@
 ## Mapa strony
 
 - Strona główna: https://pomerico.pl
-- O nas: https://pomerico.pl/about-us
-- Usługi: https://pomerico.pl/services
-- Branże: https://pomerico.pl/industries
-- Case studies: https://pomerico.pl/case-studies
-- Blog: https://pomerico.pl/blog
-- FAQ: https://pomerico.pl/faq
-- Kontakt: https://pomerico.pl/contact
+- O nas: https://pomerico.pl/o-nas/
+- Usługi: https://pomerico.pl/oferta/
+- Branże: https://pomerico.pl/branze/
+- Case studies: https://pomerico.pl/realizacje/
+- Blog: https://pomerico.pl/blog/
+- FAQ: https://pomerico.pl/faq/
+- Kontakt: https://pomerico.pl/kontakt/

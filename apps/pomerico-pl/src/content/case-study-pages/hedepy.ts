@@ -3,7 +3,7 @@ import type { CaseStudyPageData } from "@pomerico/content";
 export const seoTitle = "Wejście Hedepy na rynek polski – case study | Pomerico";
 
 export const data: CaseStudyPageData = {
-  slug: "hedepys-seamless-launch-in-poland-with-pomerico",
+  slug: "hedepy",
   title: "Wejście na rynek bez komplikacji: sprawny start Hedepy w Polsce z Pomerico",
   metaDescription:
     "Jak Pomerico pomogło czeskiej platformie terapii online Hedepy wejść do Polski z EOR i wsparciem prawnym, podatkowym i operacyjnym – bez zakładania spółki.",
