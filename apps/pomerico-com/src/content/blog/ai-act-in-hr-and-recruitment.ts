@@ -130,7 +130,7 @@ export const aiActInHrAndRecruitment = {
 <h2>How we approach this at Pomerico</h2>
 <p>AI supports our HR processes. However, the decision about a candidate is always made by a recruiter.</p>
 <p>The same approach can be applied in AI transformation projects: first a process map and a risk analysis of each use, then the selection of a tool and the design of genuine human oversight. We design human oversight from the outset, rather than adding it after deployment.</p>
-<p>If you want to check where AI in your HR or shared services centre helps and where it already evaluates people, see our <strong>AI Transformation</strong> service or <strong><a href="/contact">book a short call</a></strong>.</p>`,
+<p>If you want to check where AI in your HR or shared services centre helps and where it already evaluates people, see our <strong><a href="/services/ai-transformation">AI Transformation</a></strong> service or <strong><a href="/contact">book a short call</a></strong>.</p>`,
   faq: {
     title: "FAQ: the AI Act in HR and recruitment",
     items: [
