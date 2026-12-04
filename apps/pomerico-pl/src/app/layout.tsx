@@ -21,6 +21,10 @@ import "./globals.css";
 
 const GTM_ID = "GTM-5TQ3M3L";
 
+// GTM (and the GA4 tags inside it) loads only on the live Vercel production deployment,
+// so visits to localhost and preview URLs don't end up in pomerico.pl's real analytics.
+const IS_PRODUCTION = process.env.VERCEL_ENV === "production";
+
 const openSans = Open_Sans({
   subsets: ["latin", "latin-ext"],
   weight: ["300", "400", "500", "600", "700", "800"],
@@ -77,8 +81,8 @@ export default function RootLayout({
   return (
     <html lang="pl" className={openSans.variable}>
       <body className="font-body text-dark">
-        <Analytics gtmId={GTM_ID} />
-        <GtmNoScript gtmId={GTM_ID} />
+        {IS_PRODUCTION && <Analytics gtmId={GTM_ID} />}
+        {IS_PRODUCTION && <GtmNoScript gtmId={GTM_ID} />}
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:rounded focus:bg-primary-blue focus:px-4 focus:py-2 focus:text-white"
