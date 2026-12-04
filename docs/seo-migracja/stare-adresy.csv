@@ -1,0 +1,30 @@
+stary_adres,stary_title,zrodlo,nowy_adres,decyzja,pewnosc,uwagi
+/,Pomerico – Outsourcing Partner | BPO | RPO | HR | Agencja rekrutacyjna,sitemap+crawl,/,zostaje,pewne,
+/o-nas/,O nas - Pomerico,sitemap+crawl,/o-nas/,zostaje,pewne,
+/kontakt/,Kontakt - Pomerico,sitemap+crawl,/kontakt/,zostaje,pewne,
+/realizacje/,Realizacje - Pomerico,sitemap+crawl,/realizacje/,zostaje,pewne,
+/oferta/,Oferta,sitemap,/oferta/,zostaje,pewne,
+/oferta/hr-outsourcing/,Outsourcing HR - Pomerico,sitemap+crawl,/oferta/hr-outsourcing/,zostaje,pewne,
+/oferta/agencja-rekrutacyjna/,Agencja rekrutacyjna,sitemap,/oferta/agencja-rekrutacyjna/,zostaje,pewne,
+/oferta/consulting-biznesowy/,Consulting biznesowy - Pomerico,sitemap+crawl,/oferta/consulting-biznesowy/,zostaje,pewne,
+/polityka-prywatnosci/,Polityka prywatności - Pomerico,sitemap+crawl,/polityka-prywatnosci/,zostaje,pewne,
+/klauzula-informacyjna/,Klauzula informacyjna - Pomerico,sitemap+crawl,/klauzula-informacyjna/,zostaje,pewne,
+/blog/,Blog,sitemap,/blog/,zostaje,pewne,
+/oferta/oferta-dla-biznesu/,Dla biznesu - Pomerico,sitemap+crawl,/oferta/,301,pewne,ogólna strona oferty dla firm
+/realizacje_home/,Realizacje (archiwum),sitemap,/realizacje/,301,pewne,
+/realizacje_home/hedepy/,Hedepy,sitemap,/realizacje/hedepy/,301,pewne,ten sam klient
+/realizacje_home/z-wiezy-dentysta/,Z Wieży Dentysta - Pomerico,sitemap,/realizacje/,301,pewne,brak tej realizacji na nowej stronie
+/realizacje_home/joong-won/,Joong Won - Pomerico,sitemap,/realizacje/,301,pewne,brak tej realizacji na nowej stronie
+/realizacje_home/schafer/,Schafer - Pomerico,sitemap,/realizacje/,301,pewne,brak tej realizacji na nowej stronie
+/category/consulting/,Consulting - Pomerico,sitemap,/blog/,301,pewne,
+/category/doradztwo/,Doradztwo,sitemap,/blog/,301,pewne,
+/category/szkolenia/,Szkolenia,sitemap,/blog/,301,pewne,
+/dzien-dobry-1/,Dzień dobry 1 - Pomerico,sitemap,/blog/,301,do decyzji,wygląda na wpis testowy; 410 jeśli bez ruchu w GSC
+/dzien-dobry-2/,Dzień dobry 2,sitemap,/blog/,301,do decyzji,wygląda na wpis testowy; 410 jeśli bez ruchu w GSC
+/dzien-dobry-3/,Dzień dobry 3,sitemap,/blog/,301,do decyzji,wygląda na wpis testowy; 410 jeśli bez ruchu w GSC
+/dzien-dobry-4/,Dzień dobry 4 - Pomerico,sitemap,/blog/,301,do decyzji,wygląda na wpis testowy; 410 jeśli bez ruchu w GSC
+/oferta/agencja-rekrutacyjna-it/,Skuteczna Agencja Rekrutacyjna IT - Pomerico,sitemap,/oferta/agencja-rekrutacyjna/,301,do decyzji,alternatywa: /branze/it/ lub /oferta/it-contracting/
+/oferta/zarzadzanie-sprzetem-it/,Zarządzanie sprzętem IT - Pomerico,sitemap+crawl,/oferta/,301,do decyzji,brak odpowiednika; alternatywa: /oferta/it-contracting/
+/oferta/klient-indywidualny/,Dla klienta indywidualnego - Pomerico,sitemap+crawl,/oferta/,301,do decyzji,brak odpowiednika na nowej stronie
+/dolacz-do-nas/,Dołącz do nas - Pomerico,sitemap+crawl,/kontakt/,301,do decyzji,nowa strona nie ma zakładki kariera
+/znajdz-prace/,Znajdź pracę - Pomerico (H1: Dla kandydatów),sitemap+crawl,/kontakt/,301,do decyzji,nowa strona nie ma strony dla kandydatów
