@@ -28,6 +28,23 @@ const nextConfig: NextConfig = {
         destination: "https://pomerico.pl/:path*",
         permanent: true,
       },
+      // Old WordPress pomerico.pl URLs → new pages (approved map: docs/seo-migracja/stare-adresy.csv).
+      // Never remove these: external links and bookmarks to the old URLs live on for years.
+      { source: "/oferta/oferta-dla-biznesu", destination: "/oferta/", permanent: true },
+      { source: "/oferta/agencja-rekrutacyjna-it", destination: "/oferta/agencja-rekrutacyjna/", permanent: true },
+      { source: "/oferta/zarzadzanie-sprzetem-it", destination: "/oferta/", permanent: true },
+      { source: "/oferta/klient-indywidualny", destination: "/oferta/", permanent: true },
+      { source: "/dolacz-do-nas", destination: "/kontakt/", permanent: true },
+      { source: "/znajdz-prace", destination: "/kontakt/", permanent: true },
+      { source: "/realizacje_home/hedepy", destination: "/realizacje/hedepy/", permanent: true },
+      { source: "/realizacje_home/:slug*", destination: "/realizacje/", permanent: true },
+      { source: "/category/:slug*", destination: "/blog/", permanent: true },
+    ];
+  },
+  async rewrites() {
+    return [
+      // WordPress template test posts ("Lorem Ipsum", 2022, no traffic): answer 410 Gone.
+      { source: "/dzien-dobry-:n(1|2|3|4)", destination: "/api/gone" },
     ];
   },
 };
