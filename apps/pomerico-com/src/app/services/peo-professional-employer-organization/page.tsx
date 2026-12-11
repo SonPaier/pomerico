@@ -23,6 +23,8 @@ import { ComparisonTable } from "@pomerico/ui";
 import { clutchBadge } from "@/content/shared";
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
+import { RelatedServices } from "@pomerico/ui";
 
 
 const metaTitle = "PEO Poland – Professional Employer Organization | Pomerico";
@@ -163,6 +165,7 @@ export default function Page() {
       </section>
 
       {/* Bottom CTA */}
+      <RelatedServices cards={relatedServices("peo-professional-employer-organization")} />
       <CTASection submitAction={submitContactForm} />
     </>
   );

@@ -15,6 +15,8 @@ import { FaqJsonLd } from "@pomerico/ui";
 import { clutchBadge } from "@/content/shared";
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
+import { RelatedServices } from "@pomerico/ui";
 
 
 const metaTitle = "HR Outsourcing Poland | HR Consulting & Services | Pomerico";
@@ -187,6 +189,7 @@ export default function Page() {
       </section>
 
       {/* Bottom CTA */}
+      <RelatedServices cards={relatedServices("hr-outsourcing-consulting")} />
       <CTASection submitAction={submitContactForm} />
     </>
   );

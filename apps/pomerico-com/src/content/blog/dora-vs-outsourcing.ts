@@ -31,7 +31,7 @@ export const doraVsOutsourcing = {
 <p><strong>Important principle:</strong> a financial institution that uses ICT services provided by an external entity never waives its responsibility for compliance with DORA. Responsibility remains with the financial institution — regardless of how well the contract with the provider is structured.</p>
 
 <h2>2. When does your financial provider become an ICT provider?</h2>
-<p>This question turns out to be more difficult than it may seem. Modern outsourcing of financial processes — accounting, controlling, payroll, management reporting — is almost always based on IT systems. This means that your BPO partner may fall within the definition of a third-party ICT service provider under DORA.</p>
+<p>This question turns out to be more difficult than it may seem. Modern outsourcing of financial processes — accounting, controlling, payroll, management reporting — is almost always based on IT systems. This means that your <a href="/services/bpo-business-process-outsourcing">BPO partner</a> may fall within the definition of a third-party ICT service provider under DORA.</p>
 <p>DORA defines ICT services broadly: as digital and data services provided on an ongoing basis through ICT systems. At the same time, the regulation includes the principle of proportionality — the intensity of obligations depends on whether a given service supports functions that are critical or important to the operations of the financial entity.</p>
 <p>In practice, this means that before signing your next outsourcing agreement, you should answer several fundamental questions:</p>
 <ul>

@@ -70,7 +70,7 @@ export const data: ServicePageData = {
 export const faqItems: FAQItem[] = [
   {
     question: "How is EOR + On-Site different from regular EOR?",
-    answer: "It combines the legal simplicity of EoR with a physical office and team presence in Poland. You get employees legally hired by Pomerico but working daily on-site in a dedicated office - just like your own branch, but without the overhead."
+    answer: "It combines the legal simplicity of <a href=\"/services/eor-employer-of-record\" class=\"font-semibold text-primary-blue underline\">EoR</a> with a physical office and team presence in Poland. You get employees legally hired by Pomerico but working daily on-site in a dedicated office - just like your own branch, but without the overhead."
   },
   {
     question: "Can Pomerico set up and manage office operations?",
@@ -78,7 +78,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Why is EoR + On-Site valuable for Nordic and EU companies?",
-    answer: "Because Poland is only an hour's flight away from Copenhagen or Stockholm, making it a cost-effective nearshore hub. With Pomerico, you gain local execution with international standards."
+    answer: "Because Poland is only an hour's flight away from Copenhagen or Stockholm, making it a cost-effective <a href=\"/services/nearshoring-in-poland\" class=\"font-semibold text-primary-blue underline\">nearshore hub</a>. With Pomerico, you gain local execution with international standards."
   },
   {
     question: "Can EOR support temporary, seasonal or project-based onsite hiring?",

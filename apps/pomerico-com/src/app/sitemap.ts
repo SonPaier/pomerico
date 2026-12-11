@@ -29,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "eor-employer-of-record",
     "eor-on-site",
     "recruitment-services-rpo",
-    "it-contracting",
     "market-entry-in-poland",
     "business-consulting-tax-law",
     "nearshoring-in-poland",

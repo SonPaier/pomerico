@@ -13,7 +13,8 @@ import { TaglineSection } from "../TaglineSection";
 import { Breadcrumbs } from "../Breadcrumbs";
 import { Accordion } from "../Accordion";
 import { FaqJsonLd } from "../FaqJsonLd";
-import type { CaseStudyCard } from "@pomerico/content";
+import type { CaseStudyCard, ServiceCard } from "@pomerico/content";
+import { RelatedServices } from "../RelatedServices";
 
 function TargetAudienceSection({
   heading,
@@ -68,9 +69,10 @@ interface ServicePageTemplateProps {
   clutchBadge: string;
   submitAction: (formData: FormData) => Promise<{ success: boolean; error?: string }>;
   faqItems?: { question: string; answer: string }[];
+  relatedServices?: ServiceCard[];
 }
 
-export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, submitAction, faqItems }: ServicePageTemplateProps) {
+export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, submitAction, faqItems, relatedServices }: ServicePageTemplateProps) {
   const slugs = data.caseStudySlugs;
 
   return (
@@ -230,6 +232,9 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
           </div>
         </section>
       )}
+
+      {/* Related services (internal links) */}
+      {relatedServices && relatedServices.length > 0 && <RelatedServices cards={relatedServices} />}
 
       {/* Bottom CTA */}
       <CTASection submitAction={submitAction} />

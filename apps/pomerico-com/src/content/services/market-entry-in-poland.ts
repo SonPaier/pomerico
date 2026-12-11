@@ -241,11 +241,11 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Why is Poland a strategic location for business?",
-    answer: "Poland is the largest market in Central and Eastern Europe, with a highly skilled workforce and competitive labor costs. Its location makes it one of the most attractive hubs for nearshoring, especially for Nordic and EU companies - just a 1h flight from Copenhagen to Gdańsk. With Pomerico, you gain a local partner for outsourcing in Poland and market entry consulting, who knows the market inside out."
+    answer: "Poland is the largest market in Central and Eastern Europe, with a highly skilled workforce and competitive labor costs. Its location makes it one of the most attractive hubs for <a href=\"/services/nearshoring-in-poland\" class=\"font-semibold text-primary-blue underline\">nearshoring</a>, especially for Nordic and EU companies - just a 1h flight from Copenhagen to Gdańsk. With Pomerico, you gain a local partner for outsourcing in Poland and market entry consulting, who knows the market inside out."
   },
   {
     question: "Do I need to open a legal entity to start operating in Poland?",
-    answer: "Not necessarily. With Pomerico's EOR/PEO services, you can hire employees and operate immediately without creating a subsidiary, delaying entity setup until your business is ready."
+    answer: "Not necessarily. With Pomerico's <a href=\"/services/eor-employer-of-record\" class=\"font-semibold text-primary-blue underline\">EOR</a>/<a href=\"/services/peo-professional-employer-organization\" class=\"font-semibold text-primary-blue underline\">PEO</a> services, you can hire employees and operate immediately without creating a subsidiary, delaying entity setup until your business is ready."
   },
   {
     question: "Can Pomerico help me hire employees before I open a legal entity?",

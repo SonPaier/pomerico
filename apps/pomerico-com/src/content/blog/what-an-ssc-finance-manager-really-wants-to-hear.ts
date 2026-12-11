@@ -28,7 +28,7 @@ export const whatAnSscFinanceManagerReallyWantsToHear = {
 
 <h2>What an SSC finance manager <strong>does not want</strong> to hear</h2>
 <h3>“We offer tailored solutions”</h3>
-<p>Everyone says that. Literally every provider of BPO, outsourcing and staff augmentation services. The phrase has become synonymous with a lack of specifics. If you cannot explain in three sentences or fewer what sets you apart from the two other companies that got in touch this week, do not use it.</p>
+<p>Everyone says that. Literally every provider of <a href="/services/bpo-business-process-outsourcing">BPO</a>, outsourcing and <a href="/services/body-leasing-staff-augmentation">staff augmentation</a> services. The phrase has become synonymous with a lack of specifics. If you cannot explain in three sentences or fewer what sets you apart from the two other companies that got in touch this week, do not use it.</p>
 <h3>“We will reduce operating costs”</h3>
 <p>That may be true. But a finance manager knows that cost optimisation comes at a price: implementation time, risks to quality, and the need to manage a new provider. Without explaining how it works - how, when, and in which situations - the claim alone offers no value. It just adds another item to their list of things to check.</p>
 <h3>“We work with similar companies”</h3>
@@ -76,5 +76,5 @@ export const whatAnSscFinanceManagerReallyWantsToHear = {
       },
     ],
   },
-  contentAfterFaq: `<p><em>Wiktoria Wierzbicka is HR Project &amp; Operations Manager at Pomerico Group - a BPO partner specialising in finance and HR outsourcing for international companies in Poland. If you would like to discuss working together or simply compare notes on the market - email consult@pomerico.com.</em></p>`,
+  contentAfterFaq: `<p><em>Wiktoria Wierzbicka is HR Project &amp; Operations Manager at Pomerico Group - a BPO partner specialising in finance and <a href="/services/hr-outsourcing-consulting">HR outsourcing</a> for international companies in Poland. If you would like to discuss working together or simply compare notes on the market - email consult@pomerico.com.</em></p>`,
 };

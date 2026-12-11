@@ -5,8 +5,9 @@ import { data, faqItems } from "@/content/services/finance-outsourcing-contracti
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
 
-const metaTitle = "Finance Outsourcing Poland – AP/AR & Controlling | Pomerico";
+const metaTitle = "Finance & Accounting Outsourcing in Poland | Pomerico";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
@@ -24,5 +25,5 @@ export const metadata: Metadata = withOgImage({
 });
 
 export default function Page() {
-  return <ServicePageTemplate data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
+  return <ServicePageTemplate relatedServices={relatedServices("finance-outsourcing-contracting")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
 }

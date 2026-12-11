@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://pomerico.com"),
   title: {
     default: "BPO & Finance Outsourcing in Poland | Pomerico",
-    template: "%s | Pomerico Group",
+    template: "%s | Pomerico",
   },
   description:
     "BPO and finance outsourcing in Poland: finance teams, recruitment, Employer of Record and HR outsourcing for international companies. Based in Gdańsk.",

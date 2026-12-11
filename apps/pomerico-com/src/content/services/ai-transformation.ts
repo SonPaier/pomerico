@@ -3,9 +3,9 @@ import type { FAQItem, ServiceCard, ServicePageData } from "@pomerico/content";
 export const slug = "ai-transformation";
 export const path = `/services/${slug}`;
 
-export const metaTitle = "AI Transformation for Finance, HR & Recruitment | Pomerico";
+export const metaTitle = "AI Transformation & AI Adoption Services | Pomerico";
 export const metaDescription =
-  "AI transformation for finance, HR and recruitment teams: we review your processes, standardise them and run an AI pilot on your own systems. Book a call.";
+  "AI transformation services and AI adoption for finance, HR and recruitment teams: we review and standardise processes, then run an AI pilot on your systems.";
 
 const linkClass = "font-semibold text-primary-blue underline";
 
