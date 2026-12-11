@@ -91,5 +91,5 @@ export const polishSscsAndScandinavianExpectations = {
       },
     ],
   },
-  contentAfterFaq: `<p><em>Wiktoria Wierzbicka is HR Project &amp; Operations Manager at Pomerico Group - a BPO partner specialising in finance and HR outsourcing for international companies operating in Poland. Pomerico works with organisations from the Scandinavian and Central European markets, supporting the building of effective operational teams. Contact: consult@pomerico.com.</em></p>`,
+  contentAfterFaq: `<p><em>Wiktoria Wierzbicka is HR Project &amp; Operations Manager at Pomerico Group - a <a href="/services/bpo-business-process-outsourcing">BPO partner</a> specialising in finance and <a href="/services/hr-outsourcing-consulting">HR outsourcing</a> for international companies operating in Poland. Pomerico works with organisations from the Scandinavian and Central European markets, supporting the building of effective operational teams. Contact: consult@pomerico.com.</em></p>`,
 };

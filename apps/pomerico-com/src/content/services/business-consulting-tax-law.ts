@@ -84,7 +84,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Do I need a legal entity to hire employees in Poland?",
-    answer: "No, Pomerico enables compliant hiring through EOR/PEO, letting you operate immediately while they manage legal employment responsibilities."
+    answer: "No, Pomerico enables compliant hiring through <a href=\"/services/eor-employer-of-record\" class=\"font-semibold text-primary-blue underline\">EOR</a>/<a href=\"/services/peo-professional-employer-organization\" class=\"font-semibold text-primary-blue underline\">PEO</a>, letting you operate immediately while they manage legal employment responsibilities."
   },
   {
     question: "Can Pomerico support my company with labour law and contracts?",

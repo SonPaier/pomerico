@@ -6,12 +6,14 @@ import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
 
+const metaTitle = "IT Contracting in Poland | Pomerico";
+
 export const metadata: Metadata = withOgImage({
-  title: data.title,
+  title: { absolute: metaTitle },
   description: data.metaDescription,
   alternates: { canonical: "/services/it-contracting" },
   openGraph: {
-    title: data.title,
+    title: metaTitle,
     description: data.metaDescription,
   },
 });

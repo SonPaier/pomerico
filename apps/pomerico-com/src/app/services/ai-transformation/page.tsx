@@ -5,6 +5,7 @@ import { data, faqItems, metaTitle, metaDescription, path } from "@/content/serv
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
@@ -51,6 +52,7 @@ export default function Page() {
         clutchBadge={clutchBadge}
         submitAction={submitContactForm}
         faqItems={faqItems}
+        relatedServices={relatedServices("ai-transformation")}
       />
     </>
   );

@@ -5,6 +5,7 @@ import { data, faqItems } from "@/content/services/eor-on-site";
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
 
 const metaTitle = "EOR + On-Site Teams in Poland | Pomerico";
 
@@ -24,5 +25,5 @@ export const metadata: Metadata = withOgImage({
 });
 
 export default function Page() {
-  return <ServicePageTemplate data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
+  return <ServicePageTemplate relatedServices={relatedServices("eor-on-site")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
 }

@@ -4,9 +4,9 @@ export const data: ServicePageData = {
   slug: "hr-outsourcing-consulting",
   title: "HR Outsourcing & Consulting",
   metaDescription:
-    "HR outsourcing in Poland: HR consulting, interim HR, payroll coordination, offboarding and outplacement for international companies. Book a free call.",
+    "HR outsourcing and HR services in Poland: consulting, interim HR, payroll coordination, offboarding and outplacement for international companies.",
   hero: {
-    heading: "HR Outsourcing & Consulting",
+    heading: "HR Outsourcing & Consulting in Poland",
     description:
       "<p><b>Build stronger teams, transform your HR</b> processes and hire with confidence.<br/>Pomerico provides end-to-end <b>HR outsourcing in Poland</b>: HR consulting, interim HR leadership and HR contracting – covering the full employee lifecycle, from hiring and onboarding to offboarding and outplacement. We help organizations optimize people operations, improve performance and strengthen talent acquisition.</p><p>Whether you need <b>strategic HR expertise</b>, temporary HR support, or a dedicated HR specialist working inside your company \u2013 <b>we deliver</b> the knowledge, processes and tools that accelerate growth and reduce operational risks.</p>",
     iconList: [

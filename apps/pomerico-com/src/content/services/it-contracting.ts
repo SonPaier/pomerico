@@ -6,7 +6,7 @@ export const data: ServicePageData = {
   metaDescription:
     "Hire skilled IT contractors in Poland with Pomerico Group. Build flexible tech teams fast, reduce hiring risk, and scale on demand. Get started today.",
   hero: {
-    heading: "IT Contracting",
+    heading: "IT Contracting in Poland",
     description:
       "<p><b>Build high-performing IT teams - flexibly, fast and without long-term hiring risk.</b></p><p>Pomerico delivers top-tier IT specialists on contract, giving your business the flexibility to scale, accelerate product delivery, support transformation projects and fill skill gaps instantly. You get the exact expertise you need - without the overhead of full-time hiring. We source niche talent, verify skills thoroughly and manage all HR, legal and payroll responsibilities, so your teams can stay fully focused on delivery.</p>",
     iconList: [

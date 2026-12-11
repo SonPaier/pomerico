@@ -4,7 +4,7 @@ export const data: ServicePageData = {
   slug: "bpo-business-process-outsourcing",
   title: "BPO - Business Process Outsourcing",
   metaDescription:
-    "BPO in Poland: we take over finance, HR, administration and back-office processes with a dedicated team and manager. Fixed monthly fee, agreed KPIs.",
+    "BPO company in Gdańsk, Poland: we take over finance, HR, administration and back-office processes with a dedicated team. Fixed monthly fee, agreed KPIs.",
   hero: {
     heading: "BPO – Business Process Outsourcing in Poland",
     description:
@@ -109,7 +109,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Can I combine BPO with other services like PEO, Payroll or Recruitment?",
-    answer: "Yes, many clients use a combined model. Pomerico acts as a one-stop partner for HR, payroll, legal, recruitment and operations."
+    answer: "Yes, many clients use a combined model. Pomerico acts as a one-stop partner for <a href=\"/services/hr-outsourcing-consulting\" class=\"font-semibold text-primary-blue underline\">HR</a>, payroll, legal, <a href=\"/services/recruitment-services-rpo\" class=\"font-semibold text-primary-blue underline\">recruitment</a> and operations."
   },
   {
     question: "Do you use AI in BPO delivery?",

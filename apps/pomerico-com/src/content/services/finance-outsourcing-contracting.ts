@@ -4,7 +4,7 @@ export const data: ServicePageData = {
   slug: "finance-outsourcing-contracting",
   title: "Finance Outsourcing & Contracting",
   metaDescription:
-    "Finance outsourcing in Poland: AP/AR, controlling and IFRS teams, interim finance specialists and finance consultants for international companies.",
+    "Finance and accounting outsourcing in Poland: AP/AR, controlling and IFRS teams, interim finance specialists and consultants for international companies.",
   hero: {
     heading: "Finance Outsourcing & Contracting in Poland",
     description:

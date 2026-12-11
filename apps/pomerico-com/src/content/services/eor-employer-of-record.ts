@@ -173,7 +173,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Does EOR support remote, hybrid or on-site work?",
-    answer: "All models are supported - remote-first hiring is most common for international teams."
+    answer: "All models are supported - remote-first hiring is most common for international teams. For teams working from an office in Poland, see <a href=\"/services/eor-on-site\" class=\"font-semibold text-primary-blue underline\">EOR + On-Site</a>."
   },
   {
     question: "What does Pomerico handle as the official employer?",

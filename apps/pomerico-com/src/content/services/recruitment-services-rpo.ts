@@ -4,7 +4,7 @@ export const data: ServicePageData = {
   slug: "recruitment-services-rpo",
   title: "Recruitment Services / RPO",
   metaDescription:
-    "Recruitment agency in Poland: recruitment process outsourcing (RPO), direct and executive search for finance, IT and engineering roles. Book a free call.",
+    "Recruitment agency in Poland, based in Gdańsk: recruitment process outsourcing (RPO), direct and executive search for finance, IT and engineering roles.",
   hero: {
     heading: "Recruitment Agency in Poland – RPO & Executive Search",
     description:

@@ -5,6 +5,7 @@ import { data, faqItems } from "@/content/services/recruitment-services-rpo";
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
 
 const metaTitle = "Recruitment Agency Poland – RPO & Executive Search | Pomerico";
 
@@ -24,5 +25,5 @@ export const metadata: Metadata = withOgImage({
 });
 
 export default function RecruitmentServicesRPOPage() {
-  return <ServicePageTemplate data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
+  return <ServicePageTemplate relatedServices={relatedServices("recruitment-services-rpo")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
 }

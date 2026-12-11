@@ -56,12 +56,6 @@ export const homepageServiceCards: ServiceCard[] = [
     href: "/services/hr-outsourcing-consulting",
   },
   {
-    icon: "/images/icon-brain-it-expertise.png",
-    heading: "IT Contracting",
-    description: "Access skilled IT professionals for project-based or ongoing engagements.",
-    href: "/services/it-contracting",
-  },
-  {
     icon: "/images/icon-workflow-process-automation.png",
     heading: "Nearshoring in Poland",
     description: "Leverage Poland's skilled workforce and EU location for cost-effective nearshoring.",

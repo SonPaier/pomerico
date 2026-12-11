@@ -4,7 +4,7 @@ export const data: ServicePageData = {
   slug: "body-leasing-staff-augmentation",
   title: "Body Leasing / Staff Augmentation",
   metaDescription:
-    "Staff augmentation in Poland: Pomerico employs finance, HR, IT and marketing specialists who work in your team. Flexible scaling, no long-term commitment.",
+    "Staff augmentation and outstaffing in Poland: our finance, HR, IT and marketing specialists work in your team. Flexible scaling, no long-term commitment.",
   hero: {
     heading: "Body Leasing / Staff Augmentation in Poland",
     description:

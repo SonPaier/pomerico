@@ -40,7 +40,6 @@ const nextConfig: NextConfig = {
         "eor-employer-of-record",
         "eor-on-site",
         "recruitment-services-rpo",
-        "it-contracting",
         "market-entry-in-poland",
         "business-consulting-tax-law",
         "nearshoring-in-poland",
@@ -48,6 +47,16 @@ const nextConfig: NextConfig = {
         source: `/${slug}`,
         destination: `/services/${slug}`,
         permanent: true,
+      })),
+
+      // IT Contracting is switched off (Dec 2026), not deleted: the page files stay in the repo
+      // as a draft. Temporary redirect so it can be brought back without fighting cached 301s.
+      // To restore: remove these two entries, put the links back in navigation.ts, homepage.ts,
+      // services/listing.ts, ServiceComparisonTable.tsx and the sitemap (see git history).
+      ...["/it-contracting", "/services/it-contracting"].map((source) => ({
+        source,
+        destination: "/services/body-leasing-staff-augmentation",
+        permanent: false,
       })),
 
       // Industry pages: flat → nested
@@ -112,6 +121,41 @@ const nextConfig: NextConfig = {
         destination: "/case-studies",
         permanent: true,
       },
+      { source: "/comments/feed", destination: "/blog", permanent: true },
+      { source: "/feed", destination: "/blog", permanent: true },
+
+      // Old WordPress URLs still reported as 404 in Search Console (export 4.12.2026)
+      { source: "/offer", destination: "/services", permanent: true },
+      { source: "/offer/hr-outsourcing-and-body-leasing", destination: "/services/hr-outsourcing-consulting", permanent: true },
+      { source: "/offer/management-of-it-equipment", destination: "/services", permanent: true },
+      { source: "/body-leasing-hr", destination: "/services/body-leasing-staff-augmentation", permanent: true },
+      { source: "/for-job-seekers", destination: "/contact", permanent: true },
+      { source: "/join-us", destination: "/contact", permanent: true },
+      { source: "/contac", destination: "/contact", permanent: true },
+      { source: "/our-projects", destination: "/case-studies", permanent: true },
+      { source: "/realizacje_home", destination: "/case-studies", permanent: true },
+      // Numbered case studies: /cs-3-<slug> → /case-studies/<slug>
+      ...[
+        "hedepys-seamless-launch-in-poland-with-pomerico",
+        "comprehensive-hr-transformation-driving-growth",
+        "recruiting-a-strategic-country-sales-manager-for-market-expansion",
+        "60-hires-1600-applications-40000-people-reached",
+        "how-we-secured-a-quality-control-expert-in-just-weeks",
+        "building-a-multidisciplinary-maintenance-team-for-automated-warehousing",
+        "how-pomerico-ensured-a-successful-succession-and-hired-the-ideal-service-network-leader",
+      ].map((slug) => ({
+        source: `/cs-:num(\\d+)-${slug}`,
+        destination: `/case-studies/${slug}`,
+        permanent: true,
+      })),
+
+      // Denmark pages: will move to pomerico.dk once that site exists. Until then a temporary
+      // (non-permanent) redirect to BPO, so switching the target later is not blocked by caches.
+      ...["outsourcing-denmark", "bpo-denmark", "nlt-denmark"].map((slug) => ({
+        source: `/${slug}`,
+        destination: "/services/bpo-business-process-outsourcing",
+        permanent: false,
+      })),
     ];
   },
 };

@@ -102,7 +102,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "How does Pomerico support nearshoring in Poland?",
-    answer: "We provide a full package: recruitment, IT outsourcing, HR and payroll services, compliance, and office setup. Through Employer of Record and BPO Poland, we ensure your team is legally employed, fully compliant, and operational from day one."
+    answer: "We provide a full package: recruitment, IT outsourcing, HR and payroll services, compliance, and office setup. Through <a href=\"/services/eor-employer-of-record\" class=\"font-semibold text-primary-blue underline\">Employer of Record</a> and <a href=\"/services/bpo-business-process-outsourcing\" class=\"font-semibold text-primary-blue underline\">BPO Poland</a>, we ensure your team is legally employed, fully compliant, and operational from day one."
   },
   {
     question: "What business benefits can I expect from nearshoring with Pomerico?",
@@ -110,11 +110,11 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Do I need to open a legal entity to start nearshoring in Poland?",
-    answer: "No, Pomerico can employ your team through EOR/PEO, allowing you to operate immediately without a company setup."
+    answer: "No, Pomerico can employ your team through EOR/<a href=\"/services/peo-professional-employer-organization\" class=\"font-semibold text-primary-blue underline\">PEO</a>, allowing you to operate immediately without a company setup."
   },
   {
     question: "What employment models can I use for nearshoring in Poland?",
-    answer: "EoR, PEO, contracting, body leasing, staff augmentation, permanent recruitment or hybrid models."
+    answer: "EoR, PEO, contracting, <a href=\"/services/body-leasing-staff-augmentation\" class=\"font-semibold text-primary-blue underline\">body leasing, staff augmentation</a>, permanent recruitment or hybrid models."
   },
   {
     question: "What are the cost benefits of nearshoring to Poland?",

@@ -7,11 +7,11 @@ import { submitContactForm } from "@/app/actions/contact";
 import { faqItems } from "@/content/faq";
 
 export const metadata: Metadata = withOgImage({
-  title: "Banking & Insurance HR Outsourcing in Poland",
+  title: "Finance Outsourcing for Banking & Insurance in Poland",
   description: data.metaDescription,
   alternates: { canonical: "/industries/banking-insurance" },
   openGraph: {
-    title: "Banking & Insurance HR Outsourcing in Poland",
+    title: "Finance Outsourcing for Banking & Insurance in Poland",
     description: data.metaDescription,
   },
 });

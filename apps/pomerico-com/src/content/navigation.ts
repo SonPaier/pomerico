@@ -17,9 +17,9 @@ export const mainNav: NavItem[] = [
     label: "Services",
     href: "/services",
     children: [
-      { label: "AI Transformation", href: "/services/ai-transformation" },
       { label: "BPO – Business Process Outsourcing", href: "/services/bpo-business-process-outsourcing" },
       { label: "Finance Outsourcing & Contracting", href: "/services/finance-outsourcing-contracting" },
+      { label: "AI Transformation", href: "/services/ai-transformation" },
       { label: "Nearshoring in Poland", href: "/services/nearshoring-in-poland" },
       { label: "Market Entry in Poland", href: "/services/market-entry-in-poland" },
       { label: "Business Consulting / Tax & Law", href: "/services/business-consulting-tax-law" },
@@ -29,7 +29,6 @@ export const mainNav: NavItem[] = [
       { label: "EOR – Employer of Record", href: "/services/eor-employer-of-record" },
       { label: "Body Leasing / Staff Augmentation", href: "/services/body-leasing-staff-augmentation" },
       { label: "PEO – Professional Employer Organization", href: "/services/peo-professional-employer-organization" },
-      { label: "IT Contracting", href: "/services/it-contracting" },
     ],
   },
   {
@@ -67,7 +66,6 @@ export const footerServiceLinks: NavLink[] = [
   { label: "Nearshoring in Poland", href: "/services/nearshoring-in-poland" },
   { label: "Business Consulting / Tax & Law", href: "/services/business-consulting-tax-law" },
   { label: "Market Entry in Poland", href: "/services/market-entry-in-poland" },
-  { label: "IT Contracting", href: "/services/it-contracting" },
   { label: "Recruitment Services / RPO", href: "/services/recruitment-services-rpo" },
   { label: "EOR + On-Site", href: "/services/eor-on-site" },
   { label: "EOR – Employer of Record", href: "/services/eor-employer-of-record" },

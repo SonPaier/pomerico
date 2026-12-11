@@ -23,6 +23,8 @@ import { DecisionCards } from "@pomerico/ui";
 import { clutchBadge } from "@/content/shared";
 import { allCaseStudyCards } from "@/content/case-studies/listing";
 import { submitContactForm } from "@/app/actions/contact";
+import { relatedServices } from "@/content/services/related";
+import { RelatedServices } from "@pomerico/ui";
 
 
 const metaTitle = "Market Entry Poland – Set Up a Company in Poland | Pomerico";
@@ -195,6 +197,7 @@ export default function Page() {
       </section>
 
       {/* Bottom CTA */}
+      <RelatedServices cards={relatedServices("market-entry-in-poland")} />
       <CTASection submitAction={submitContactForm} />
     </>
   );
