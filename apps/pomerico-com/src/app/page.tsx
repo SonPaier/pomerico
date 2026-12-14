@@ -25,7 +25,7 @@ import { allCaseStudyCards } from "@/content/case-studies/listing";
 
 const homeTitle = "BPO & Finance Outsourcing in Poland | Pomerico";
 const homeDescription =
-  "BPO and finance outsourcing in Poland: finance teams, recruitment, Employer of Record and HR outsourcing for international companies. Based in Gdańsk. We also help teams use AI in finance, HR and recruitment.";
+  "BPO in Poland for international companies: finance outsourcing, recruitment, Employer of Record, HR outsourcing and AI adoption. Based in Gdańsk.";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: homeTitle },

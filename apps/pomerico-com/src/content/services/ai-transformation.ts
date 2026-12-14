@@ -16,7 +16,7 @@ export const data: ServicePageData = {
   hero: {
     heading: "AI Transformation",
     description:
-      "<p><b>Reduce repetitive work. Build AI into the way your teams already work.</b></p><p>Pomerico provides AI transformation services for finance, HR and recruitment teams in international companies and shared service centres (SSCs). We map and standardise your processes, identify the steps where AI can take over repetitive work, and run AI pilots on your own systems.</p><p>We know these processes from the inside: Pomerico runs finance, HR and recruitment work for international clients, and our own team uses AI tools such as Claude and ChatGPT every day. We can also bring in AI engineers when the work goes beyond your team's technical skills.</p>",
+      "<p><b>Reduce repetitive work. Build AI into the way your teams already work.</b></p><p>Pomerico provides AI transformation services and AI adoption support for finance, HR and recruitment teams in international companies and shared service centres (SSCs). We map and standardise your processes, identify the steps where AI can take over repetitive work, and run AI pilots on your own systems.</p><p>We know these processes from the inside: Pomerico runs finance, HR and recruitment work for international clients, and our own team uses AI tools such as Claude and ChatGPT every day. We can also bring in AI engineers when the work goes beyond your team's technical skills.</p>",
     iconList: [
       { bold: "Optimized processes –", text: "Pomerico maps and standardises your finance, HR and recruitment processes before any automation, so AI works on one agreed way of working." },
       { bold: "Faster routine work –", text: "AI takes over repetitive steps, so your team spends more time on exceptions and quality." },
@@ -54,7 +54,7 @@ export const data: ServicePageData = {
     },
   ],
   services: {
-    heading: "What We Deliver",
+    heading: "What We Deliver: AI Transformation Consulting and Pilots",
     cards: [
       {
         icon: "/images/icon-checklist-compliance-audit.png",
