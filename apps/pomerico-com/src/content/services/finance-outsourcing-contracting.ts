@@ -23,7 +23,7 @@ export const data: ServicePageData = {
     { icon: "/images/icon-checklist-compliance-audit.png", heading: "One Partner for Finance + HR + Payroll + Legal", description: "You eliminate vendor chaos. We manage financial processes, HR administration, payroll, tax matters and compliance - all under one roof." },
   ],
   services: {
-    heading: "Finance & Accounting Outsourcing Services in Poland",
+    heading: "What We Deliver: Finance & Accounting Outsourcing Services in Poland",
     cards: [
       { icon: "/images/icon-checklist-task-management.png", heading: "AP / AR / RTR", description: "Accounts payable outsourcing as part of Procure-to-Pay (PTP / P2P), Accounts Receivable within Order-to-Cash (OTC / O2C), and Record-to-Report (RTR / R2R). Support includes invoices, reconciliations, payment runs, collections, intercompany accounting and period-end close." },
       { icon: "/images/icon-gears-system-integration.png", heading: "SAP and SSC transitions", description: "SAP FI/CO and S/4HANA migration support, knowledge transfer, process takeover and post-migration operational setup. Experience includes AP/RTR harmonisation following mergers and testing Coupa, Ariba and OCR workflows." },
