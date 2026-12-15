@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OrganizationPageJsonLd } from "@/lib/page-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import Image from "next/image";
 import { CTAForm } from "@pomerico/ui/client";
@@ -28,6 +29,7 @@ import { contactHero, contactDetails } from "@/content/contact";
 export default function ContactPage() {
   return (
     <>
+      <OrganizationPageJsonLd type="ContactPage" path="/contact" name="Contact Pomerico Group" description="Contact Pomerico in Gdańsk for a free consultation on BPO, finance outsourcing, recruitment or EOR in Poland. We reply within 24 hours." />
       {/* Hero */}
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-6">

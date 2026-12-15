@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { hiringInPoland } from "@/content/blog/hiring-in-poland";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,7 +25,7 @@ export default function HiringInPolandPage() {
       post={hiringInPoland}
       slug="hiring-in-poland"
       category="HR Outsourcing, EOR, Compliance"
-      relatedPosts={blogPosts.filter((p) => p.slug !== "hiring-in-poland")}
+      relatedPosts={relatedBlogPosts("hiring-in-poland")}
     />
   );
 }

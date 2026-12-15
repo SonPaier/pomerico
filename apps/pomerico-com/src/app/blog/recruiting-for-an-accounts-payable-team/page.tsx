@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { recruitingForAnAccountsPayableTeam } from "@/content/blog/recruiting-for-an-accounts-payable-team";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function RecruitingForAnAccountsPayableTeamPage() {
       post={recruitingForAnAccountsPayableTeam}
       slug="recruiting-for-an-accounts-payable-team"
       category="Finance, Accounting, Recruitment, Management"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "recruiting-for-an-accounts-payable-team"
-      )}
+      relatedPosts={relatedBlogPosts("recruiting-for-an-accounts-payable-team")}
     />
   );
 }

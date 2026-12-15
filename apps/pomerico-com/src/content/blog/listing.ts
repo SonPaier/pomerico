@@ -124,3 +124,20 @@ export const blogPosts: BlogPostCard[] = [
     category: "Compliance & Regulations",
   },
 ];
+
+/** Words of a post's category line, e.g. "Finance, BPO, Shared Services" -> finance, bpo, shared, services. */
+function categoryWords(category: string | undefined): Set<string> {
+  return new Set((category ?? "").toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 1 && w !== "and"));
+}
+
+/** The `count` posts sharing the most category words with `slug` (newest first on ties) for "More Articles". */
+export function relatedBlogPosts(slug: string, count = 4): BlogPostCard[] {
+  const current = blogPosts.find((p) => p.slug === slug);
+  const words = categoryWords(current?.category);
+  return blogPosts
+    .filter((p) => p.slug !== slug)
+    .map((p, index) => ({ p, index, score: [...categoryWords(p.category)].filter((w) => words.has(w)).length }))
+    .sort((a, b) => b.score - a.score || a.index - b.index)
+    .slice(0, count)
+    .map(({ p }) => p);
+}

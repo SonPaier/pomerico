@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { howToHireMoreEffectively } from "@/content/blog/how-to-hire-more-effectively";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -23,7 +23,7 @@ export default function HowToHirePage() {
       post={howToHireMoreEffectively}
       slug="how-to-hire-more-effectively"
       category="Recruitment & HR"
-      relatedPosts={blogPosts.filter((p) => p.slug !== "how-to-hire-more-effectively")}
+      relatedPosts={relatedBlogPosts("how-to-hire-more-effectively")}
     />
   );
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { polishSscsAndScandinavianExpectations } from "@/content/blog/polish-sscs-and-scandinavian-expectations";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function PolishSscsAndScandinavianExpectationsPage() {
       post={polishSscsAndScandinavianExpectations}
       slug="polish-sscs-and-scandinavian-expectations"
       category="Finance, BPO, Shared Services"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "polish-sscs-and-scandinavian-expectations",
-      )}
+      relatedPosts={relatedBlogPosts("polish-sscs-and-scandinavian-expectations")}
     />
   );
 }

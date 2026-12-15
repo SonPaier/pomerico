@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { payTransparencyBeforeTheActEntersIntoForce } from "@/content/blog/pay-transparency-before-the-act-enters-into-force";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function PayTransparencyBeforeTheActEntersIntoForcePage() {
       post={payTransparencyBeforeTheActEntersIntoForce}
       slug="pay-transparency-before-the-act-enters-into-force"
       category="HR Outsourcing, Compliance, Management"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "pay-transparency-before-the-act-enters-into-force",
-      )}
+      relatedPosts={relatedBlogPosts("pay-transparency-before-the-act-enters-into-force")}
     />
   );
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { accountsPayableOnboardingMistakes } from "@/content/blog/accounts-payable-onboarding-mistakes";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function AccountsPayableOnboardingMistakesPage() {
       post={accountsPayableOnboardingMistakes}
       slug="accounts-payable-onboarding-mistakes"
       category="Finance, Accounts Payable, Onboarding"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "accounts-payable-onboarding-mistakes",
-      )}
+      relatedPosts={relatedBlogPosts("accounts-payable-onboarding-mistakes")}
     />
   );
 }

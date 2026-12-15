@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { accountsPayableUnderPressure } from "@/content/blog/accounts-payable-under-pressure";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function AccountsPayableUnderPressurePage() {
       post={accountsPayableUnderPressure}
       slug="accounts-payable-under-pressure"
       category="Finance, BPO, Accounting, Management"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "accounts-payable-under-pressure"
-      )}
+      relatedPosts={relatedBlogPosts("accounts-payable-under-pressure")}
     />
   );
 }

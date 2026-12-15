@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { doraVsOutsourcing } from "@/content/blog/dora-vs-outsourcing";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,7 +25,7 @@ export default function DoraVsOutsourcingPage() {
       post={doraVsOutsourcing}
       slug="dora-vs-outsourcing"
       category="Compliance & Regulations"
-      relatedPosts={blogPosts.filter((p) => p.slug !== "dora-vs-outsourcing")}
+      relatedPosts={relatedBlogPosts("dora-vs-outsourcing")}
     />
   );
 }

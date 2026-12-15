@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OrganizationPageJsonLd } from "@/lib/page-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import Link from "next/link";
 import Image from "next/image";
@@ -44,6 +45,7 @@ import { TeamCarousel } from "./TeamCarousel";
 export default function AboutUsPage() {
   return (
     <>
+      <OrganizationPageJsonLd type="AboutPage" path="/about-us" name="About Pomerico Group" description="Founded in 2015 in Gdańsk as a recruitment agency, Pomerico Group is today a BPO and finance outsourcing partner for international companies in Poland." />
       {/* Hero */}
       <section className="relative overflow-hidden bg-primary-blue text-white">
         <div className="mx-auto max-w-7xl px-6 py-16 lg:py-20">

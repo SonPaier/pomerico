@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { accountsPayableProcessDocumentation } from "@/content/blog/accounts-payable-process-documentation";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function AccountsPayableProcessDocumentationPage() {
       post={accountsPayableProcessDocumentation}
       slug="accounts-payable-process-documentation"
       category="Finance, Accounts Payable, Process Documentation"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "accounts-payable-process-documentation",
-      )}
+      relatedPosts={relatedBlogPosts("accounts-payable-process-documentation")}
     />
   );
 }

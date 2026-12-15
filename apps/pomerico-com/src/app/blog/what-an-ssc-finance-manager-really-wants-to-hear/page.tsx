@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withOgImage, blogPostOgImage } from "@/lib/og-image";
 import { whatAnSscFinanceManagerReallyWantsToHear } from "@/content/blog/what-an-ssc-finance-manager-really-wants-to-hear";
-import { blogPosts } from "@/content/blog/listing";
+import { relatedBlogPosts } from "@/content/blog/listing";
 import { BlogPostTemplate } from "@pomerico/ui";
 
 export const metadata: Metadata = withOgImage({
@@ -25,9 +25,7 @@ export default function WhatAnSscFinanceManagerReallyWantsToHearPage() {
       post={whatAnSscFinanceManagerReallyWantsToHear}
       slug="what-an-ssc-finance-manager-really-wants-to-hear"
       category="Finance, BPO, Shared Services"
-      relatedPosts={blogPosts.filter(
-        (p) => p.slug !== "what-an-ssc-finance-manager-really-wants-to-hear",
-      )}
+      relatedPosts={relatedBlogPosts("what-an-ssc-finance-manager-really-wants-to-hear")}
     />
   );
 }
