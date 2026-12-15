@@ -48,12 +48,6 @@ export const homepageServiceCards: ServiceCard[] = [
     href: "/oferta/hr-outsourcing/",
   },
   {
-    icon: "/images/icon-brain-it-expertise.png",
-    heading: "Kontraktowanie IT",
-    description: "Dostęp do doświadczonych specjalistów IT do projektów lub stałej współpracy.",
-    href: "/oferta/it-contracting/",
-  },
-  {
     icon: "/images/icon-workflow-process-automation.png",
     heading: "Nearshoring w Polsce",
     description: "Wykorzystaj wykwalifikowane kadry i lokalizację Polski w UE do efektywnego kosztowo nearshoringu.",

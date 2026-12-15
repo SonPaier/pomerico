@@ -302,6 +302,16 @@ const plServiceComparisonRows: ServiceComparisonRow[] = [
   row("Doradztwo strategiczne i rozwojowe", [N(), N(), N(), N(), N(), P("Strategia HR"), N(), N(), N(), Y("Tak – kluczowe"), Y("Tak – kluczowe"), N(), T("–")]),
 ];
 
+// Kontraktowanie IT usunięte z .pl 2026-12-15 (strona skasowana, tak jak na .com). Kolumna została w danych,
+// bo wiersze tabeli mają po jednej komórce na kolumnę; ten filtr ją pomija.
+
+const HIDDEN_COLUMN_HREFS = ["/oferta/it-contracting/"];
+const hiddenColumnIndices = plServiceComparisonColumns
+  .map((col, i) => (HIDDEN_COLUMN_HREFS.includes(col.href) ? i : -1))
+  .filter((i) => i >= 0);
+/** Drops the hidden columns' entries from any per-column list (columns, row cells, "best for" texts). */
+const visibleColumns = <T,>(items: T[]): T[] => items.filter((_, i) => !hiddenColumnIndices.includes(i));
+
 export const plServiceComparisonLabels: ServiceComparisonLabels = {
   heading: "Który model współpracy\njest dla Ciebie?",
   subtitle:
@@ -312,11 +322,11 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     { label: "Outsourcing", value: "outsourcing" },
     { label: "Talenty i kadry", value: "staffing" },
     { label: "Doradztwo i wejście na rynek", value: "advisory" },
-    { label: "IT i technologie", value: "it" },
+    // "IT i technologie" usunięte razem z Kontraktowaniem IT (2026-12-15)
   ],
-  columns: plServiceComparisonColumns,
-  rows: plServiceComparisonRows,
-  bestFor: [
+  columns: visibleColumns(plServiceComparisonColumns),
+  rows: plServiceComparisonRows.map((r) => (r.kind === "data" ? { ...r, cells: visibleColumns(r.cells) } : r)),
+  bestFor: visibleColumns([
     "Firmy międzynarodowe zatrudniające w Polsce bez zakładania spółki. Szybkie wejście na rynek.",
     "Firmy, które potrzebują EOR oraz aktywnej obecności na miejscu, koordynacji i bieżącego zarządzania zespołem w Polsce.",
     "Firmy, które chcą przekazać administrację HR, zachowując status pracodawcy i pełną kontrolę operacyjną.",
@@ -330,7 +340,7 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     "Międzynarodowe firmy, które potrzebują wsparcia w zakresie polskiego prawa podatkowego, regulacji i strategii biznesowej.",
     "Firmy potrzebujące doświadczonych programistów, inżynierów lub tech leadów do projektów lub stałej pracy IT.",
     "–",
-  ],
+  ]),
   learnMoreLink: "Dowiedz się więcej",
   bestForLabel: "Dla kogo",
   notSureLabel: plComparisonNotSureLabel,

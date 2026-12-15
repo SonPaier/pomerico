@@ -37,11 +37,9 @@
 - Wejście na rynek polski: wsparcie prawne, podatkowe, kadrowe, księgowe i compliance dla firm wchodzących na polski rynek
 - Doradztwo biznesowe / podatki i prawo: polskie przepisy podatkowe, zgodność z prawem, doradztwo w ekspansji międzynarodowej
 - Nearshoring w Polsce: dedykowane zespoły pracujące w strefie czasowej klienta w konkurencyjnych stawkach
-- Kontraktowanie IT: programiści, DevOps, data engineerowie i cloud engineerowie na elastycznych warunkach
 
 ## Branże
 
-- Technologie informatyczne: Big Data, AI, DevOps, zespoły programistyczne
 - Produkcja i przemysł: kierownicy produkcji, inżynierowie jakości, zespoły automatyki magazynowej
 - Bankowość i ubezpieczenia: specjaliści finansowi, analitycy ryzyka, specjaliści compliance w środowiskach regulowanych
 - Intralogistyka i magazynowanie: zespoły utrzymania ruchu, personel operacyjny, zespoły inżynierskie w zautomatyzowanych obiektach

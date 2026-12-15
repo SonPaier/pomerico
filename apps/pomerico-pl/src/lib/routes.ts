@@ -28,7 +28,6 @@ export const ROUTES: ReadonlyArray<readonly [pl: string, en: string]> = [
   ["/oferta/outsourcing-procesow-biznesowych-bpo", "/services/bpo-business-process-outsourcing"],
   ["/oferta/employer-of-record-eor", "/services/eor-employer-of-record"],
   ["/oferta/eor-on-site", "/services/eor-on-site"],
-  ["/oferta/it-contracting", "/services/it-contracting"],
   ["/oferta/wejscie-na-rynek-polski", "/services/market-entry-in-poland"],
   ["/oferta/nearshoring-w-polsce", "/services/nearshoring-in-poland"],
   ["/oferta/peo", "/services/peo-professional-employer-organization"],
@@ -36,7 +35,6 @@ export const ROUTES: ReadonlyArray<readonly [pl: string, en: string]> = [
 
   ["/branze", "/industries"],
   ["/branze/bankowosc-i-ubezpieczenia", "/industries/banking-insurance"],
-  ["/branze/it", "/industries/information-technology"],
   ["/branze/intralogistyka", "/industries/intralogistics"],
   ["/branze/produkcja", "/industries/manufacturing-industry"],
   ["/branze/centra-uslug-wspolnych-bpo", "/industries/shared-services-bpo"],

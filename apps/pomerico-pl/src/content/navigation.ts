@@ -24,7 +24,6 @@ export const mainNav: NavItem[] = [
       { label: "EOR – Employer of Record", href: "/oferta/employer-of-record-eor/" },
       { label: "Body leasing / staff augmentation", href: "/oferta/body-leasing/" },
       { label: "PEO – Professional Employer Organization", href: "/oferta/peo/" },
-      { label: "Kontraktowanie IT", href: "/oferta/it-contracting/" },
     ],
   },
   {
@@ -33,7 +32,6 @@ export const mainNav: NavItem[] = [
     children: [
       { label: "Intralogistyka", href: "/branze/intralogistyka/" },
       { label: "Bankowość i ubezpieczenia", href: "/branze/bankowosc-i-ubezpieczenia/" },
-      { label: "Technologie informatyczne", href: "/branze/it/" },
       { label: "Produkcja i przemysł", href: "/branze/produkcja/" },
       { label: "Centra usług wspólnych / BPO", href: "/branze/centra-uslug-wspolnych-bpo/" },
     ],
@@ -62,7 +60,6 @@ export const footerServiceLinks: NavLink[] = [
   { label: "Nearshoring w Polsce", href: "/oferta/nearshoring-w-polsce/" },
   { label: "Doradztwo biznesowe / podatki i prawo", href: "/oferta/consulting-biznesowy/" },
   { label: "Wejście na rynek polski", href: "/oferta/wejscie-na-rynek-polski/" },
-  { label: "Kontraktowanie IT", href: "/oferta/it-contracting/" },
   { label: "Usługi rekrutacyjne / RPO", href: "/oferta/agencja-rekrutacyjna/" },
   { label: "EOR + On-Site", href: "/oferta/eor-on-site/" },
   { label: "EOR – Employer of Record", href: "/oferta/employer-of-record-eor/" },
@@ -76,7 +73,6 @@ export const footerServiceLinks: NavLink[] = [
 export const footerIndustryLinks: NavLink[] = [
   { label: "Intralogistyka", href: "/branze/intralogistyka/" },
   { label: "Bankowość i ubezpieczenia", href: "/branze/bankowosc-i-ubezpieczenia/" },
-  { label: "Technologie informatyczne", href: "/branze/it/" },
   { label: "Produkcja i przemysł", href: "/branze/produkcja/" },
   { label: "Centra usług wspólnych / BPO", href: "/branze/centra-uslug-wspolnych-bpo/" },
 ];
