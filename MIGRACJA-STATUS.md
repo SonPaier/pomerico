@@ -23,8 +23,7 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 
 ## Otwarte – przed startem 18.12
 
-1. **Strona główna niezgodna z promptem (ryzyko dla pozycji).** Jest title „Outsourcing BPO i finansów w Polsce | Pomerico” i H1 „Partner BPO w Polsce”. Według promptu ma być title „BPO, outsourcing i agencja rekrutacyjna Gdańsk | Pomerico”, H1 „Partner BPO i outsourcingu z Gdańska: finanse, HR i rekrutacja”, opis i sekcje H2 z sześcioma chronionymi frazami (Gdańsk).
-2. **Brak numeru KRAZ 13050** w stopce i klauzuli.
+1. ~~Strona główna i KRAZ~~ – zrobione 15.12 (commit a44a86c): title, opis, H1 i 6 sekcji H2 z promptu, KRAZ 13050 w stopce i klauzuli. Do akceptacji tekstów sekcji H2: Monika + Wiktoria.
 3. **Brak stron z planu:** `/oferta/zarzadzanie-sprzetem-it/` (strona zostaje, dziś tymczasowo 301 na `/uslugi/bpo/`) i `/ekspansja-dania/`. Potrzebne teksty i akceptacja (Monika + Wiktoria).
 4. **Blog:** wpisy „AI Act w HR” i „Jawność wynagrodzeń” zawierają treści prawne spoza .com; prompt mówi „bez nowych twierdzeń prawnych”. Decyzja Moniki.
 5. **Body leasing** w `llms.txt` wymienia „specjalistów IT”; plan: tylko finanse i HR.
@@ -34,6 +33,6 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 
 ## Następny ruch
 
-- Claude: poprawki strony głównej i KRAZ (pkt 1–2) – po akceptacji Moniki.
+- Monika + Wiktoria: akceptacja tekstów nowych sekcji na stronie głównej.
 - Monika: decyzja w pkt 4, teksty do pkt 3.
 - Tomek: pkt 6 i 8.
