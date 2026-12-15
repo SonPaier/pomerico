@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
 import { data, faqItems, metaTitle, metaDescription, path } from "@/content/services/ai-transformation";
@@ -22,30 +23,10 @@ export const metadata: Metadata = withOgImage({
   },
 });
 
-const serviceJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "@id": `https://pomerico.com${path}#service`,
-  name: "AI Transformation",
-  serviceType: "AI transformation consulting",
-  description: metaDescription,
-  url: `https://pomerico.com${path}`,
-  provider: { "@id": "https://pomerico.com/#organization" },
-  areaServed: [
-    { "@type": "Country", name: "Poland" },
-    { "@type": "Country", name: "Denmark" },
-    { "@type": "Place", name: "Nordics" },
-    { "@type": "Place", name: "EU" },
-  ],
-};
-
 export default function Page() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
-      />
+      <ServiceJsonLd name="AI Transformation" serviceType="AI transformation consulting" path={path} description={metaDescription} />
       <ServicePageTemplate
         data={data}
         allCaseStudyCards={allCaseStudyCards}

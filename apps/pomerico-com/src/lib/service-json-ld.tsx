@@ -18,11 +18,13 @@ export function ServiceJsonLd({ name, serviceType, path, description }: ServiceJ
     description,
     url: `${SITE}${path}`,
     provider: { "@id": `${SITE}/#organization` },
+    // Same list as the Organization schema in app/layout.tsx – keep both in sync.
     areaServed: [
       { "@type": "Country", name: "Poland" },
       { "@type": "Country", name: "Denmark" },
-      { "@type": "Place", name: "Nordics" },
-      { "@type": "Place", name: "EU" },
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Australia" },
+      { "@type": "Continent", name: "Europe" },
     ],
   };
 
