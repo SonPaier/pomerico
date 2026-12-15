@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
 import { data, faqItems } from "@/content/services/finance-outsourcing-contracting";
@@ -25,5 +26,10 @@ export const metadata: Metadata = withOgImage({
 });
 
 export default function Page() {
-  return <ServicePageTemplate relatedServices={relatedServices("finance-outsourcing-contracting")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
+  return (
+    <>
+      <ServiceJsonLd name="Finance & Accounting Outsourcing in Poland" serviceType="Finance and accounting outsourcing" path="/services/finance-outsourcing-contracting" description={data.metaDescription} />
+      <ServicePageTemplate relatedServices={relatedServices("finance-outsourcing-contracting")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />
+    </>
+  );
 }

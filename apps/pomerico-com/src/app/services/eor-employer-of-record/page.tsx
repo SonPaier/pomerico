@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import Image from "next/image";
 import { data, eorComparisonTable, faqItems } from "@/content/services/eor-employer-of-record";
@@ -42,6 +43,7 @@ export default function Page() {
 
   return (
     <>
+      <ServiceJsonLd name="Employer of Record (EOR) in Poland" serviceType="Employer of record" path="/services/eor-employer-of-record" description={data.metaDescription} />
       {/* Hero */}
       <HeroSection data={data.hero} />
 

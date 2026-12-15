@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
 import { data, faqItems } from "@/content/services/recruitment-services-rpo";
@@ -25,5 +26,10 @@ export const metadata: Metadata = withOgImage({
 });
 
 export default function RecruitmentServicesRPOPage() {
-  return <ServicePageTemplate relatedServices={relatedServices("recruitment-services-rpo")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
+  return (
+    <>
+      <ServiceJsonLd name="Recruitment Services & RPO in Poland" serviceType="Recruitment process outsourcing" path="/services/recruitment-services-rpo" description={data.metaDescription} />
+      <ServicePageTemplate relatedServices={relatedServices("recruitment-services-rpo")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />
+    </>
+  );
 }

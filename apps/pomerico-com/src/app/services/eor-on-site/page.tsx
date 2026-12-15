@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
 import { data, faqItems } from "@/content/services/eor-on-site";
@@ -25,5 +26,10 @@ export const metadata: Metadata = withOgImage({
 });
 
 export default function Page() {
-  return <ServicePageTemplate relatedServices={relatedServices("eor-on-site")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />;
+  return (
+    <>
+      <ServiceJsonLd name="EOR + On-Site Teams in Poland" serviceType="Employer of record with on-site team" path="/services/eor-on-site" description={data.metaDescription} />
+      <ServicePageTemplate relatedServices={relatedServices("eor-on-site")} data={data} allCaseStudyCards={allCaseStudyCards} clutchBadge={clutchBadge} submitAction={submitContactForm} faqItems={faqItems} />
+    </>
+  );
 }

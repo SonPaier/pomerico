@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
 import { withOgImage } from "@/lib/og-image";
 import Image from "next/image";
 import { data, faqItems } from "@/content/services/nearshoring-in-poland";
@@ -42,6 +43,7 @@ export default function Page() {
 
   return (
     <>
+      <ServiceJsonLd name="Nearshoring in Poland" serviceType="Nearshoring" path="/services/nearshoring-in-poland" description={data.metaDescription} />
       {/* Hero */}
       <HeroSection data={data.hero} />
 

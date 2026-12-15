@@ -2,6 +2,7 @@
 
 > Pomerico Group is a BPO and finance outsourcing partner based in Gdańsk, Poland. Since 2015 we provide finance teams, recruitment, EOR and HR outsourcing for international companies operating in Poland.
 
+
 ## Company Facts
 
 - Legal name: Pomerico Group Sp. z o.o.
@@ -11,6 +12,7 @@
 - General Manager: Sebastian Kunc
 - Website: https://pomerico.com
 - LinkedIn: https://www.linkedin.com/company/pomerico/
+
 
 ## Key Metrics
 
@@ -22,39 +24,54 @@
 - First candidates within 48 hours
 - Full teams onboarded in 2-4 weeks
 
+
 ## Services
 
 - AI Transformation: AI readiness reviews, process mapping and documentation, standardisation before automation, business case for AI use cases, AI pilots on the client's own systems in finance, HR and recruitment, and recruitment of AI engineers for client projects. Internally Pomerico uses Claude and ChatGPT. In HR and recruitment, hiring and people decisions are made by people. https://pomerico.com/services/ai-transformation
-- BPO – Business Process Outsourcing: full takeover of HR, finance, IT, admin processes with dedicated teams and KPI delivery
-- Finance Outsourcing & Contracting: accounting, controlling, payroll, operational finance with SAP/SQL/Python expertise
-- Recruitment Services / RPO: end-to-end recruitment, Direct Search, Executive Search, employer branding
-- EOR – Employer of Record: Pomerico is sole legal employer, hire in Poland/EU without local entity setup
-- EOR On-Site: Employer of Record with dedicated onsite management and remote team coordination
-- PEO – Professional Employer Organization: co-employment model, client retains operational control, Pomerico handles HR admin and compliance
-- Body Leasing / Staff Augmentation: flexible specialist deployment in IT, HR, Finance, Marketing
-- HR Outsourcing & Consulting: HR audits, competency matrices, interim HR leadership, HRBP contracting
-- Market Entry in Poland: legal, tax, HR, accounting and compliance support for companies entering the Polish market
-- Business Consulting / Tax & Law: Polish tax regulations, legal compliance, international expansion advisory
-- Nearshoring in Poland: dedicated teams operating in client's time zone at competitive rates
-- IT Contracting: developers, DevOps, data engineers, cloud engineers on flexible terms
+- BPO – Business Process Outsourcing: full takeover of HR, finance, IT, admin processes with dedicated teams and KPI delivery https://pomerico.com/services/bpo-business-process-outsourcing
+- Finance Outsourcing & Contracting: accounting, controlling, payroll, operational finance with SAP/SQL/Python expertise https://pomerico.com/services/finance-outsourcing-contracting
+- Recruitment Services / RPO: end-to-end recruitment, Direct Search, Executive Search, employer branding https://pomerico.com/services/recruitment-services-rpo
+- EOR – Employer of Record: Pomerico is sole legal employer, hire in Poland/EU without local entity setup https://pomerico.com/services/eor-employer-of-record
+- EOR On-Site: Employer of Record with dedicated onsite management and remote team coordination https://pomerico.com/services/eor-on-site
+- PEO – Professional Employer Organization: co-employment model, client retains operational control, Pomerico handles HR admin and compliance https://pomerico.com/services/peo-professional-employer-organization
+- Body Leasing / Staff Augmentation: flexible specialist deployment in IT, HR, Finance, Marketing https://pomerico.com/services/body-leasing-staff-augmentation
+- HR Outsourcing & Consulting: HR audits, competency matrices, interim HR leadership, HRBP contracting https://pomerico.com/services/hr-outsourcing-consulting
+- Market Entry in Poland: legal, tax, HR, accounting and compliance support for companies entering the Polish market https://pomerico.com/services/market-entry-in-poland
+- Business Consulting / Tax & Law: Polish tax regulations, legal compliance, international expansion advisory https://pomerico.com/services/business-consulting-tax-law
+- Nearshoring in Poland: dedicated teams operating in client's time zone at competitive rates https://pomerico.com/services/nearshoring-in-poland
+
 
 ## Industries
 
-- Information Technology: Big Data, AI, DevOps, software development teams
-- Manufacturing & Industry: production managers, quality engineers, warehouse automation teams
-- Banking & Insurance: financial professionals, risk analysts, compliance specialists for regulated environments
-- Intralogistics & Warehousing: maintenance teams, operations staff, engineering teams for automated facilities
-- Shared Services / BPO: staffing and managing shared service centers with finance, HR, customer support teams
+- Information Technology: Big Data, AI, DevOps, software development teams https://pomerico.com/industries/information-technology
+- Manufacturing & Industry: production managers, quality engineers, warehouse automation teams https://pomerico.com/industries/manufacturing-industry
+- Banking & Insurance: financial professionals, risk analysts, compliance specialists for regulated environments https://pomerico.com/industries/banking-insurance
+- Intralogistics & Warehousing: maintenance teams, operations staff, engineering teams for automated facilities https://pomerico.com/industries/intralogistics
+- Shared Services / BPO: staffing and managing shared service centers with finance, HR, customer support teams https://pomerico.com/industries/shared-services-bpo
 
 ## Case Studies
 
-- Hedepy: launched Czech online therapy platform in Poland via EOR without local entity, operational within weeks
-- Datumo: 17-phase HR transformation over 12 months — recruitment systems, employer branding, org design, career paths
-- SSI Schaefer: built 35-person maintenance team for automated warehousing in 3 months (half planned time)
-- Babord VAP: 60 successful hires from 1,600 applications, 40,000 people reached through recruitment campaigns
-- Kardex: executive search for Country Sales Manager in intralogistics/warehouse automation
-- Joong Won Poland: secured Quality Control Manager within weeks after four agencies had rejected the brief
-- Apex Thermo King: multi-stage executive search for Service Network Manager succession
+- Hedepy: launched Czech online therapy platform in Poland via EOR without local entity, operational within weeks https://pomerico.com/case-studies/hedepys-seamless-launch-in-poland-with-pomerico
+- Datumo: 17-phase HR transformation over 12 months — recruitment systems, employer branding, org design, career paths https://pomerico.com/case-studies/comprehensive-hr-transformation-driving-growth
+- SSI Schaefer: built 35-person maintenance team for automated warehousing in 3 months (half planned time) https://pomerico.com/case-studies/building-a-multidisciplinary-maintenance-team-for-automated-warehousing
+- Babord VAP: 60 successful hires from 1,600 applications, 40,000 people reached through recruitment campaigns https://pomerico.com/case-studies/60-hires-1600-applications-40000-people-reached
+- Kardex: executive search for Country Sales Manager in intralogistics/warehouse automation https://pomerico.com/case-studies/recruiting-a-strategic-country-sales-manager-for-market-expansion
+- Joong Won Poland: secured Quality Control Manager within weeks after four agencies had rejected the brief https://pomerico.com/case-studies/how-we-secured-a-quality-control-expert-in-just-weeks
+- Apex Thermo King: multi-stage executive search for Service Network Manager succession https://pomerico.com/case-studies/how-pomerico-ensured-a-successful-succession-and-hired-the-ideal-service-network-leader
+
+## Blog
+
+- AI Act in HR and Recruitment: What Is Allowed Today: https://pomerico.com/blog/ai-act-in-hr-and-recruitment
+- Pay Transparency in Poland: What to Do Before the Act: https://pomerico.com/blog/pay-transparency-before-the-act-enters-into-force
+- Accounts Payable Process Documentation: Why It Pays Off: https://pomerico.com/blog/accounts-payable-process-documentation
+- Accounts Payable Onboarding: 7 Mistakes to Avoid: https://pomerico.com/blog/accounts-payable-onboarding-mistakes
+- Polish SSCs and Scandinavian Expectations: Why Culture Matters: https://pomerico.com/blog/polish-sscs-and-scandinavian-expectations
+- Recruitment in Accounts Payable: https://pomerico.com/blog/recruiting-for-an-accounts-payable-team
+- What an SSC Finance Manager Wants From an Outsourcing Partner: https://pomerico.com/blog/what-an-ssc-finance-manager-really-wants-to-hear
+- Hiring in Poland: What to Do Before You Sign the Contract: https://pomerico.com/blog/hiring-in-poland
+- Accounts Payable Under Pressure – A Leader's Perspective: https://pomerico.com/blog/accounts-payable-under-pressure
+- How to Hire More Effectively: https://pomerico.com/blog/how-to-hire-more-effectively
+- DORA and Financial Outsourcing: What You Need to Know: https://pomerico.com/blog/dora-vs-outsourcing
 
 ## Contact
 
@@ -65,6 +82,7 @@
 - Phone (DK): +45 92 45 39 27
 - Key contact: Wiktoria Wierzbicka, HR Project & Operations Manager
 - Available: Mon-Fri, 9:00-17:00 CET
+
 
 ## Sitemap
 
