@@ -6,7 +6,7 @@ import { blogPosts } from "@/content/blog/listing";
 import { plBlogPostLabels, plLocale, plSiteUrl } from "@/content/ui-labels";
 import { BlogPostTemplate } from "@pomerico/ui";
 
-const SLUG = "jak-rekrutowac-skuteczniej";
+const SLUG = "jak-skuteczniej-rekrutowac";
 const TITLE = "Jak rekrutować skuteczniej | Pomerico";
 const DESCRIPTION =
   "Jak rekrutować skuteczniej: dobór narzędzi, Direct Search, profil kandydata, onboarding i niska rotacja. Praktyczne wskazówki HR od Pomerico Group.";
@@ -14,7 +14,7 @@ const DESCRIPTION =
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: plAlternates("/blog/jak-rekrutowac-skuteczniej"),
+  alternates: plAlternates("/blog/jak-skuteczniej-rekrutowac"),
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

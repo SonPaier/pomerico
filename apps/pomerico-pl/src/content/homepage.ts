@@ -9,25 +9,25 @@ export const homepageServiceCards: ServiceCard[] = [
     icon: "/images/icon-person-growth-performance.png",
     heading: "Outsourcing finansów i kontraktowanie",
     description: "Zoptymalizowane operacje finansowe, szybsze wyniki, niezawodna zgodność z przepisami i raportowanie.",
-    href: "/oferta/outsourcing-finansow/",
+    href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
   },
   {
     icon: "/images/icon-handshake-partnership.png",
     heading: "Body leasing / staff augmentation",
     description: "Elastyczne skalowanie zespołu, szybki dostęp do specjalistów, bez długoterminowych zobowiązań.",
-    href: "/oferta/body-leasing/",
+    href: "/uslugi/wynajem-specjalistow/",
   },
   {
     icon: "/images/icon-id-card-employer-of-record.png",
     heading: "Employer of Record (EOR)",
     description: "Zgodność z lokalnymi przepisami, zatrudnianie międzynarodowe bez ryzyka, obsługa płac i umów.",
-    href: "/oferta/employer-of-record-eor/",
+    href: "/uslugi/eor/",
   },
   {
     icon: "/images/icon-globe-international-expansion.png",
     heading: "Outsourcing procesów biznesowych (BPO)",
     description: "Zoptymalizowane procesy biznesowe, niższe koszty operacyjne, koncentracja na kluczowej działalności.",
-    href: "/oferta/outsourcing-procesow-biznesowych-bpo/",
+    href: "/uslugi/bpo/",
   },
   {
     icon: "/images/icon-recruitment-talent-search.png",
@@ -39,7 +39,7 @@ export const homepageServiceCards: ServiceCard[] = [
     icon: "/images/icon-shield-employer-compliance.png",
     heading: "Wejście na rynek polski",
     description: "Znajomość lokalnego rynku, przygotowanie prawne i kadrowe, szybka ekspansja.",
-    href: "/oferta/wejscie-na-rynek-polski/",
+    href: "/uslugi/wejscie-na-rynek-polski/",
   },
   {
     icon: "/images/icon-hr-team-search.png",
@@ -51,7 +51,7 @@ export const homepageServiceCards: ServiceCard[] = [
     icon: "/images/icon-workflow-process-automation.png",
     heading: "Nearshoring w Polsce",
     description: "Wykorzystaj wykwalifikowane kadry i lokalizację Polski w UE do efektywnego kosztowo nearshoringu.",
-    href: "/oferta/nearshoring-w-polsce/",
+    href: "/uslugi/nearshoring/",
   },
 ];
 

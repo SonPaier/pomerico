@@ -73,7 +73,7 @@ export default function Home() {
                 Umów konsultację
               </Link>
               <Link
-                href="/oferta/"
+                href="/uslugi/"
                 className="inline-flex items-center gap-2 rounded border border-white px-8 py-4 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/10"
               >
                 Nasze kompetencje
@@ -103,7 +103,7 @@ export default function Home() {
           <ServiceCardGrid cards={homepageServiceCards} linkLabel="Dowiedz się więcej" />
           <div className="mt-10 text-center">
             <Link
-              href="/oferta/"
+              href="/uslugi/"
               className="inline-flex items-center gap-2 rounded border border-primary-blue px-8 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-primary-blue transition-colors hover:bg-primary-blue hover:text-white"
             >
               Zobacz wszystkie usługi

@@ -6,5 +6,5 @@ export const aiInYourBackOffice: ContentSectionData = {
   paragraphs: [
     "Praca w finansach i HR jest pełna powtarzalnych kroków: faktury, uzgodnienia, raporty i dokumenty onboardingowe. Opisujemy te kroki, szacujemy, gdzie AI może pomóc, i prowadzimy pilotaż w Twoich systemach. Jeśli w tym czasie potrzebujesz dodatkowych rąk do pracy, możemy zapewnić zespół do obsługi procesu.",
   ],
-  link: { label: "Zobacz transformację AI", href: "/oferta/transformacja-ai/" },
+  link: { label: "Zobacz transformację AI", href: "/uslugi/transformacja-ai/" },
 };

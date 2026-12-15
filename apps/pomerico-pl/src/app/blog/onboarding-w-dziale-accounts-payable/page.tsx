@@ -14,7 +14,7 @@ export const metadata: Metadata = withOgImage(
   {
     title: { absolute: TITLE },
     description: DESCRIPTION,
-    alternates: plAlternates("/blog/bledy-w-onboardingu-accounts-payable"),
+    alternates: plAlternates("/blog/onboarding-w-dziale-accounts-payable"),
     openGraph: { title: TITLE, description: DESCRIPTION, type: "article" },
   },
   blogPostOgImage(accountsPayableOnboardingMistakes)
@@ -24,9 +24,9 @@ export default function AccountsPayableOnboardingMistakesPage() {
   return (
     <BlogPostTemplate
       post={accountsPayableOnboardingMistakes}
-      slug="bledy-w-onboardingu-accounts-payable"
+      slug="onboarding-w-dziale-accounts-payable"
       category="Finanse, Accounts Payable, Onboarding"
-      relatedPosts={blogPosts.filter((p) => p.slug !== "bledy-w-onboardingu-accounts-payable")}
+      relatedPosts={blogPosts.filter((p) => p.slug !== "onboarding-w-dziale-accounts-payable")}
       labels={plBlogPostLabels}
       locale={plLocale}
       siteUrl={plSiteUrl}

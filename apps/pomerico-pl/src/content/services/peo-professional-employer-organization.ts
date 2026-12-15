@@ -194,7 +194,7 @@ export const peoComparisonTable: ComparisonTableProps = {
   ctaLabel: "Porozmawiaj z nami – bezpłatna konsultacja →",
   ctaHref: "/kontakt/",
   ctaSecondaryLabel: "Dowiedz się więcej o EOR →",
-  ctaSecondaryHref: "/oferta/employer-of-record-eor/",
+  ctaSecondaryHref: "/uslugi/eor/",
   footnote:
     "Nadal masz wątpliwości? W praktyce większość firm, które dopiero wchodzą do Polski, zaczyna od EOR ze względu na szybkość i prostotę, a po założeniu własnej spółki przechodzi na PEO. Pomerico wspiera oba etapy – i przejście między nimi.",
   notSureLabel: plComparisonNotSureLabel,

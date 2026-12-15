@@ -16,14 +16,14 @@ const blogPosts: { slug: string; date: string }[] = [
   { slug: "ai-act-w-hr-i-rekrutacji", date: "23/11/2026" },
   { slug: "jawnosc-wynagrodzen", date: "18/11/2026" },
   { slug: "dokumentacja-procesow-accounts-payable", date: "27/10/2026" },
-  { slug: "bledy-w-onboardingu-accounts-payable", date: "21/10/2026" },
+  { slug: "onboarding-w-dziale-accounts-payable", date: "21/10/2026" },
   { slug: "polskie-ssc-a-oczekiwania-skandynawow", date: "13/10/2026" },
   { slug: "rekrutacja-do-zespolu-accounts-payable", date: "08/10/2026" },
-  { slug: "czego-chce-uslyszec-finance-manager-ssc", date: "06/10/2026" },
-  { slug: "zatrudnienie-w-polsce", date: "30/09/2026" },
+  { slug: "czego-oczekuje-manager-finansow-w-ssc", date: "06/10/2026" },
+  { slug: "zatrudnienie-pracownika-w-polsce-firma-zagraniczna", date: "30/09/2026" },
   { slug: "accounts-payable-pod-presja", date: "03/06/2026" },
-  { slug: "jak-rekrutowac-skuteczniej", date: "24/02/2026" },
-  { slug: "dora-a-outsourcing", date: "24/02/2026" },
+  { slug: "jak-skuteczniej-rekrutowac", date: "24/02/2026" },
+  { slug: "dora-a-outsourcing-finansow", date: "24/02/2026" },
 ];
 
 const caseStudies = [
@@ -53,7 +53,7 @@ type Entry = MetadataRoute.Sitemap[number];
 function pageEntry(path: string): Entry {
   const url = path === "/" ? `${baseUrl}/` : `${baseUrl}${path}`;
   if (path === "/") return { url, changeFrequency: "weekly", priority: 1 };
-  if (path === "/o-nas/" || path === "/oferta/") return { url, changeFrequency: "monthly", priority: 0.9 };
+  if (path === "/o-nas/" || path === "/uslugi/") return { url, changeFrequency: "monthly", priority: 0.9 };
   if (path === "/realizacje/") return { url, changeFrequency: "weekly", priority: 0.8 };
   if (path === "/branze/" || path === "/kontakt/") return { url, changeFrequency: "monthly", priority: 0.8 };
   if (path === "/blog/") return { url, changeFrequency: "weekly", priority: 0.6 };

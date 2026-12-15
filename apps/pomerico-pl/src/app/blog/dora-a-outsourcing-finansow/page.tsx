@@ -14,7 +14,7 @@ export const metadata: Metadata = withOgImage(
   {
     title: { absolute: TITLE },
     description: DESCRIPTION,
-    alternates: plAlternates("/blog/dora-a-outsourcing"),
+    alternates: plAlternates("/blog/dora-a-outsourcing-finansow"),
     openGraph: { title: TITLE, description: DESCRIPTION, type: "article" },
   },
   blogPostOgImage(doraVsOutsourcing)
@@ -24,9 +24,9 @@ export default function DoraVsOutsourcingPage() {
   return (
     <BlogPostTemplate
       post={doraVsOutsourcing}
-      slug="dora-a-outsourcing"
+      slug="dora-a-outsourcing-finansow"
       category="Compliance i regulacje"
-      relatedPosts={blogPosts.filter((p) => p.slug !== "dora-a-outsourcing")}
+      relatedPosts={blogPosts.filter((p) => p.slug !== "dora-a-outsourcing-finansow")}
       labels={plBlogPostLabels}
       locale={plLocale}
       siteUrl={plSiteUrl}

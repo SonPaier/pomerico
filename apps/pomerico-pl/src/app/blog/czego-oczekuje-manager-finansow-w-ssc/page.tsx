@@ -6,7 +6,7 @@ import { blogPosts } from "@/content/blog/listing";
 import { plBlogPostLabels, plLocale, plSiteUrl } from "@/content/ui-labels";
 import { BlogPostTemplate } from "@pomerico/ui";
 
-const SLUG = "czego-chce-uslyszec-finance-manager-ssc";
+const SLUG = "czego-oczekuje-manager-finansow-w-ssc";
 const TITLE = "Czego finance manager w SSC oczekuje od partnera | Pomerico";
 const DESCRIPTION =
   "Czego finance managerowie w SSC, BSC i GBS nie chcą słyszeć od partnerów outsourcingowych, a co przykuwa ich uwagę: konkret, brak zakłóceń, ryzyko.";
@@ -14,7 +14,7 @@ const DESCRIPTION =
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: plAlternates("/blog/czego-chce-uslyszec-finance-manager-ssc"),
+  alternates: plAlternates("/blog/czego-oczekuje-manager-finansow-w-ssc"),
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

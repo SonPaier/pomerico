@@ -2,7 +2,7 @@ import type { FAQItem, ServiceCard, ServicePageData } from "@pomerico/content";
 
 // Polska wersja /services/ai-transformation z pomerico.com.
 
-export const path = "/oferta/transformacja-ai";
+export const path = "/uslugi/transformacja-ai";
 
 export const metaTitle = "Transformacja AI w finansach, HR i rekrutacji | Pomerico";
 export const metaDescription =
@@ -51,7 +51,7 @@ export const data: ServicePageData = {
       description:
         "Jeśli w czasie zmian proces potrzebuje więcej osób, możemy zapewnić zespół w modelu body leasingu lub BPO.",
       descriptionHtml:
-        'Jeśli w czasie zmian proces potrzebuje więcej osób, możemy zapewnić zespół w modelu <a href="/oferta/body-leasing/">body leasingu</a> lub <a href="/oferta/outsourcing-procesow-biznesowych-bpo/">BPO</a>.',
+        'Jeśli w czasie zmian proces potrzebuje więcej osób, możemy zapewnić zespół w modelu <a href="/uslugi/wynajem-specjalistow/">body leasingu</a> lub <a href="/uslugi/bpo/">BPO</a>.',
     },
   ],
   services: {
@@ -200,7 +200,7 @@ export const faqItems: FAQItem[] = [
   },
 ];
 
-/** Karta używana na stronie głównej i na liście usług (/oferta/). */
+/** Karta używana na stronie głównej i na liście usług (/uslugi/). */
 export const aiTransformationCard: ServiceCard = {
   icon: "/images/icon-workflow-process-automation.png",
   heading: "Transformacja AI",

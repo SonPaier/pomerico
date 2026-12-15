@@ -32,7 +32,7 @@ const metaTitle = "Nearshoring w Polsce – zespoły w UE | Pomerico";
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/nearshoring-w-polsce"),
+  alternates: plAlternates("/uslugi/nearshoring"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,
@@ -56,7 +56,7 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbServices, href: "/oferta/" },
+          { label: l.breadcrumbServices, href: "/uslugi/" },
           { label: data.title },
         ]}
         siteUrl={plSiteUrl}

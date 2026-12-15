@@ -63,7 +63,7 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbServices, href: "/oferta/" },
+          { label: l.breadcrumbServices, href: "/uslugi/" },
           { label: data.title },
         ]}
         siteUrl={plSiteUrl}

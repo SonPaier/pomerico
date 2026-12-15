@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
-import { data, faqItems } from "@/content/services/eor-on-site";
+import { data, faqItems } from "@/content/services/finance-outsourcing-contracting";
 import { allCaseStudyCards } from "@/content/case-studies";
 import { clutchBadge } from "@/content/shared";
-import { plServicePageLabels, plSiteUrl } from "@/content/ui-labels";
 import { submitContactForm } from "@/app/actions/contact";
+import { plServicePageLabels, plSiteUrl } from "@/content/ui-labels";
 
-const metaTitle = "EOR + On Site – zespoły na miejscu w Polsce | Pomerico";
+const metaTitle = "Outsourcing finansów w Polsce – AP/AR i controlling | Pomerico";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/eor-on-site"),
+  alternates: plAlternates("/uslugi/outsourcing-finansow-i-ksiegowosci"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,

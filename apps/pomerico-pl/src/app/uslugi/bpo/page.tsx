@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
-import { data, faqItems } from "@/content/services/finance-outsourcing-contracting";
+import { data, faqItems } from "@/content/services/bpo-business-process-outsourcing";
 import { allCaseStudyCards } from "@/content/case-studies";
 import { clutchBadge } from "@/content/shared";
 import { submitContactForm } from "@/app/actions/contact";
 import { plServicePageLabels, plSiteUrl } from "@/content/ui-labels";
 
-const metaTitle = "Outsourcing finansów w Polsce – AP/AR i controlling | Pomerico";
+const metaTitle = "BPO w Polsce – outsourcing procesów | Pomerico";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/outsourcing-finansow"),
+  alternates: plAlternates("/uslugi/bpo"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,

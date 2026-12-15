@@ -120,5 +120,5 @@ export const homepageAiFaqItem: FAQItem = {
     "Tak, w finansach, HR i rekrutacji. Przeglądamy proces, uzgadniamy jeden sposób pracy i prowadzimy pilotaż AI w Twoich systemach. Sami też na co dzień korzystamy z narzędzi Claude i ChatGPT.",
 };
 
-// Kategoria „Transformacja AI” na /faq/: pierwsze 5 pytań z /oferta/transformacja-ai/, w identycznym brzmieniu.
+// Kategoria „Transformacja AI” na /faq/: pierwsze 5 pytań z /uslugi/transformacja-ai/, w identycznym brzmieniu.
 export const aiTransformationFaqCategory: FAQItem[] = aiTransformationFaqItems.slice(0, 5);

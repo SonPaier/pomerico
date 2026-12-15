@@ -130,7 +130,7 @@ export const aiActInHrAndRecruitment = {
 <h2>Jak podchodzimy do tego w Pomerico</h2>
 <p>AI wspiera nasze <a href="/oferta/hr-outsourcing/">procesy HR</a>. Decyzję o kandydacie zawsze podejmuje jednak <a href="/oferta/agencja-rekrutacyjna/">rekruter</a>.</p>
 <p>To samo podejście może być stosowane w projektach transformacji AI: najpierw mapa procesów i analiza ryzyka każdego zastosowania, następnie dobór narzędzia i zaprojektowanie realnego nadzoru człowieka. Nadzór człowieka projektujemy od początku, a nie dokładamy go po wdrożeniu.</p>
-<p>Jeśli chcesz sprawdzić, gdzie AI w Twoim HR lub centrum usług wspólnych pomaga, a gdzie już ocenia ludzi, zobacz naszą usługę <strong><a href="/oferta/transformacja-ai/">AI Transformation →</a></strong> albo <strong><a href="/kontakt/">umów krótką rozmowę →</a></strong>.</p>`,
+<p>Jeśli chcesz sprawdzić, gdzie AI w Twoim HR lub centrum usług wspólnych pomaga, a gdzie już ocenia ludzi, zobacz naszą usługę <strong><a href="/uslugi/transformacja-ai/">AI Transformation →</a></strong> albo <strong><a href="/kontakt/">umów krótką rozmowę →</a></strong>.</p>`,
   faq: {
     title: "FAQ: AI Act w HR i rekrutacji",
     items: [

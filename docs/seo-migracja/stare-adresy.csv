@@ -3,28 +3,28 @@ stary_adres,klikniecia_16m,wyswietlenia_16m,pozycja,linki_zewn,priorytet,stary_t
 /o-nas/,87,3168,5.85,0,A,O nas - Pomerico,sitemap+crawl,/o-nas/,zostaje,pewne,
 /kontakt/,28,3540,6.92,0,A,Kontakt - Pomerico,sitemap+crawl,/kontakt/,zostaje,pewne,
 /realizacje/,1,458,15.71,0,A,Realizacje - Pomerico,sitemap+crawl,/realizacje/,zostaje,pewne,
-/oferta/,0,0,,0,C,Oferta,sitemap,/oferta/,zostaje,pewne,
+/oferta/,0,0,,0,C,Oferta,sitemap,/uslugi/,301,zatwierdzone,lista usług pod nowym adresem /uslugi/ (decyzja 15.12: struktura jak w prompcie)
 /oferta/hr-outsourcing/,8,3141,20.99,0,A,Outsourcing HR - Pomerico,sitemap+crawl,/oferta/hr-outsourcing/,zostaje,pewne,
 /oferta/agencja-rekrutacyjna/,0,0,,0,C,Agencja rekrutacyjna,sitemap,/oferta/agencja-rekrutacyjna/,zostaje,pewne,
 /oferta/consulting-biznesowy/,2,1377,14.24,0,A,Consulting biznesowy - Pomerico,sitemap+crawl,/oferta/consulting-biznesowy/,zostaje,pewne,
 /polityka-prywatnosci/,1,570,14.43,0,A,Polityka prywatności - Pomerico,sitemap+crawl,/polityka-prywatnosci/,zostaje,pewne,
 /klauzula-informacyjna/,0,1104,9.49,0,B,Klauzula informacyjna - Pomerico,sitemap+crawl,/klauzula-informacyjna/,zostaje,pewne,
 /blog/,0,0,,0,C,Blog,sitemap,/blog/,zostaje,pewne,
-/oferta/oferta-dla-biznesu/,2,1146,8.79,0,A,Dla biznesu - Pomerico,sitemap+crawl,/oferta/,301,pewne,ogólna strona oferty dla firm
+/oferta/oferta-dla-biznesu/,2,1146,8.79,0,A,Dla biznesu - Pomerico,sitemap+crawl,/uslugi/,301,zatwierdzone,ogólna strona oferty dla firm
 /realizacje_home/,0,6,2.83,0,B,Realizacje (archiwum),sitemap,/realizacje/,301,pewne,
 /realizacje_home/hedepy/,0,0,,0,C,Hedepy,sitemap,/realizacje/hedepy/,301,pewne,ten sam klient
 /realizacje_home/z-wiezy-dentysta/,0,0,,0,C,Z Wieży Dentysta - Pomerico,sitemap,/realizacje/,301,pewne,brak tej realizacji na nowej stronie
 /realizacje_home/joong-won/,0,0,,0,C,Joong Won - Pomerico,sitemap,/realizacje/,301,pewne,brak tej realizacji na nowej stronie
 /realizacje_home/schafer/,0,0,,0,C,Schafer - Pomerico,sitemap,/realizacje/,301,pewne,brak tej realizacji na nowej stronie
-/category/consulting/,0,0,,0,C,Consulting - Pomerico,sitemap,/blog/,301,pewne,
-/category/doradztwo/,0,0,,0,C,Doradztwo,sitemap,/blog/,301,pewne,
-/category/szkolenia/,0,0,,0,C,Szkolenia,sitemap,/blog/,301,pewne,
+/category/consulting/,0,0,,0,C,Consulting - Pomerico,sitemap,–,410,zatwierdzone,pusta kategoria
+/category/doradztwo/,0,0,,0,C,Doradztwo,sitemap,–,410,zatwierdzone,pusta kategoria
+/category/szkolenia/,0,0,,0,C,Szkolenia,sitemap,–,410,zatwierdzone,pusta kategoria
 /dzien-dobry-1/,0,0,,0,C,Dzień dobry 1 - Pomerico,sitemap,–,410,zatwierdzone,wpis testowy z Lorem Ipsum z 27.01.2022 (szablon WP); 0 wyświetleń w GSC przez 16 mies.
 /dzien-dobry-2/,0,0,,0,C,Dzień dobry 2,sitemap,–,410,zatwierdzone,wpis testowy z Lorem Ipsum z 27.01.2022 (szablon WP); 0 wyświetleń w GSC przez 16 mies.
 /dzien-dobry-3/,0,0,,0,C,Dzień dobry 3,sitemap,–,410,zatwierdzone,wpis testowy z Lorem Ipsum z 27.01.2022 (szablon WP); 0 wyświetleń w GSC przez 16 mies.
 /dzien-dobry-4/,0,0,,0,C,Dzień dobry 4 - Pomerico,sitemap,–,410,zatwierdzone,wpis testowy z Lorem Ipsum z 27.01.2022 (szablon WP); 0 wyświetleń w GSC przez 16 mies.
 /oferta/agencja-rekrutacyjna-it/,0,0,,0,C,Skuteczna Agencja Rekrutacyjna IT - Pomerico,sitemap,/oferta/agencja-rekrutacyjna/,301,zatwierdzone,
-/oferta/zarzadzanie-sprzetem-it/,4,1867,17.42,0,A,Zarządzanie sprzętem IT - Pomerico,sitemap+crawl,/oferta/,301,zatwierdzone,IT contracting znika z usług
-/oferta/klient-indywidualny/,6,788,9.49,0,A,Dla klienta indywidualnego - Pomerico,sitemap+crawl,/oferta/,301,zatwierdzone,
-/dolacz-do-nas/,15,1880,7.23,0,A,Dołącz do nas - Pomerico,sitemap+crawl,/kontakt/,301,zatwierdzone,
-/znajdz-prace/,44,2031,6.2,0,A,Znajdź pracę - Pomerico (H1: Dla kandydatów),sitemap+crawl,/kontakt/,301,zatwierdzone,
+/oferta/zarzadzanie-sprzetem-it/,4,1867,17.42,0,A,Zarządzanie sprzętem IT - Pomerico,sitemap+crawl,/oferta/zarzadzanie-sprzetem-it/,zostaje,zatwierdzone,plan: strona zostaje (sprzęt IT jako część BPO); do czasu akceptacji tekstu tymczasowo 301 na /uslugi/bpo/
+/oferta/klient-indywidualny/,6,788,9.49,0,A,Dla klienta indywidualnego - Pomerico,sitemap+crawl,/o-nas/,301,zatwierdzone,
+/dolacz-do-nas/,15,1880,7.23,0,A,Dołącz do nas - Pomerico,sitemap+crawl,/o-nas/,301,zatwierdzone,kariera usunięta jak na .com
+/znajdz-prace/,44,2031,6.2,0,A,Znajdź pracę - Pomerico (H1: Dla kandydatów),sitemap+crawl,/o-nas/,301,zatwierdzone,kariera usunięta jak na .com

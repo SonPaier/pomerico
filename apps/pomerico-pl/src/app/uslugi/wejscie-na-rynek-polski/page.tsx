@@ -39,7 +39,7 @@ const metaTitle = "Wejście na rynek polski – EOR czy spółka | Pomerico";
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/wejscie-na-rynek-polski"),
+  alternates: plAlternates("/uslugi/wejscie-na-rynek-polski"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,
@@ -63,7 +63,7 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: l.breadcrumbHome, href: "/" },
-          { label: l.breadcrumbServices, href: "/oferta/" },
+          { label: l.breadcrumbServices, href: "/uslugi/" },
           { label: data.title },
         ]}
         siteUrl={plSiteUrl}

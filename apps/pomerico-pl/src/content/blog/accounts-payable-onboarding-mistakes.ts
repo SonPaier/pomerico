@@ -95,5 +95,5 @@ export const accountsPayableOnboardingMistakes = {
     ],
   },
   contentAfterFaq: `<h2>Budujesz lub rozbudowujesz zespół AP w Polsce?</h2>
-<p>W Pomerico Group pomagamy międzynarodowym firmom budować zespoły finansowe w Polsce – poprzez <a href="/oferta/agencja-rekrutacyjna/">rekrutację specjalistów finansowych</a> oraz <a href="/oferta/outsourcing-finansow/">outsourcing i kontraktowanie w finansach</a>, w tym specjalistów Accounts Payable. Jeśli Twój dział AP działa pod presją, przeczytaj artykuł <a href="/blog/accounts-payable-pod-presja/">Accounts Payable pod presją</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a> z naszym zespołem.</p>`,
+<p>W Pomerico Group pomagamy międzynarodowym firmom budować zespoły finansowe w Polsce – poprzez <a href="/oferta/agencja-rekrutacyjna/">rekrutację specjalistów finansowych</a> oraz <a href="/uslugi/outsourcing-finansow-i-ksiegowosci/">outsourcing i kontraktowanie w finansach</a>, w tym specjalistów Accounts Payable. Jeśli Twój dział AP działa pod presją, przeczytaj artykuł <a href="/blog/accounts-payable-pod-presja/">Accounts Payable pod presją</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a> z naszym zespołem.</p>`,
 };

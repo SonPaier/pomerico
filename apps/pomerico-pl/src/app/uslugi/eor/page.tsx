@@ -2,12 +2,7 @@ import type { Metadata } from "next";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import Image from "next/image";
-import {
-  data,
-  peoQuickComparison,
-  peoComparisonTable,
-  faqItems,
-} from "@/content/services/peo-professional-employer-organization";
+import { data, eorComparisonTable, faqItems } from "@/content/services/eor-employer-of-record";
 import { HeroSection } from "@pomerico/ui";
 import { ServiceCardGrid } from "@pomerico/ui";
 import { IconList } from "@pomerico/ui";
@@ -20,7 +15,6 @@ import { TaglineSection } from "@pomerico/ui";
 import { Breadcrumbs } from "@pomerico/ui";
 import { FaqJsonLd } from "@pomerico/ui";
 import { ComparisonTable } from "@pomerico/ui";
-import { QuickComparison } from "@pomerico/ui";
 import { clutchBadge } from "@/content/shared";
 import { allCaseStudyCards } from "@/content/case-studies";
 import {
@@ -36,12 +30,12 @@ import {
 } from "@/content/ui-labels";
 import { submitContactForm } from "@/app/actions/contact";
 
-const metaTitle = "PEO w Polsce – Professional Employer Organization | Pomerico";
+const metaTitle = "Employer of Record (EOR) w Polsce | Pomerico";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/peo"),
+  alternates: plAlternates("/uslugi/eor"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,
@@ -64,15 +58,12 @@ export default function Page() {
       <Breadcrumbs
         items={[
           { label: plBreadcrumbHome, href: "/" },
-          { label: plServicePageLabels.breadcrumbServices, href: "/oferta/" },
+          { label: plServicePageLabels.breadcrumbServices, href: "/uslugi/" },
           { label: data.title },
         ]}
         siteUrl={plSiteUrl}
         ariaLabel={plBreadcrumbAria}
       />
-
-      {/* Szybkie porównanie PEO i EOR */}
-      <QuickComparison {...peoQuickComparison} />
 
       {/* Korzyści */}
       {data.benefits.length > 0 && (
@@ -86,6 +77,9 @@ export default function Page() {
           </div>
         </section>
       )}
+
+      {/* Porównanie: EOR czy własna spółka */}
+      <ComparisonTable {...eorComparisonTable} />
 
       {/* Dla kogo */}
       {data.targetAudience && (
@@ -105,14 +99,18 @@ export default function Page() {
                     __html: data.targetAudience.description,
                   }}
                 />
-                <div className="mt-8 flex items-center justify-between max-w-sm">
+                <div className="mt-8 flex items-center gap-4 rounded-lg border border-dark/5 bg-gray-bg/50 px-4 py-3 max-w-sm">
                   <Image
                     src={clutchBadge}
-                    alt={plServicePageLabels.clutchBadgeAlt}
+                    alt="Zweryfikowany partner Clutch"
                     width={80}
                     height={87}
-                    className="max-w-[80px] shrink-0"
+                    className="max-w-[80px]"
                   />
+                  <div>
+                    <p className="font-ui text-xs font-semibold text-dark/60">Top HR Outsourcing Company</p>
+                    <p className="font-ui text-xs text-dark/50">Clutch, Polska 2023</p>
+                  </div>
                 </div>
               </div>
               <div>
@@ -125,11 +123,6 @@ export default function Page() {
           </div>
         </section>
       )}
-
-      {/* Pełne porównanie PEO i EOR – zaraz po sekcji „Dla kogo” */}
-      <div id="full-comparison">
-        <ComparisonTable {...peoComparisonTable} />
-      </div>
 
       {/* Hasło */}
       {data.tagline && (

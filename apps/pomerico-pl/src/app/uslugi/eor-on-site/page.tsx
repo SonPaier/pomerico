@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
-import { data, faqItems } from "@/content/services/bpo-business-process-outsourcing";
+import { data, faqItems } from "@/content/services/eor-on-site";
 import { allCaseStudyCards } from "@/content/case-studies";
 import { clutchBadge } from "@/content/shared";
-import { submitContactForm } from "@/app/actions/contact";
 import { plServicePageLabels, plSiteUrl } from "@/content/ui-labels";
+import { submitContactForm } from "@/app/actions/contact";
 
-const metaTitle = "BPO w Polsce – outsourcing procesów | Pomerico";
+const metaTitle = "EOR + On Site – zespoły na miejscu w Polsce | Pomerico";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/outsourcing-procesow-biznesowych-bpo"),
+  alternates: plAlternates("/uslugi/eor-on-site"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,

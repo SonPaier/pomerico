@@ -5,8 +5,8 @@ import type { Metadata } from "next";
  *
  * pomerico.pl uses Polish slugs with a trailing slash (`trailingSlash: true` in
  * next.config.ts), so the pages that already existed on the old WordPress site
- * (/o-nas/, /kontakt/, /oferta/, /realizacje/, …) keep exactly the same address.
- * Decision of 2026-12-01.
+ * (/o-nas/, /kontakt/, /realizacje/, /oferta/hr-outsourcing/, …) keep exactly the same address.
+ * New services live under /uslugi/, as in the migration plan (decision of 2026-12-15).
  *
  * Each pair: [Polish path, English path on pomerico.com]. Paths without the
  * trailing slash; `plPath()` adds it.
@@ -19,25 +19,25 @@ export const ROUTES: ReadonlyArray<readonly [pl: string, en: string]> = [
   ["/polityka-prywatnosci", "/privacy-policy"],
   ["/klauzula-informacyjna", "/gdpr-information-clause"],
 
-  ["/oferta", "/services"],
+  ["/uslugi", "/services"],
   ["/oferta/agencja-rekrutacyjna", "/services/recruitment-services-rpo"],
   ["/oferta/hr-outsourcing", "/services/hr-outsourcing-consulting"],
   ["/oferta/consulting-biznesowy", "/services/business-consulting-tax-law"],
-  ["/oferta/outsourcing-finansow", "/services/finance-outsourcing-contracting"],
-  ["/oferta/body-leasing", "/services/body-leasing-staff-augmentation"],
-  ["/oferta/outsourcing-procesow-biznesowych-bpo", "/services/bpo-business-process-outsourcing"],
-  ["/oferta/employer-of-record-eor", "/services/eor-employer-of-record"],
-  ["/oferta/eor-on-site", "/services/eor-on-site"],
-  ["/oferta/wejscie-na-rynek-polski", "/services/market-entry-in-poland"],
-  ["/oferta/nearshoring-w-polsce", "/services/nearshoring-in-poland"],
-  ["/oferta/peo", "/services/peo-professional-employer-organization"],
-  ["/oferta/transformacja-ai", "/services/ai-transformation"],
+  ["/uslugi/outsourcing-finansow-i-ksiegowosci", "/services/finance-outsourcing-contracting"],
+  ["/uslugi/wynajem-specjalistow", "/services/body-leasing-staff-augmentation"],
+  ["/uslugi/bpo", "/services/bpo-business-process-outsourcing"],
+  ["/uslugi/eor", "/services/eor-employer-of-record"],
+  ["/uslugi/eor-on-site", "/services/eor-on-site"],
+  ["/uslugi/wejscie-na-rynek-polski", "/services/market-entry-in-poland"],
+  ["/uslugi/nearshoring", "/services/nearshoring-in-poland"],
+  ["/uslugi/peo", "/services/peo-professional-employer-organization"],
+  ["/uslugi/transformacja-ai", "/services/ai-transformation"],
 
   ["/branze", "/industries"],
   ["/branze/bankowosc-i-ubezpieczenia", "/industries/banking-insurance"],
   ["/branze/intralogistyka", "/industries/intralogistics"],
   ["/branze/produkcja", "/industries/manufacturing-industry"],
-  ["/branze/centra-uslug-wspolnych-bpo", "/industries/shared-services-bpo"],
+  ["/branze/centra-uslug-wspolnych-ssc", "/industries/shared-services-bpo"],
 
   ["/realizacje", "/case-studies"],
   ["/realizacje/hedepy", "/case-studies/hedepys-seamless-launch-in-poland-with-pomerico"],
@@ -53,13 +53,13 @@ export const ROUTES: ReadonlyArray<readonly [pl: string, en: string]> = [
   ["/blog/jawnosc-wynagrodzen", "/blog/pay-transparency-before-the-act-enters-into-force"],
   ["/blog/accounts-payable-pod-presja", "/blog/accounts-payable-under-pressure"],
   ["/blog/dokumentacja-procesow-accounts-payable", "/blog/accounts-payable-process-documentation"],
-  ["/blog/bledy-w-onboardingu-accounts-payable", "/blog/accounts-payable-onboarding-mistakes"],
+  ["/blog/onboarding-w-dziale-accounts-payable", "/blog/accounts-payable-onboarding-mistakes"],
   ["/blog/rekrutacja-do-zespolu-accounts-payable", "/blog/recruiting-for-an-accounts-payable-team"],
   ["/blog/polskie-ssc-a-oczekiwania-skandynawow", "/blog/polish-sscs-and-scandinavian-expectations"],
-  ["/blog/czego-chce-uslyszec-finance-manager-ssc", "/blog/what-an-ssc-finance-manager-really-wants-to-hear"],
-  ["/blog/zatrudnienie-w-polsce", "/blog/hiring-in-poland"],
-  ["/blog/jak-rekrutowac-skuteczniej", "/blog/how-to-hire-more-effectively"],
-  ["/blog/dora-a-outsourcing", "/blog/dora-vs-outsourcing"],
+  ["/blog/czego-oczekuje-manager-finansow-w-ssc", "/blog/what-an-ssc-finance-manager-really-wants-to-hear"],
+  ["/blog/zatrudnienie-pracownika-w-polsce-firma-zagraniczna", "/blog/hiring-in-poland"],
+  ["/blog/jak-skuteczniej-rekrutowac", "/blog/how-to-hire-more-effectively"],
+  ["/blog/dora-a-outsourcing-finansow", "/blog/dora-vs-outsourcing"],
 ];
 
 export const PL_SITE_URL = "https://pomerico.pl";

@@ -42,7 +42,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, Accounts Payable, Dokumentacja procesów",
   },
   {
-    slug: "bledy-w-onboardingu-accounts-payable",
+    slug: "onboarding-w-dziale-accounts-payable",
     title:
       "Onboarding w Accounts Payable: 7 błędów, których warto unikać w pierwszych tygodniach pracy nowej osoby w zespole",
     description:
@@ -74,7 +74,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, Księgowość, Rekrutacja, Zarządzanie",
   },
   {
-    slug: "czego-chce-uslyszec-finance-manager-ssc",
+    slug: "czego-oczekuje-manager-finansow-w-ssc",
     title:
       "Co Finance Manager w SSC naprawdę chce usłyszeć od partnera outsourcingowego (a czego nie)",
     description:
@@ -85,7 +85,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, BPO, Shared Services",
   },
   {
-    slug: "zatrudnienie-w-polsce",
+    slug: "zatrudnienie-pracownika-w-polsce-firma-zagraniczna",
     title:
       "Chcesz zatrudnić kogoś w Polsce? Oto co musisz zrobić, zanim podpiszesz umowę",
     description:
@@ -107,7 +107,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Finanse, BPO, Księgowość, Zarządzanie",
   },
   {
-    slug: "jak-rekrutowac-skuteczniej",
+    slug: "jak-skuteczniej-rekrutowac",
     title: "Jak rekrutować skuteczniej",
     description:
       "Praktyczne sposoby na skuteczniejszą rekrutację – od zdefiniowania roli i pozyskiwania kandydatów po onboarding i retencję. Eksperckie porady HR od Pomerico Group.",
@@ -117,7 +117,7 @@ export const blogPosts: BlogPostCard[] = [
     category: "Rekrutacja i HR",
   },
   {
-    slug: "dora-a-outsourcing",
+    slug: "dora-a-outsourcing-finansow",
     title:
       "DORA a outsourcing finansowy: co naprawdę musisz wiedzieć, zanim podpiszesz kolejną umowę",
     description:

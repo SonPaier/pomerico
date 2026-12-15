@@ -174,7 +174,7 @@ const plPageTemplateCommonLabels: PageTemplateCommonLabels = {
 };
 
 export const plServicePageLabels: ServicePageTemplateLabels = {
-  servicesHref: "/oferta/",
+  servicesHref: "/uslugi/",
   ...plPageTemplateCommonLabels,
   breadcrumbServices: "Usługi",
   targetAudiencePreheading: "POMERICO GROUP",
@@ -193,7 +193,7 @@ export const plIndustryPageLabels: IndustryPageTemplateLabels = {
 
 export const plCaseStudyLayoutLabels: CaseStudyLayoutLabels = {
   caseStudiesHref: "/realizacje/",
-  servicesHref: "/oferta/",
+  servicesHref: "/uslugi/",
   heroImageAlt: "Szklana fasada nowoczesnego biurowca na tle błękitnego nieba",
   clientSpotlight: "Klient w centrum uwagi",
   client: "Klient",
@@ -229,7 +229,7 @@ export const plBlogPostLabels: BlogPostTemplateLabels = {
   publisherName: "Pomerico Group",
 };
 
-// ── Tabela porównawcza modeli współpracy (/oferta/) ─────
+// ── Tabela porównawcza modeli współpracy (/uslugi/) ─────
 
 const Y = (label = "Tak"): ServiceComparisonCell => ({ type: "yes", label });
 const N = (label = "Nie"): ServiceComparisonCell => ({ type: "no", label });
@@ -247,19 +247,19 @@ const category = (label: string): ServiceComparisonRow => ({ kind: "category", l
 // Kolejność kolumn: EOR | EOR + On Site | PEO | BPO | Outsourcing finansów | Outsourcing HR |
 // Body leasing | RPO / rekrutacja | Nearshoring | Wejście na rynek | Doradztwo biznesowe | Kontraktowanie IT | Transformacja AI
 const plServiceComparisonColumns: ServiceComparisonColumn[] = [
-  { badge: "Zatrudnienie", name: "EOR", desc: "Employer of Record – Pomerico jest formalnym pracodawcą", href: "/oferta/employer-of-record-eor/", group: "employment" },
-  { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR z dedykowanym zarządzaniem i koordynacją na miejscu", href: "/oferta/eor-on-site/", group: "employment" },
-  { badge: "Zatrudnienie", name: "PEO", desc: "Professional Employer Organization – współzatrudnienie", href: "/oferta/peo/", group: "employment" },
-  { badge: "Outsourcing", name: "BPO", desc: "Outsourcing procesów biznesowych – pełna odpowiedzialność za proces", href: "/oferta/outsourcing-procesow-biznesowych-bpo/", group: "outsourcing" },
-  { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i kontraktowanie – doświadczeni specjaliści finansowi", href: "/oferta/outsourcing-finansow/", group: "outsourcing" },
+  { badge: "Zatrudnienie", name: "EOR", desc: "Employer of Record – Pomerico jest formalnym pracodawcą", href: "/uslugi/eor/", group: "employment" },
+  { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR z dedykowanym zarządzaniem i koordynacją na miejscu", href: "/uslugi/eor-on-site/", group: "employment" },
+  { badge: "Zatrudnienie", name: "PEO", desc: "Professional Employer Organization – współzatrudnienie", href: "/uslugi/peo/", group: "employment" },
+  { badge: "Outsourcing", name: "BPO", desc: "Outsourcing procesów biznesowych – pełna odpowiedzialność za proces", href: "/uslugi/bpo/", group: "outsourcing" },
+  { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i kontraktowanie – doświadczeni specjaliści finansowi", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/", group: "outsourcing" },
   { badge: "Outsourcing", name: "Outsourcing HR", desc: "Outsourcing i doradztwo HR – strategiczne wsparcie HR", href: "/oferta/hr-outsourcing/", group: "outsourcing" },
-  { badge: "Kadry", name: "Body leasing", desc: "Staff augmentation – specjaliści na żądanie", href: "/oferta/body-leasing/", group: "staffing" },
+  { badge: "Kadry", name: "Body leasing", desc: "Staff augmentation – specjaliści na żądanie", href: "/uslugi/wynajem-specjalistow/", group: "staffing" },
   { badge: "Kadry", name: "RPO / rekrutacja", desc: "Outsourcing procesów rekrutacyjnych – rekrutacja end-to-end", href: "/oferta/agencja-rekrutacyjna/", group: "staffing" },
-  { badge: "Kadry", name: "Nearshoring", desc: "Dedykowane zespoły w Polsce – lokalizacja w UE, Twoja strefa czasowa", href: "/oferta/nearshoring-w-polsce/", group: "staffing" },
-  { badge: "Doradztwo", name: "Wejście na rynek", desc: "Wsparcie prawne, podatkowe i kadrowe przy starcie działalności w Polsce", href: "/oferta/wejscie-na-rynek-polski/", group: "advisory" },
+  { badge: "Kadry", name: "Nearshoring", desc: "Dedykowane zespoły w Polsce – lokalizacja w UE, Twoja strefa czasowa", href: "/uslugi/nearshoring/", group: "staffing" },
+  { badge: "Doradztwo", name: "Wejście na rynek", desc: "Wsparcie prawne, podatkowe i kadrowe przy starcie działalności w Polsce", href: "/uslugi/wejscie-na-rynek-polski/", group: "advisory" },
   { badge: "Doradztwo", name: "Doradztwo biznesowe", desc: "Podatki i prawo – doradztwo w zakresie polskich przepisów i compliance", href: "/oferta/consulting-biznesowy/", group: "advisory" },
   { badge: "IT i technologie", name: "Kontraktowanie IT", desc: "Specjaliści IT do projektów i stałej pracy technologicznej", href: "/oferta/it-contracting/", group: "it" },
-  { badge: "Doradztwo", name: "Transformacja AI", desc: "Doradztwo i pilotaż", href: "/oferta/transformacja-ai/", group: "advisory" },
+  { badge: "Doradztwo", name: "Transformacja AI", desc: "Doradztwo i pilotaż", href: "/uslugi/transformacja-ai/", group: "advisory" },
 ];
 
 const plServiceComparisonRows: ServiceComparisonRow[] = [

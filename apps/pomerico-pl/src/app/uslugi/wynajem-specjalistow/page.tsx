@@ -13,7 +13,7 @@ const metaTitle = "Body leasing i staff augmentation w Polsce | Pomerico";
 export const metadata: Metadata = withOgImage({
   title: { absolute: metaTitle },
   description: data.metaDescription,
-  alternates: plAlternates("/oferta/body-leasing"),
+  alternates: plAlternates("/uslugi/wynajem-specjalistow"),
   openGraph: {
     title: metaTitle,
     description: data.metaDescription,

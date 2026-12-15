@@ -21,7 +21,7 @@ const TITLE = "Outsourcing dla centrów usług wspólnych i BPO | Pomerico";
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },
   description: data.metaDescription,
-  alternates: plAlternates("/branze/centra-uslug-wspolnych-bpo"),
+  alternates: plAlternates("/branze/centra-uslug-wspolnych-ssc"),
   openGraph: {
     title: TITLE,
     description: data.metaDescription,

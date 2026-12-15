@@ -23,7 +23,7 @@ const DESCRIPTION =
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: plAlternates("/oferta"),
+  alternates: plAlternates("/uslugi"),
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

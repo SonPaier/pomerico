@@ -94,7 +94,7 @@ export const doraVsOutsourcing = {
 </ul>
 
 <h2>7. Kilka słów o tym, jak podchodzimy do tego w Pomerico</h2>
-<p>W Pomerico od lat budujemy <a href="/oferta/outsourcing-finansow/">modele outsourcingu finansowego</a> dla europejskich firm – w tym dla podmiotów regulowanych działających w sektorze finansowym. Dobrze znamy te pytania, bo zadają je nasi klienci: CFO, Heads of Finance i Heads of Back Office, którzy szukają partnera zdolnego do pracy w środowisku regulowanym.</p>
+<p>W Pomerico od lat budujemy <a href="/uslugi/outsourcing-finansow-i-ksiegowosci/">modele outsourcingu finansowego</a> dla europejskich firm – w tym dla podmiotów regulowanych działających w sektorze finansowym. Dobrze znamy te pytania, bo zadają je nasi klienci: CFO, Heads of Finance i Heads of Back Office, którzy szukają partnera zdolnego do pracy w środowisku regulowanym.</p>
 <p>W praktyce oznacza to, że nasi klienci mogą oczekiwać od nas m.in.:</p>
 <ul>
 <li>przejrzystości w zakresie używanych systemów ICT i naszego łańcucha podwykonawców,</li>
