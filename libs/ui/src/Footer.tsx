@@ -40,6 +40,8 @@ export interface FooterProps {
   companyLinks: NavLink[];
   serviceLinks: NavLink[];
   industryLinks: NavLink[];
+  /** Optional line under the bottom bar, e.g. a registry number (pomerico.pl: KRAZ). */
+  legalNote?: string;
   columnTitles?: {
     company?: string;
     services?: string;
@@ -65,6 +67,7 @@ export function Footer({
   companyLinks,
   serviceLinks,
   industryLinks,
+  legalNote,
   columnTitles,
   labels,
 }: FooterProps) {
@@ -126,6 +129,9 @@ export function Footer({
             </a>
           </div>
         </div>
+        {legalNote && (
+          <p className="mx-auto max-w-7xl px-6 pb-6 text-xs text-dark/60">{legalNote}</p>
+        )}
       </div>
     </footer>
   );

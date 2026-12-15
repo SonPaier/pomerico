@@ -21,9 +21,52 @@ import {
 import { homepageCaseStudyCards } from "@/content/case-studies";
 import { plImageCarouselAriaLabels, plTestimonialCarouselProps } from "@/content/ui-labels";
 
-const TITLE = "Outsourcing BPO i finansów w Polsce | Pomerico";
+// Title, description, H1 and the H2 sections below come from the migration plan (task #11136):
+// the six phrases ranking today (BPO / outsourcing / agencja HR / agencja rekrutacyjna / RPO + Gdańsk)
+// must stay in the title, description and H2s of the homepage.
+const TITLE = "BPO, outsourcing i agencja rekrutacyjna Gdańsk | Pomerico";
 const DESCRIPTION =
-  "Outsourcing BPO i finansów w Polsce: zespoły finansowe, rekrutacja, Employer of Record i outsourcing HR dla firm międzynarodowych. Siedziba w Gdańsku. Pomagamy też zespołom korzystać z AI w finansach, HR i rekrutacji.";
+  "Pomerico z Gdańska: BPO, outsourcing finansów i HR, agencja HR i rekrutacyjna, RPO. Zespoły finansowe, specjaliści i automatyzacja procesów.";
+
+/** One H2 per protected phrase, each linking to its service page. */
+const PHRASE_SECTIONS = [
+  {
+    heading: "Outsourcing procesów biznesowych (BPO) w Gdańsku",
+    text: "Przejmujemy wybrane procesy operacyjne – finanse, HR i administrację – i prowadzimy je z dedykowanym zespołem oraz uzgodnionymi KPI. Ty dostajesz gotowe rezultaty.",
+    linkLabel: "BPO – outsourcing procesów biznesowych",
+    href: "/uslugi/bpo/",
+  },
+  {
+    heading: "Outsourcing finansów i księgowości",
+    text: "Zespoły finansowe i księgowe, które przejmują rozrachunki, zamknięcie miesiąca, raportowanie i płace – z dbałością o zgodność z przepisami.",
+    linkLabel: "Outsourcing finansów i księgowości",
+    href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
+  },
+  {
+    heading: "Agencja HR i outsourcing HR",
+    text: "Strategiczne wsparcie HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji: audyty HR, matryce kompetencji i interim HR management.",
+    linkLabel: "Outsourcing i doradztwo HR",
+    href: "/oferta/hr-outsourcing/",
+  },
+  {
+    heading: "Agencja rekrutacyjna i RPO",
+    text: "Rekrutacja end-to-end prowadzona przez doświadczonych specjalistów: od sourcingu i selekcji po zatrudnienie, także Direct Search i Executive Search. Decyzję o kandydacie zawsze podejmuje człowiek.",
+    linkLabel: "Agencja rekrutacyjna i RPO",
+    href: "/oferta/agencja-rekrutacyjna/",
+  },
+  {
+    heading: "Centra usług wspólnych (SSC)",
+    text: "Obsadzamy i wspieramy centra usług wspólnych zespołami finansów, HR i obsługi klienta.",
+    linkLabel: "Centra usług wspólnych (SSC)",
+    href: "/branze/centra-uslug-wspolnych-ssc/",
+  },
+  {
+    heading: "Transformacja AI",
+    text: "Ocena gotowości na AI, mapowanie procesów i pilotaże w finansach, HR i rekrutacji. Korzystamy z AI w projektach dla klientów, za ich zgodą.",
+    linkLabel: "Transformacja AI",
+    href: "/uslugi/transformacja-ai/",
+  },
+];
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -57,11 +100,11 @@ export default function Home() {
               Strategiczna doskonałość w BPO
             </p>
             <h1 className="font-heading text-4xl font-bold leading-tight text-white lg:text-6xl">
-              Partner BPO w Polsce
+              Partner BPO i outsourcingu z Gdańska: finanse, HR i rekrutacja
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-white/80">
-              Dostarczamy precyzyjnie dopracowane rozwiązania w zakresie
-              outsourcingu finansów i procesów biznesowych. Łączymy globalną
+              Z Gdańska dostarczamy precyzyjnie dopracowane rozwiązania w zakresie
+              outsourcingu finansów i procesów biznesowych (BPO). Łączymy globalną
               skalę z lokalną, polską wiedzą ekspercką dla wiodących przedsiębiorstw
               na świecie.
             </p>
@@ -109,6 +152,30 @@ export default function Home() {
               Zobacz wszystkie usługi
               <ArrowRightIcon />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Usługi Pomerico w Gdańsku – sekcje H2 z chronionymi frazami (plan migracji) */}
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <p className="text-center font-ui text-xs font-semibold uppercase tracking-[0.2em] text-primary-red">
+            Pomerico w Gdańsku
+          </p>
+          <div className="mt-12 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {PHRASE_SECTIONS.map((s) => (
+              <div key={s.href}>
+                <h2 className="font-heading text-xl font-bold text-primary-blue">{s.heading}</h2>
+                <p className="mt-3 text-sm leading-relaxed text-dark/70">{s.text}</p>
+                <Link
+                  href={s.href}
+                  className="mt-4 inline-flex items-center gap-2 font-ui text-sm font-semibold text-primary-blue hover:underline"
+                >
+                  {s.linkLabel}
+                  <ArrowRightIcon />
+                </Link>
+              </div>
+            ))}
           </div>
         </div>
       </section>

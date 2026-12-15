@@ -110,6 +110,7 @@ export default function RootLayout({
           companyLinks={footerCompanyLinks}
           serviceLinks={footerServiceLinks}
           industryLinks={footerIndustryLinks}
+          legalNote="Agencja zatrudnienia wpisana do rejestru KRAZ pod numerem 13050"
           columnTitles={{ company: "Firma", services: "Usługi", industry: "Branże" }}
           labels={{
             clutchAlt: "Odznaka Clutch – wyróżniona firma",
