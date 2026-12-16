@@ -36,3 +36,10 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 - Monika + Wiktoria: akceptacja tekstów nowych sekcji na stronie głównej.
 - Monika: decyzja w pkt 4, teksty do pkt 3.
 - Tomek: pkt 6 i 8.
+
+## Stan na koniec 16.12 (wracamy 17.12)
+
+- Poprawki językowe całej strony (mniej „AI-owego” polskiego): commit 986c20a, lokalnie, nie wypchnięty. Bez zmian: title/H1/H2 strony głównej z planu, wpisy Olgi i Sebastiana, polityka prywatności, klauzula, cytaty klientów.
+- Do decyzji Moniki: (1) H1 strony głównej: obecny z planu albo a) „BPO i outsourcing w Gdańsku – finanse, HR i rekrutacja” (rekomendacja), b) „Outsourcing BPO z Gdańska: przejmujemy finanse, HR i rekrutację”, c) „Finanse, HR i rekrutacja w outsourcingu – BPO z Gdańska”; (2) nazwa usługi „Outsourcing finansów i kontraktowanie” → „Outsourcing finansów i księgowości”?; (3) PEO – sprzeczność, kto jest pracodawcą (pytanie do Sebastiana); (4) „Jak skuteczniej rekrutować” (tłumaczenie wpisu Sebastiana) – zostawić poprawki czy cofnąć; (5) drobne: „Gwarantujemy zero kar” w FAQ finansów, SSI Schaefer/Schäfer, dwa tłumaczenia opinii Datumo; (6) FAQ pod „Jawnością wynagrodzeń” – usunąć czy do Olgi.
+- Po decyzjach: nowe zrzuty i aktualizacja podglądu dla Sebastiana (artifact 8DW9ks2zCC4YCuL9SBfFQe + PDF) – obecny podgląd pokazuje teksty sprzed poprawek.
+- Wypchnąć na GitHub: 820aed9 (status GTM) i 986c20a (teksty) – czekają na zgodę.
