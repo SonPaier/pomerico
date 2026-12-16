@@ -27,7 +27,7 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 3. ~~Brak stron z planu~~ – decyzja 16.12: tych stron nie będzie. `/oferta/zarzadzanie-sprzetem-it/` na stałe 301 na `/uslugi/bpo/`; `/ekspansja-dania/` nie istniała na starej stronie, więc nie wymaga przekierowania.
 4. ~~Blog~~ – 16.12 oba wpisy Olgi przywrócone 1:1 z plików Word (commit 69806c0). Otwarte: podejrzane literówki u Olgi do potwierdzenia z nią; FAQ pod „Jawnością” nie ma w pliku Olgi – decyzja Moniki.
 5. ~~Body leasing w llms.txt~~ – 16.12: tylko finanse i HR.
-6. **Search Console przez DNS, wybór GA4, adres formularza, hosting docelowy i przełączenie DNS** – do potwierdzenia z Tomkiem.
+6. **Wdrożenie (Tomek)** – instrukcja: dokument „pomerico.pl – przekazanie dla Tomka” (16.12). Ustalone 16.12: GSC już podłączone; GTM-5TQ3M3L (GA4 G-TETY8RKXZF, Ads AW-335949459) w kodzie; formularz na rozwoj@pomerico.pl (zmienna MAIL_TO na Vercelu). Otwarte: kontener GTM do dostosowania jak .com v39 (CookieYes i wpcf7 → nasz baner i form_submit_success); drugi tag GA4 G-LPWVRTLX10 ze starej strony – czy potrzebny.
 7. ~~Arkusze z planu~~ – niepotrzebne do startu: mapę adresów zastępuje `docs/seo-migracja/stare-adresy.csv`, testy – test lokalny 16.12 (29/29 starych adresów OK).
 8. **www i http:** przekierowanie na `https://pomerico.pl` w jednym kroku ustawić w domenach na Vercelu (Tomek).
 
