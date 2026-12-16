@@ -32,7 +32,7 @@
 - EOR – Employer of Record: Pomerico jest jedynym formalnym pracodawcą; zatrudnianie w Polsce/UE bez zakładania lokalnej spółki
 - EOR + On Site: Employer of Record z dedykowanym zarządzaniem na miejscu i koordynacją zespołów zdalnych
 - PEO – Professional Employer Organization: model współzatrudnienia; klient zachowuje kontrolę operacyjną, Pomerico prowadzi administrację HR i dba o zgodność z przepisami
-- Body leasing / staff augmentation: elastyczne delegowanie specjalistów IT, HR, finansów i marketingu
+- Body leasing / staff augmentation: elastyczne delegowanie specjalistów finansów i HR
 - Outsourcing i doradztwo HR: audyty HR, matryce kompetencji, interim HR management, kontraktowanie HRBP
 - Wejście na rynek polski: wsparcie prawne, podatkowe, kadrowe, księgowe i compliance dla firm wchodzących na polski rynek
 - Doradztwo biznesowe / podatki i prawo: polskie przepisy podatkowe, zgodność z prawem, doradztwo w ekspansji międzynarodowej

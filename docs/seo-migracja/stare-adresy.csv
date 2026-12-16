@@ -24,7 +24,7 @@ stary_adres,klikniecia_16m,wyswietlenia_16m,pozycja,linki_zewn,priorytet,stary_t
 /dzien-dobry-3/,0,0,,0,C,Dzień dobry 3,sitemap,–,410,zatwierdzone,wpis testowy z Lorem Ipsum z 27.01.2022 (szablon WP); 0 wyświetleń w GSC przez 16 mies.
 /dzien-dobry-4/,0,0,,0,C,Dzień dobry 4 - Pomerico,sitemap,–,410,zatwierdzone,wpis testowy z Lorem Ipsum z 27.01.2022 (szablon WP); 0 wyświetleń w GSC przez 16 mies.
 /oferta/agencja-rekrutacyjna-it/,0,0,,0,C,Skuteczna Agencja Rekrutacyjna IT - Pomerico,sitemap,/oferta/agencja-rekrutacyjna/,301,zatwierdzone,
-/oferta/zarzadzanie-sprzetem-it/,4,1867,17.42,0,A,Zarządzanie sprzętem IT - Pomerico,sitemap+crawl,/oferta/zarzadzanie-sprzetem-it/,zostaje,zatwierdzone,plan: strona zostaje (sprzęt IT jako część BPO); do czasu akceptacji tekstu tymczasowo 301 na /uslugi/bpo/
+/oferta/zarzadzanie-sprzetem-it/,4,1867,17.42,0,A,Zarządzanie sprzętem IT - Pomerico,sitemap+crawl,/uslugi/bpo/,301,zatwierdzone,decyzja 16.12: bez osobnej strony; sprzęt IT jako część BPO
 /oferta/klient-indywidualny/,6,788,9.49,0,A,Dla klienta indywidualnego - Pomerico,sitemap+crawl,/o-nas/,301,zatwierdzone,
 /dolacz-do-nas/,15,1880,7.23,0,A,Dołącz do nas - Pomerico,sitemap+crawl,/o-nas/,301,zatwierdzone,kariera usunięta jak na .com
 /znajdz-prace/,44,2031,6.2,0,A,Znajdź pracę - Pomerico (H1: Dla kandydatów),sitemap+crawl,/o-nas/,301,zatwierdzone,kariera usunięta jak na .com

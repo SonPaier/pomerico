@@ -34,8 +34,7 @@ const nextConfig: NextConfig = {
       { source: "/oferta", destination: "/uslugi/", permanent: true },
       { source: "/oferta/oferta-dla-biznesu", destination: "/uslugi/", permanent: true },
       { source: "/oferta/agencja-rekrutacyjna-it", destination: "/oferta/agencja-rekrutacyjna/", permanent: true },
-      // TODO: the plan keeps /oferta/zarzadzanie-sprzetem-it/ as its own page (IT equipment handling
-      // as part of BPO). Until its Polish text is approved, it points to the BPO page.
+      // IT equipment handling is part of BPO; decision of 2026-12-16: no separate page on the new site.
       { source: "/oferta/zarzadzanie-sprzetem-it", destination: "/uslugi/bpo/", permanent: true },
       { source: "/oferta/klient-indywidualny", destination: "/o-nas/", permanent: true },
       { source: "/dolacz-do-nas", destination: "/o-nas/", permanent: true },
