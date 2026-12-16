@@ -1,6 +1,6 @@
 # MIGRACJA-STATUS – nowa pomerico.pl
 
-Stan na 15.12.2026. Źródło zasad: zadanie Bitrix #11136, dokument „Plan” i „Prompt dla Moniki” (stan na 11.11). Gdy się różnią, obowiązuje Plan.
+Stan na 16.12.2026. Źródło zasad: zadanie Bitrix #11136, dokument „Plan” i „Prompt dla Moniki” (stan na 11.11). Gdy się różnią, obowiązuje Plan.
 
 ## Decyzje Moniki z 15.12 (odstępstwa od promptu)
 
@@ -24,11 +24,11 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 ## Otwarte – przed startem 18.12
 
 1. ~~Strona główna i KRAZ~~ – zrobione 15.12 (commit a44a86c): title, opis, H1 i 6 sekcji H2 z promptu, KRAZ 13050 w stopce i klauzuli. Do akceptacji tekstów sekcji H2: Monika + Wiktoria.
-3. **Brak stron z planu:** `/oferta/zarzadzanie-sprzetem-it/` (strona zostaje, dziś tymczasowo 301 na `/uslugi/bpo/`) i `/ekspansja-dania/`. Potrzebne teksty i akceptacja (Monika + Wiktoria).
-4. **Blog:** wpisy „AI Act w HR” i „Jawność wynagrodzeń” zawierają treści prawne spoza .com; prompt mówi „bez nowych twierdzeń prawnych”. Decyzja Moniki.
-5. **Body leasing** w `llms.txt` wymienia „specjalistów IT”; plan: tylko finanse i HR.
+3. ~~Brak stron z planu~~ – decyzja 16.12: tych stron nie będzie. `/oferta/zarzadzanie-sprzetem-it/` na stałe 301 na `/uslugi/bpo/`; `/ekspansja-dania/` nie istniała na starej stronie, więc nie wymaga przekierowania.
+4. ~~Blog~~ – 16.12 oba wpisy Olgi przywrócone 1:1 z plików Word (commit 69806c0). Otwarte: podejrzane literówki u Olgi do potwierdzenia z nią; FAQ pod „Jawnością” nie ma w pliku Olgi – decyzja Moniki.
+5. ~~Body leasing w llms.txt~~ – 16.12: tylko finanse i HR.
 6. **Search Console przez DNS, wybór GA4, adres formularza, hosting docelowy i przełączenie DNS** – do potwierdzenia z Tomkiem.
-7. **Arkusze** „Mapa słów kluczowych”, „Instrukcja migracji” i „Testy przed publikacją” – nie istnieją jako osobne pliki.
+7. ~~Arkusze z planu~~ – niepotrzebne do startu: mapę adresów zastępuje `docs/seo-migracja/stare-adresy.csv`, testy – test lokalny 16.12 (29/29 starych adresów OK).
 8. **www i http:** przekierowanie na `https://pomerico.pl` w jednym kroku ustawić w domenach na Vercelu (Tomek).
 
 ## Następny ruch
