@@ -43,6 +43,12 @@ const PHRASE_SECTIONS = [
     href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
   },
   {
+    heading: "Transformacja AI",
+    text: "Ocena gotowości na AI, mapowanie procesów i pilotaże w finansach, HR i rekrutacji. Korzystamy z AI w projektach dla klientów, za ich zgodą.",
+    linkLabel: "Transformacja AI",
+    href: "/uslugi/transformacja-ai/",
+  },
+  {
     heading: "Agencja HR i outsourcing HR",
     text: "Strategiczne wsparcie HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji: audyty HR, matryce kompetencji i interim HR management.",
     linkLabel: "Outsourcing i doradztwo HR",
@@ -59,12 +65,6 @@ const PHRASE_SECTIONS = [
     text: "Obsadzamy i wspieramy centra usług wspólnych zespołami finansów, HR i obsługi klienta.",
     linkLabel: "Centra usług wspólnych (SSC)",
     href: "/branze/centra-uslug-wspolnych-ssc/",
-  },
-  {
-    heading: "Transformacja AI",
-    text: "Ocena gotowości na AI, mapowanie procesów i pilotaże w finansach, HR i rekrutacji. Korzystamy z AI w projektach dla klientów, za ich zgodą.",
-    linkLabel: "Transformacja AI",
-    href: "/uslugi/transformacja-ai/",
   },
 ];
 
