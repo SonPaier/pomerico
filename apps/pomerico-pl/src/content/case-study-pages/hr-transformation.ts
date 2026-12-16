@@ -4,16 +4,16 @@ export const seoTitle = "Transformacja HR w Datumo – case study | Pomerico";
 
 export const data: CaseStudyPageData = {
   slug: "transformacja-hr-datumo",
-  title: "Transformacja HR w Datumo: kompleksowy projekt strategiczny",
+  title: "Transformacja HR w Datumo: ponad 17 etapów zmian",
   metaDescription:
-    "Jak Pomerico przeprowadziło dla Datumo transformację HR obejmującą ponad 17 etapów: systemy rekrutacji, employer branding, struktura organizacyjna i wskaźniki HR.",
+    "Jak Pomerico przeprowadziło transformację HR w Datumo: ponad 17 etapów, od systemu rekrutacji i employer brandingu po strukturę organizacyjną i KPI HR.",
   industry: "Technologie",
   client: "Datumo",
   image: "/images/datumo-case-study-logo.jpg",
 
   tagline: {
     heading:
-      "Pomerico dostarcza szybko i niezawodnie zespoły, które dają mierzalne efekty – a nie tylko obietnice.",
+      "Szybko i rzetelnie budujemy zespoły, które dają mierzalne efekty, a nie obietnice.",
     description:
       "Rotacja na poziomie 0–7%, zespoły w pełni wdrożone w kilka tygodni, przejrzyste koszty.",
   },
@@ -28,24 +28,24 @@ export const data: CaseStudyPageData = {
   },
 
   goal: `<p><strong>Czas trwania:</strong> ponad 12 miesięcy<br /><strong>Zakres:</strong> HR – rekrutacja, employer branding, struktury organizacyjne, zarządzanie, motywacja</p>
-<p>Datumo, firma technologiczna w fazie dynamicznego wzrostu, mierzyła się z typowymi wyzwaniami skalujących się organizacji. Aby utrzymać tempo rozwoju i skuteczniej realizować usługi dla klientów, firma zdecydowała się na <b>kompleksową transformację HR</b>.</p>
-<p>Kluczowe cele obejmowały:</p>
+<p>Datumo, szybko rosnąca firma technologiczna, miała typowe problemy firm w fazie skalowania. Żeby utrzymać tempo rozwoju i lepiej obsługiwać klientów, zdecydowała się na <b>gruntowną transformację HR</b>.</p>
+<p>Główne cele:</p>
 <ul>
 <li>Rozbudowę systemu rekrutacji – od sourcingu po onboarding.</li>
 <li>Poprawę jakości pozyskiwanych kandydatów, zwłaszcza na poziomach Mid i Senior.</li>
 <li>Dopasowanie komunikacji i wartości firmy do nowej skali działalności.</li>
 <li>Wdrożenie <b>wskaźników efektywności HR</b> i narzędzi wspierających decyzje biznesowe.</li>
 </ul>
-<p>Nadrzędnym celem było zbudowanie <b>kompletnego, mierzalnego i skalowalnego systemu HR</b>, który pozwoli Datumo skutecznie przyciągać i zatrzymywać najlepszych specjalistów.</p>`,
+<p>Chodziło o zbudowanie <b>kompletnego, mierzalnego i skalowalnego systemu HR</b>, dzięki któremu Datumo będzie przyciągać i zatrzymywać najlepszych specjalistów.</p>`,
 
-  challenges: `<p>Datumo, firma technologiczna w fazie dynamicznego wzrostu, mierzyła się z typowymi wyzwaniami skalujących się organizacji:</p>
+  challenges: `<p>Datumo, szybko rosnąca firma technologiczna, miała typowe problemy firm w fazie skalowania:</p>
 <ul>
 <li>Brak uporządkowanego systemu rekrutacji – od sourcingu po onboarding.</li>
 <li>Trudności w pozyskiwaniu wartościowych kandydatów, zwłaszcza na poziomach Mid i Senior.</li>
 <li>Komunikacja i wartości firmy niedopasowane do nowej skali działalności.</li>
 <li>Brak <b>wskaźników efektywności HR</b> i narzędzi wspierających decyzje biznesowe.</li>
 </ul>
-<p>Firma musiała przebudować całą infrastrukturę HR, jednocześnie utrzymując bieżącą działalność i tempo wzrostu.</p>`,
+<p>Firma musiała przebudować cały HR, nie zatrzymując bieżącej pracy ani tempa wzrostu.</p>`,
 
   approach: `<p>Projekt obejmował <b>ponad 17 etapów operacyjnych i strategicznych</b>, m.in.:</p>
 <p><b>Strategia HR i wartości</b></p>
@@ -84,6 +84,6 @@ export const data: CaseStudyPageData = {
 <li>Już po kilku miesiącach inwestycja w doradztwo się zwróciła – dzięki rozwojowi zespołu i wyższym przychodom z nowych projektów.</li>
 <li>Wdrożono ustandaryzowany proces onboardingu i oceny pracowniczej.</li>
 <li>Zdefiniowano i wdrożono jasne KPI HR, które pozwalają Datumo mierzyć efektywność i rentowność procesów HR.</li>
-<li>Employer branding firmy znacząco się wzmocnił, zwłaszcza wśród specjalistów na poziomach Mid i Senior.</li>
+<li>Marka pracodawcy Datumo wyraźnie się wzmocniła, zwłaszcza wśród specjalistów na poziomach Mid i Senior.</li>
 </ul>`,
 };

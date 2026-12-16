@@ -7,50 +7,50 @@ export const homepageServiceCards: ServiceCard[] = [
   {
     icon: "/images/icon-person-growth-performance.png",
     heading: "Outsourcing finansów i kontraktowanie",
-    description: "Zoptymalizowane operacje finansowe, szybsze wyniki, niezawodna zgodność z przepisami i raportowanie.",
+    description: "Sprawniej działające finanse, szybsze efekty, zgodność z przepisami i rzetelne raportowanie.",
     href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
   },
   {
     icon: "/images/icon-handshake-partnership.png",
     heading: "Body leasing / staff augmentation",
-    description: "Elastyczne skalowanie zespołu, szybki dostęp do specjalistów, bez długoterminowych zobowiązań.",
+    description: "Powiększasz zespół, kiedy potrzebujesz. Specjaliści szybko i bez długoterminowych zobowiązań.",
     href: "/uslugi/wynajem-specjalistow/",
   },
   aiTransformationCard,
   {
     icon: "/images/icon-id-card-employer-of-record.png",
     heading: "Employer of Record (EOR)",
-    description: "Zgodność z lokalnymi przepisami, zatrudnianie międzynarodowe bez ryzyka, obsługa płac i umów.",
+    description: "Zatrudniasz za granicą zgodnie z lokalnymi przepisami i bez ryzyka. Płace i umowy bierzemy na siebie.",
     href: "/uslugi/eor/",
   },
   {
     icon: "/images/icon-globe-international-expansion.png",
     heading: "Outsourcing procesów biznesowych (BPO)",
-    description: "Zoptymalizowane procesy biznesowe, niższe koszty operacyjne, koncentracja na kluczowej działalności.",
+    description: "Sprawniejsze procesy i niższe koszty operacyjne. Ty skupiasz się na swoim głównym biznesie.",
     href: "/uslugi/bpo/",
   },
   {
     icon: "/images/icon-recruitment-talent-search.png",
     heading: "Usługi rekrutacyjne / RPO",
-    description: "Szybsza rekrutacja, dostęp do wykwalifikowanych kandydatów, pełna obsługa procesu od A do Z.",
+    description: "Szybsza rekrutacja i dostęp do wykwalifikowanych kandydatów. Prowadzimy cały proces od A do Z.",
     href: "/oferta/agencja-rekrutacyjna/",
   },
   {
     icon: "/images/icon-shield-employer-compliance.png",
     heading: "Wejście na rynek polski",
-    description: "Znajomość lokalnego rynku, przygotowanie prawne i kadrowe, szybka ekspansja.",
+    description: "Znamy polski rynek. Przygotujemy stronę prawną i kadrową, żeby start poszedł szybko.",
     href: "/uslugi/wejscie-na-rynek-polski/",
   },
   {
     icon: "/images/icon-hr-team-search.png",
     heading: "Outsourcing i doradztwo HR",
-    description: "Strategiczne wsparcie HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji.",
+    description: "Wspieramy HR od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji.",
     href: "/oferta/hr-outsourcing/",
   },
   {
     icon: "/images/icon-workflow-process-automation.png",
     heading: "Nearshoring w Polsce",
-    description: "Wykorzystaj wykwalifikowane kadry i lokalizację Polski w UE do efektywnego kosztowo nearshoringu.",
+    description: "Budujesz zespół w Polsce: wykwalifikowani specjaliści, lokalizacja w UE i niższe koszty.",
     href: "/uslugi/nearshoring/",
   },
 ];
@@ -66,7 +66,7 @@ export const whyPomericoCards: ServiceCard[] = [
   {
     icon: "/images/icon-umbrella-cost-efficiency.png",
     heading: "Efektywność kosztowa",
-    description: "Ograniczamy zbędne wydatki i minimalizujemy koszty błędnych decyzji rekrutacyjnych.",
+    description: "Ograniczamy zbędne wydatki i koszty nietrafionych rekrutacji.",
   },
   {
     icon: "/images/icon-cost-reduction-optimization.png",
@@ -76,12 +76,12 @@ export const whyPomericoCards: ServiceCard[] = [
   {
     icon: "/images/icon-magnifier-quality-assurance.png",
     heading: "Gwarancja rezultatów",
-    description: "Podejmujemy się tylko projektów, które możemy zrealizować na najwyższym poziomie.",
+    description: "Bierzemy tylko te projekty, które możemy zrobić naprawdę dobrze.",
   },
   {
     icon: "/images/icon-comprehensive-support-umbrella.png",
-    heading: "Kompleksowe wsparcie",
-    description: "Od rekrutacji, przez HR i finanse, po doradztwo – jeden partner do wszystkich potrzeb.",
+    heading: "Wszystko w jednym miejscu",
+    description: "Rekrutacja, HR, finanse i doradztwo u jednego partnera.",
   },
   {
     icon: "/images/icon-shield-trusted-by-candidates.png",
@@ -96,7 +96,7 @@ export const whyPomericoCards: ServiceCard[] = [
   {
     icon: "/images/icon-handshake-partnership-reliability.png",
     heading: "Partnerstwo i niezawodność",
-    description: "Klienci zostają z nami na lata dzięki naszej uczciwości, elastyczności i pełnemu zaangażowaniu.",
+    description: "Klienci zostają z nami na lata, bo jesteśmy uczciwi, elastyczni i w pełni zaangażowani.",
   },
 ];
 

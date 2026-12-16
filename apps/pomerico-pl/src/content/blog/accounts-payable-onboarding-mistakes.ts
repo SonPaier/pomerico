@@ -28,9 +28,9 @@ export const accountsPayableOnboardingMistakes = {
 <p>Na pierwsze 4–6 tygodni przydzielamy mentora – doświadczoną osobę z zespołu. To wyraźnie skraca czas dochodzenia do samodzielności i zdejmuje ze mnie pytania czysto operacyjne. Warto też wskazać osoby kontaktowe dla poszczególnych działów lub krajów – razem z ich zastępcami.</p>
 
 <h2>Błąd 3: Puste godziny bez zajęcia</h2>
-<p>Zdarza się to częściej, niż mogłoby się wydawać. Nowa osoba kończy szkolenie systemowe wcześniej, niż planowano, mentor jest zajęty, a w kalendarzu nie ma nic więcej – i pojawia się kilka godzin próżni. Efekt jest odwrotny do zamierzonego: zamiast poczucia, że onboarding jest dobrze zaplanowany, nowa osoba odczuwa chaos i ma wrażenie, że została zostawiona sama sobie.</p>
+<p>Zdarza się to częściej, niż mogłoby się wydawać. Nowa osoba kończy szkolenie systemowe wcześniej, niż planowano, mentor jest zajęty, a w kalendarzu nie ma nic więcej – i pojawia się kilka pustych godzin. Efekt jest odwrotny do zamierzonego: zamiast poczucia, że onboarding jest dobrze zaplanowany, nowa osoba odczuwa chaos i ma wrażenie, że została zostawiona sama sobie.</p>
 <h3>Co sprawdza się u nas</h3>
-<p>Plan na pierwsze dwa tygodnie mam rozpisany dzień po dniu, a nie tylko temat po temacie. Każdy dzień ma konkretny blok zadań. Prowadzę też listę „zadań buforowych” – krótkich, sensownych aktywności, np. przeglądu bazy wiedzy (instrukcji procesowych, nagrań ze szkoleń), które wypełnią lukę, gdy plan się przesunie. Puste okienka w kalendarzu onboardingu to sygnał, że plan wymaga poprawki, a nie coś, co samo się ułoży.</p>
+<p>Plan na pierwsze dwa tygodnie mam rozpisany dzień po dniu, a nie tylko temat po temacie. Każdy dzień ma konkretny blok zadań. Prowadzę też listę „zadań buforowych” – krótkich, sensownych zadań, np. przeglądu bazy wiedzy (instrukcji procesowych, nagrań ze szkoleń), które wypełnią lukę, gdy plan się przesunie. Puste okienka w kalendarzu onboardingu to sygnał, że plan wymaga poprawki, a nie coś, co samo się ułoży.</p>
 
 <h2>Błąd 4: Zbyt wczesne przekazanie pełnej odpowiedzialności</h2>
 <p>Częstym błędem jest założenie, że skoro ktoś ukończył szkolenie systemowe, jest gotowy samodzielnie obsługiwać pełne portfolio dostawców. Skutek: błędy w księgowaniu, przegapione terminy płatności i źle przypisane centra kosztów.</p>
@@ -50,9 +50,9 @@ export const accountsPayableOnboardingMistakes = {
 <p>Dzięki temu nowa osoba od pierwszego dnia wie, gdzie czego szukać, zamiast uczyć się tego metodą prób i błędów.</p>
 
 <h2>Błąd 6: Brak wprowadzenia w rytm pracy zespołu</h2>
-<p>Codzienne przetwarzanie faktur to jedno, ale AP ma też swój własny rytm: zamknięcie miesiąca, zamknięcie roku, okresy szczytowe (np. koniec kwartału) i dni, w których priorytety nagle się zmieniają. Jeśli nowa osoba nie zna tego rytmu, łatwo może w środku zamknięcia miesiąca zajmować się zadaniami, które mogłyby poczekać – i przeoczyć coś, co akurat w tym momencie jest krytyczne.</p>
+<p>Codzienne przetwarzanie faktur to jedno, ale AP ma też swój własny rytm: zamknięcie miesiąca, zamknięcie roku, okresy szczytowe (np. koniec kwartału) i dni, w których priorytety nagle się zmieniają. Jeśli nowa osoba nie zna tego rytmu, łatwo może w środku zamknięcia miesiąca zajmować się zadaniami, które mogłyby poczekać – i przeoczyć coś, co akurat w tym momencie jest pilne.</p>
 <h3>Co sprawdza się u nas</h3>
-<p>W pierwszych tygodniach pokazuję nowej osobie kalendarz zespołu na najbliższe miesiące: kiedy przypada zamknięcie miesiąca, jak wygląda zamknięcie roku, które zadania mają wtedy priorytet, a które można przesunąć. Uczy się nie tylko tego, co robić, ale też kiedy ma to znaczenie – a to przekłada się na realną efektywność już od pierwszych tygodni.</p>
+<p>W pierwszych tygodniach pokazuję nowej osobie kalendarz zespołu na najbliższe miesiące: kiedy przypada zamknięcie miesiąca, jak wygląda zamknięcie roku, które zadania mają wtedy priorytet, a które można przesunąć. Uczy się nie tylko tego, co robić, ale też kiedy ma to znaczenie – dzięki temu już w pierwszych tygodniach pracuje sprawniej.</p>
 
 <h2>Błąd 7: Feedback, który przychodzi za późno</h2>
 <p>Jeśli błędy nowej osoby są poprawiane dopiero przy zamknięciu miesiąca, informacja zwrotna przychodzi za późno, żeby cokolwiek zmienić – a ten sam błąd mógł się już powtórzyć kilkanaście razy.</p>

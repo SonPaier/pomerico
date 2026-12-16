@@ -6,7 +6,7 @@ import type { CaseStudyCard } from "@pomerico/content";
 export const caseStudiesListingHero = {
   heading: "Case studies – outsourcing i rekrutacja w Polsce",
   description:
-    "Zobacz, jak Pomerico pomaga firmom z całej Europy budować wydajne zespoły, wchodzić na nowe rynki i zmieniać sposób działania HR. Każde case study pokazuje nasze praktyczne podejście i mierzalne efekty.",
+    "Zobacz, jak Pomerico pomaga firmom z całej Europy budować wydajne zespoły, wchodzić na nowe rynki i zmieniać sposób działania HR. Każde case study opisuje, jak pracowaliśmy i jakie efekty osiągnęliśmy.",
   iconList: [] as { bold?: string; text: string }[],
   trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
 };
@@ -14,15 +14,15 @@ export const caseStudiesListingHero = {
 export const allCaseStudyCards: CaseStudyCard[] = [
   {
     slug: "hedepy",
-    title: "Wejście na rynek bez komplikacji: sprawny start Hedepy w Polsce z Pomerico",
+    title: "Jak Hedepy bez komplikacji weszło na rynek polski z Pomerico",
     industry: "Opieka zdrowotna / terapia online",
     summary:
-      "Czeska platforma terapii online Hedepy planowała wejście na rynek polski. Pomerico zapewniło kompleksowe wsparcie w zakresie EOR, prawa, podatków i operacji.",
+      "Czeska platforma terapii online Hedepy planowała wejście na rynek polski. Pomerico pomogło w EOR oraz w sprawach prawnych, podatkowych i operacyjnych.",
     image: "/images/hedepy-case-study-logo.jpg",
   },
   {
     slug: "transformacja-hr-datumo",
-    title: "Transformacja HR w Datumo: kompleksowy projekt strategiczny",
+    title: "Transformacja HR w Datumo: ponad 17 etapów zmian",
     industry: "Technologie",
     industries: ["information-technology"],
     summary:
@@ -31,11 +31,11 @@ export const allCaseStudyCards: CaseStudyCard[] = [
   },
   {
     slug: "country-sales-manager-kardex",
-    title: "Rekrutacja strategicznego lidera sprzedaży na potrzeby ekspansji rynkowej",
+    title: "Rekrutacja lidera sprzedaży na potrzeby ekspansji rynkowej",
     industry: "Intralogistyka / automatyzacja magazynów",
     industries: ["intralogistics"],
     summary:
-      "Kardex powierzył Pomerico strategicznie kluczowe zadanie – rekrutację Country Sales Managera w ramach ustrukturyzowanego executive search.",
+      "Kardex zlecił Pomerico rekrutację na kluczowe stanowisko Country Sales Managera. Prowadziliśmy ją jako uporządkowany proces executive search.",
     image: "/images/kardex-logo.png",
   },
   {
@@ -44,7 +44,7 @@ export const allCaseStudyCards: CaseStudyCard[] = [
     industry: "Przetwórstwo spożywcze / produkcja",
     industries: ["manufacturing-industry"],
     summary:
-      "Babord VAP powierzył Pomerico rekrutację 60 pracowników na nową linię produkcyjną – dzięki zaangażowaniu lokalnej społeczności i kreatywnemu sourcingowi w terenie.",
+      "Babord VAP powierzył Pomerico rekrutację 60 pracowników na nową linię produkcyjną. Pomogły w tym współpraca z lokalną społecznością i nieszablonowy sourcing w terenie.",
     image: "/images/babord-case-study-logo.png",
   },
   {
@@ -68,11 +68,11 @@ export const allCaseStudyCards: CaseStudyCard[] = [
   {
     slug: "sukcesja-lidera-sieci-serwisowej",
     title:
-      "Jak Pomerico zapewniło udaną sukcesję i zatrudniło idealnego lidera sieci serwisowej",
+      "Jak Pomerico znalazło właściwego lidera sieci serwisowej i pomogło przeprowadzić sukcesję",
     industry: "Chłodnictwo transportowe / motoryzacja",
     industries: ["manufacturing-industry"],
     summary:
-      "Pomerico zrekrutowało Service Network Managera dla Apex Thermo King w wieloetapowym procesie executive search, umożliwiając płynną sukcesję na stanowisko Service Directora.",
+      "Pomerico zrekrutowało Service Network Managera dla Apex Thermo King w wieloetapowym procesie executive search. Dzięki temu sukcesja na stanowisko Service Directora przebiegła płynnie.",
     image: "/images/thermo-king-case-study-logo.png",
   },
 ];

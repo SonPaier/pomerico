@@ -29,11 +29,11 @@ export const recruitingForAnAccountsPayableTeam = {
 <p>Wielu kandydatów mówi mi, że „lubi pracę z danymi”. Rzadziej słyszę, że są ciekawi, co te dane oznaczają. A to duża różnica. Osoba, która jedynie wprowadza faktury do systemu, wykonuje swoją pracę poprawnie, dopóki wszystko idzie zgodnie z planem. Osoba, która pyta „dlaczego ta kwota się nie zgadza”, zamiast po prostu zaksięgować różnicę, wyłapuje błędy, zanim staną się problemem.</p>
 <p>Ta ciekawość przekłada się później na zaufanie – bo wiem, że takiej osobie mogę powierzyć coś bardziej złożonego niż rutynowe zadania.</p>
 
-<h2>Spokój w obliczu chaosu zamknięcia miesiąca</h2>
+<h2>Spokój w chaosie zamknięcia miesiąca</h2>
 <p>Każdy, kto pracował w finansach, wie, że zamknięcie miesiąca oznacza inne tempo pracy. Więcej dokumentów, więcej pytań, mniej czasu. Na rozmowach kwalifikacyjnych pytam wprost o sytuacje, w których kandydat musiał zrobić więcej niż zwykle, ale w krótszym czasie. Nie szukam heroicznych opowieści o pracy po nocach – szukam informacji, czy ta osoba potrafi ustalać priorytety, zamiast wpadać w panikę.</p>
 
 <h2>Uczciwość, o której rzadko mówi się otwarcie</h2>
-<p>Może to zabrzmieć banalnie, ale w AP uczciwość ma bardzo praktyczne konsekwencje. Ten zespół ma dostęp do informacji o przepływach pieniężnych firmy, czasem do danych dostawców, czasem do sytuacji, w których ktoś mógłby „przymknąć oko” na coś, co do końca się nie zgadza. W rekrutacji zwracam uwagę na to, jak kandydat opowiada o niejednoznacznych etycznie sytuacjach z poprzedniej pracy – czy w ogóle je dostrzega i czy traktuje je jako coś, czego wyraźnie nie można zignorować.</p>
+<p>Może to zabrzmieć banalnie, ale w AP uczciwość ma bardzo praktyczne konsekwencje. Ten zespół ma dostęp do informacji o przepływach pieniężnych firmy, czasem do danych dostawców, czasem do sytuacji, w których ktoś mógłby „przymknąć oko” na coś, co do końca się nie zgadza. W rekrutacji zwracam uwagę na to, jak kandydat opowiada o niejednoznacznych etycznie sytuacjach z poprzedniej pracy – czy w ogóle je dostrzega i czy uważa, że nie wolno ich ignorować.</p>
 
 <h2>Gotowość do nauki narzędzi, a nie tylko ich znajomość</h2>
 <p>Systemy księgowe zmieniają się szybciej niż kiedyś. Wygodnie, gdy ktoś zna konkretne oprogramowanie, ale dla mnie nie jest to warunek konieczny. Ważniejsze jest, czy widzę w kandydacie gotowość do szybkiej nauki nowych narzędzi – bo za rok czy dwa i tak będziemy pewnie pracować w czymś innym albo z nowymi automatyzacjami.</p>
@@ -50,7 +50,7 @@ export const recruitingForAnAccountsPayableTeam = {
         question:
           "Jakie cechy są najważniejsze przy zatrudnianiu specjalisty Accounts Payable?",
         answer:
-          "Umiejętności techniczne najłatwiej przekazać. Ważniejsze są dokładność bez perfekcjonizmu, umiejętność spokojnej rozmowy ze sfrustrowanymi dostawcami i współpracownikami, ciekawość tego, co oznaczają liczby, spokój pod presją zamknięcia miesiąca, uczciwość i gotowość do nauki nowych narzędzi.",
+          "Umiejętności techniczne najłatwiej przekazać. Ważniejsze są dokładność bez perfekcjonizmu, umiejętność spokojnej rozmowy ze zdenerwowanymi dostawcami i współpracownikami, ciekawość tego, co oznaczają liczby, spokój pod presją zamknięcia miesiąca, uczciwość i gotowość do nauki nowych narzędzi.",
       },
       {
         question:

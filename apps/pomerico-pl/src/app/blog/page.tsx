@@ -41,14 +41,14 @@ export default function BlogPage() {
       >
         <div className="mx-auto max-w-7xl px-6">
           <p className="font-ui text-xs font-semibold uppercase tracking-[0.2em] text-white/60">
-            Wiedza i inspiracje
+            Blog Pomerico
           </p>
           <h1 className="mt-3 font-heading text-3xl font-bold lg:text-5xl">
             Outsourcing finansów, BPO i rekrutacja – wiedza ekspertów
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-white/80">
-            Eksperckie artykuły Pomerico Group o outsourcingu finansów, BPO,
-            rekrutacji, EOR i compliance w Polsce.
+            Piszemy o outsourcingu finansów, BPO, rekrutacji, EOR
+            i compliance w Polsce.
           </p>
         </div>
       </section>

@@ -121,7 +121,7 @@ export const blogPosts: BlogPostCard[] = [
     title:
       "DORA a outsourcing finansowy: co naprawdę musisz wiedzieć, zanim podpiszesz kolejną umowę",
     description:
-      "DORA nie kończy ery outsourcingu finansowego – zmienia jego warunki. Praktyczny przewodnik dla CFO i COO: umowy, ryzyka i bezpieczny BPO w regulowanym świecie.",
+      "DORA nie kończy ery outsourcingu finansowego – zmienia jego warunki. Praktyczny przewodnik dla CFO i COO: umowy, ryzyka i bezpieczny BPO w sektorze regulowanym.",
     image: "/images/dora-compliance-outsourcing-article.webp",
     date: "24/02/2026",
     author: "Wiktoria Wierzbicka",

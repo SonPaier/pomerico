@@ -8,49 +8,49 @@ export const data: ServicePageData = {
   hero: {
     heading: "Body leasing / staff augmentation w Polsce",
     description:
-      "<p>Body leasing to <b>elastyczna usługa</b>, w ramach której Pomerico deleguje specjalistów z różnych obszarów – m.in. IT, HR, finansów, Mid Office czy marketingu – do wsparcia Twojego zespołu. Eksperci mogą pracować <b>wyłącznie</b> dla Twojej firmy lub w elastycznym wymiarze, pozostając formalnie zatrudnionymi przez Pomerico. Dzięki temu unikasz formalności związanych z zatrudnieniem i szybko zwiększasz możliwości realizacyjne zespołu projektowego.</p>",
+      "<p>Body leasing to <b>elastyczna usługa</b>: Pomerico deleguje do Twojego zespołu specjalistów m.in. z IT, HR, finansów, Mid Office i marketingu. Eksperci mogą pracować <b>wyłącznie</b> dla Twojej firmy lub w elastycznym wymiarze, pozostając formalnie zatrudnionymi przez Pomerico. Nie zajmujesz się formalnościami związanymi z zatrudnieniem, a zespół projektowy szybko zyskuje dodatkowe ręce do pracy.</p>",
     iconList: [
-      { bold: "Elastyczny dostęp do specjalistów –", text: "Pomerico zapewnia specjalistów na żądanie z obszarów IT, HR, finansów, Mid Office i marketingu, aby szybko powiększyć Twój zespół." },
-      { bold: "Szybkie skalowanie projektów –", text: "Eksperci pracują wyłącznie dla Twojej firmy w elastycznym wymiarze, co pozwala szybko zwiększyć moce projektowe." },
-      { bold: "Prostsze zarządzanie zatrudnieniem –", text: "Wszystkie obowiązki związane z zatrudnieniem, płacami i zgodnością z przepisami przejmuje Pomerico, a Twój zespół skupia się na realizacji." },
+      { bold: "Elastyczny dostęp do specjalistów –", text: "Gdy ich potrzebujesz, Pomerico daje specjalistów z IT, HR, finansów, Mid Office i marketingu, żeby szybko powiększyć Twój zespół." },
+      { bold: "Szybkie skalowanie projektów –", text: "Eksperci pracują wyłącznie dla Twojej firmy, w wymiarze dopasowanym do potrzeb, więc szybko zwiększasz moce projektowe." },
+      { bold: "Prostsze zarządzanie zatrudnieniem –", text: "Wszystkie obowiązki związane z zatrudnieniem, płacami i zgodnością z przepisami przejmuje Pomerico, a Twój zespół skupia się na projekcie." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
-    { icon: "/images/icon-wrench-maintenance-services.png", heading: "Natychmiastowy dostęp do ekspertów", description: "Bez kosztów rekrutacji." },
+    { icon: "/images/icon-wrench-maintenance-services.png", heading: "Eksperci od ręki", description: "Bez kosztów rekrutacji." },
     { icon: "/images/icon-handshake-business-partnership.png", heading: "Bez administracji kadrowej", description: "Wszystkie procesy związane z zatrudnieniem i administracją prowadzi Pomerico." },
-    { icon: "/images/icon-person-growth-performance.png", heading: "Łatwe skalowanie zespołu", description: "Szybko dostosowujesz wielkość zespołu projektowego do bieżących potrzeb biznesowych." },
-    { icon: "/images/icon-shield-compliance-protection.png", heading: "Wsparcie HR", description: "Przydzielamy dedykowanego HR Business Partnera, który wspiera zarządzanie zespołem projektowym." },
-    { icon: "/images/icon-puzzle-team-integration.png", heading: "Integracja zespołu", description: "W projektach na wyłączność budujemy z Twoją firmą jeden wspólny zespół, w pełni zintegrowany z organizacją." },
+    { icon: "/images/icon-person-growth-performance.png", heading: "Łatwe skalowanie zespołu", description: "Szybko dostosowujesz wielkość zespołu projektowego do bieżących potrzeb." },
+    { icon: "/images/icon-shield-compliance-protection.png", heading: "Wsparcie HR", description: "Przydzielamy HR Business Partnera, który pomaga zarządzać zespołem projektowym." },
+    { icon: "/images/icon-puzzle-team-integration.png", heading: "Integracja zespołu", description: "Gdy specjalista pracuje tylko dla Ciebie, tworzymy z Twoją firmą jeden zespół, który działa jak część organizacji." },
     { icon: "/images/icon-strategy-market-entry.png", heading: "Elastyczność", description: "Specjaliści w pełnym lub niepełnym wymiarze – w zależności od Twoich potrzeb." },
   ],
   targetAudience: {
     heading: "Dla kogo jest body leasing / staff augmentation?",
-    description: "Body leasing / staff augmentation od Pomerico to idealne rozwiązanie dla organizacji, które chcą wzmocnić zespoły wysoko wykwalifikowanymi specjalistami, zachowując maksymalną elastyczność, szybkość i efektywność kosztową.",
+    description: "Body leasing / staff augmentation od Pomerico sprawdza się w firmach, które chcą szybko wzmocnić zespoły doświadczonymi specjalistami, zachować elastyczność i nie przepłacać.",
     items: [
       { bold: "Firm, które szybko powiększają zespoły –", text: "Gdy programistów, analityków, specjalistów finansowych, project managerów czy inżynierów potrzebujesz teraz – a nie za 3–6 miesięcy." },
-      { bold: "Organizacji z czasowymi lukami kadrowymi –", text: "Idealne na czas długich nieobecności, nieoczekiwanych odejść pracowników i okresów wzmożonej pracy." },
-      { bold: "Firm potrzebujących rzadkich lub niszowych kompetencji –", text: "Gdy rekrutacja wewnętrzna nie może znaleźć specjalistów o konkretnych umiejętnościach (np. SQL, Python, SAP, Big Data, automatyzacja, niszowe role finansowe). Pomerico specjalizuje się w docieraniu do talentów niedostępnych na portalach z ogłoszeniami – dzięki direct search i zaawansowanym metodom sourcingu." },
+      { bold: "Organizacji z czasowymi lukami kadrowymi –", text: "Sprawdza się przy długich nieobecnościach, nieoczekiwanych odejściach pracowników i w okresach wzmożonej pracy." },
+      { bold: "Firm potrzebujących rzadkich lub niszowych kompetencji –", text: "Gdy rekrutacja wewnętrzna nie może znaleźć specjalistów o konkretnych umiejętnościach (np. SQL, Python, SAP, Big Data, automatyzacja, niszowe role finansowe). Pomerico specjalizuje się w docieraniu do kandydatów, których nie ma na portalach z ogłoszeniami. Korzystamy z direct search i zaawansowanych metod sourcingu." },
       { bold: "Firm, które nie chcą budować własnego HR ani działu rekrutacji –", text: "Przejmujemy rekrutację, weryfikację, administrację i wsparcie HR – Ty skupiasz się wyłącznie na zarządzaniu pracą." },
-      { bold: "Globalnych firm rozwijających się w Polsce lub regionie CEE –", text: "Staff augmentation pozwala zatrudniać polskich ekspertów bez zakładania lokalnej spółki – w oparciu o naszą infrastrukturę prawną i kadrową." },
-      { bold: "Startupów i scale-upów w fazie szybkiego wzrostu –", text: "Gdy zespół musi rosnąć wraz z roadmapą produktu, pipeline’em sprzedażowym lub potrzebami operacyjnymi – od razu i elastycznie." },
-      { bold: "Organizacji zmagających się z wysoką rotacją lub trudnościami rekrutacyjnymi –", text: "Pomerico zapewnia stabilne zespoły z roczną rotacją na poziomie 0–7%, co gwarantuje ciągłość wiedzy i przewidywalną realizację." },
-      { bold: "Firm, które chcą obniżyć koszty bez utraty jakości –", text: "Otrzymujesz specjalistów najwyższej klasy po konkurencyjnych stawkach – bez długoterminowych umów, kosztów płacowych i obciążeń prawnych." },
+      { bold: "Globalnych firm rozwijających się w Polsce lub regionie CEE –", text: "Staff augmentation pozwala zatrudniać polskich ekspertów bez zakładania lokalnej spółki – korzystając z naszej obsługi prawnej i kadrowej." },
+      { bold: "Startupów i scale-upów w fazie szybkiego wzrostu –", text: "Gdy zespół musi rosnąć od razu, w tempie roadmapy produktu, pipeline’u sprzedażowego lub potrzeb operacyjnych." },
+      { bold: "Organizacji zmagających się z wysoką rotacją lub trudnościami rekrutacyjnymi –", text: "Pomerico zapewnia stabilne zespoły z roczną rotacją na poziomie 0–7%, więc wiedza zostaje w zespole, a praca idzie zgodnie z planem." },
+      { bold: "Firm, które chcą obniżyć koszty bez utraty jakości –", text: "Dostajesz bardzo dobrych specjalistów w konkurencyjnych stawkach – bez długoterminowych umów, kosztów płacowych i obowiązków prawnych pracodawcy." },
     ],
   },
   tagline: {
-    heading: "Twoje zespoły na żądanie",
-    description: "Body leasing w Pomerico to szybkie, elastyczne i niezawodne rozwiązania kadrowe.",
+    heading: "Specjaliści wtedy, kiedy ich potrzebujesz",
+    description: "W body leasingu Pomerico szybko i na elastycznych zasadach uzupełniasz zespół o sprawdzonych specjalistów.",
   },
   process: {
     heading: "Proces współpracy",
     steps: [
-      { number: "01.", heading: "Analiza i diagnoza", description: "Zaczynamy od analizy: wymaganych umiejętności i poziomu doświadczenia, zakresu obowiązków i rezultatów, potrzebnych narzędzi i technologii, harmonogramu i wymiaru zaangażowania oraz oczekiwań kulturowych i komunikacyjnych. Otrzymujesz jasny plan, wycenę i terminy realizacji." },
-      { number: "02.", heading: "Sourcing i shortlista kandydatów", description: "Pomerico uruchamia swój zaawansowany ekosystem sourcingowy. Specjalizujemy się w docieraniu do kandydatów niedostępnych na otwartym rynku." },
+      { number: "01.", heading: "Analiza i diagnoza", description: "Zaczynamy od analizy: wymaganych umiejętności i poziomu doświadczenia, zakresu obowiązków i rezultatów, potrzebnych narzędzi i technologii, harmonogramu i wymiaru zaangażowania oraz oczekiwań kulturowych i komunikacyjnych. Dostajesz konkretny plan, wycenę i terminy." },
+      { number: "02.", heading: "Sourcing i shortlista kandydatów", description: "Uruchamiamy nasze kanały i narzędzia sourcingowe. Specjalizujemy się w docieraniu do kandydatów, których nie ma na otwartym rynku." },
       { number: "03.", heading: "Wybór i podpisanie umowy", description: "Wybierasz specjalistę, z którym chcesz współpracować." },
-      { number: "04.", heading: "Onboarding i integracja", description: "Specjalista przechodzi onboarding zgodnie z Twoimi procesami, narzędziami i oczekiwaniami. Dzięki naszym sprawdzonym procedurom onboardingu klienci często notują 0% rotacji w pierwszym roku." },
-      { number: "05.", heading: "Codzienna praca i monitoring efektywności", description: "Ty zarządzasz bieżącymi zadaniami – my zajmujemy się całą resztą. Pomerico zapewnia stałe wsparcie HR, badanie motywacji i monitoring efektywności, aby utrzymać wysoką jakość i zaangażowanie w długim okresie." },
-      { number: "06.", heading: "Raportowanie i optymalizacja", description: "Otrzymujesz: miesięczne podsumowania aktywności, wyniki KPI i SLA, opcje skalowania umowy oraz rekomendacje usprawnień." },
+      { number: "04.", heading: "Onboarding i integracja", description: "Specjalista przechodzi onboarding zgodnie z Twoimi procesami, narzędziami i oczekiwaniami. Dzięki sprawdzonemu onboardingowi klienci często mają 0% rotacji w pierwszym roku." },
+      { number: "05.", heading: "Codzienna praca i monitoring efektywności", description: "Ty zarządzasz bieżącymi zadaniami – my zajmujemy się całą resztą. Pomerico stale wspiera specjalistę od strony HR, bada jego motywację i sprawdza efektywność, żeby jakość i zaangażowanie nie spadały z czasem." },
+      { number: "06.", heading: "Raportowanie i optymalizacja", description: "Dostajesz: miesięczne podsumowania aktywności, wyniki KPI i SLA, opcje skalowania umowy oraz rekomendacje usprawnień." },
     ],
   },
   testimonials: [
@@ -72,14 +72,14 @@ export const data: ServicePageData = {
 export const faqItems: FAQItem[] = [
   {
     question: "Czym jest body leasing / staff augmentation w Polsce i jak działa w Pomerico?",
-    answer: "To szybki i elastyczny sposób na włączenie do projektów ekspertów IT, HR, finansów lub marketingu. Pozostają zatrudnieni przez nas, ale pracują w pełnej integracji z Twoim zespołem."
+    answer: "To szybki i elastyczny sposób na włączenie do projektów ekspertów IT, HR, finansów lub marketingu. Są zatrudnieni u nas, ale pracują jak członkowie Twojego zespołu."
   },
   {
     question: "Jak szybko możecie zapewnić specjalistów?",
-    answer: "Często w ciągu kilku dni. Dzięki własnej bazie kandydatów i wewnętrznemu zespołowi sourcingowemu dostarczamy wykwalifikowanych ekspertów szybciej niż tradycyjne agencje rekrutacyjne w Polsce."
+    answer: "Często w ciągu kilku dni. Dzięki własnej bazie kandydatów i wewnętrznemu zespołowi sourcingowemu znajdujemy doświadczonych ekspertów szybciej niż tradycyjne agencje rekrutacyjne w Polsce."
   },
   {
     question: "Dlaczego warto wybrać Pomerico do body leasingu / staff augmentation?",
-    answer: "Bo łączymy szybkość z jakością. W naszych projektach rotacja nie przekracza 7% – to dowód, że nie tylko dostarczamy ludzi, ale budujemy stabilne i skuteczne zespoły."
+    answer: "Bo działamy szybko i nie kosztem jakości. W naszych projektach rotacja nie przekracza 7%, a to znaczy, że budujemy stabilne, dobrze działające zespoły, a nie tylko przysyłamy ludzi."
   },
 ];

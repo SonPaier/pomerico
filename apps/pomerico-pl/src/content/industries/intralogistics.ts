@@ -9,34 +9,34 @@ export const data: IndustryPageData = {
   hero: {
     heading: "Intralogistyka",
     description:
-      "<p>Od <b>2015 roku</b> wspieramy firmy intralogistyczne w rozwoju i skalowaniu działalności. Dzięki bogatemu doświadczeniu i <b>unikalnemu know-how</b> jesteśmy <b>silnym partnerem liderów rynku</b>.</p><p>Mamy udokumentowane sukcesy w intralogistyce – odpowiadaliśmy m.in. za rekrutację i budowę zespołów dla pierwszego w pełni zautomatyzowanego magazynu <b>H&M</b> w Polsce.</p>",
+      "<p>Od <b>2015 roku</b> pomagamy firmom intralogistycznym rozwijać i skalować działalność. Mamy doświadczenie i <b>know-how</b>, dzięki którym <b>współpracują z nami liderzy rynku</b>.</p><p>Mamy na koncie konkretne projekty w intralogistyce, m.in. rekrutację i budowę zespołów dla pierwszego w pełni zautomatyzowanego magazynu <b>H&M</b> w Polsce.</p>",
     iconList: [
-      { bold: "Sprawne operacje magazynowe –", text: "Pomerico zajmuje się rekrutacją, HR i wsparciem operacyjnym, dzięki czemu procesy intralogistyczne przebiegają płynnie i efektywnie." },
+      { bold: "Sprawne operacje magazynowe –", text: "Pomerico przejmuje rekrutację, HR i wsparcie operacyjne, a Twoje procesy intralogistyczne działają sprawnie i bez zakłóceń." },
       { bold: "Szybkie uruchamianie zespołów –", text: "budujemy i skalujemy zespoły do projektów logistycznych, fulfillmentu i automatyzacji – bez przestojów operacyjnych." },
-      { bold: "Niezawodność i zgodność z przepisami –", text: "zespoły są w pełni przeszkolone, zintegrowane i działają zgodnie ze standardami operacyjnymi, co gwarantuje stabilne i bezpieczne wyniki." },
+      { bold: "Niezawodność i zgodność z przepisami –", text: "przeszkolone, zgrane zespoły pracują zgodnie ze standardami operacyjnymi, więc wyniki są stabilne, a praca bezpieczna." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   services: [
     { icon: "/images/icon-gears-recruitment-process.png", heading: "Outsourcing procesów rekrutacyjnych (RPO)", description: "Rekrutacja specjalistów i menedżerów, w tym trudno dostępnych profili technicznych." },
-    { icon: "/images/icon-folders-document-management.png", heading: "Body leasing", description: "Elastyczny dostęp do specjalistów – np. inżynierów PLC, kontrolerów finansowych czy handlowców – wtedy, gdy ich potrzebujesz, bez bezpośredniego zatrudniania." },
+    { icon: "/images/icon-folders-document-management.png", heading: "Body leasing", description: "Specjaliści, np. inżynierowie PLC, kontrolerzy finansowi czy handlowcy, dostępni wtedy, gdy ich potrzebujesz, bez zatrudniania ich bezpośrednio." },
     { icon: "/images/icon-person-growth-performance.png", heading: "EOR / PEO", description: "Pełne wsparcie prawne, podatkowe i kadrowe, które pozwala szybko i zgodnie z przepisami zatrudniać w Polsce bez zakładania lokalnej spółki." },
-    { icon: "/images/icon-checklist-regulatory-compliance.png", heading: "Wejście na rynek", description: "Pomagamy firmom wejść na rynek polski w modelu doradczym lub outsourcingowym. Działamy jako Twój lokalny partner w Polsce." },
+    { icon: "/images/icon-checklist-regulatory-compliance.png", heading: "Wejście na rynek", description: "Pomagamy firmom wejść na rynek polski w modelu doradczym lub outsourcingowym. Jesteśmy Twoim lokalnym partnerem w Polsce." },
   ],
   extraSections: [aiInYourBackOffice],
   tagline: {
-    heading: "Firmy z branży intralogistycznej wybierają Pomerico, bo budujemy stabilne, wydajne zespoły – a nie tylko obsadzamy stanowiska.",
-    description: "Dostarczamy gotowych do pracy specjalistów w ciągu kilku tygodni, ograniczamy rotację i zapewniamy płynną integrację – przy przejrzystych, stałych opłatach i bez ukrytych kosztów.",
+    heading: "Firmy intralogistyczne wybierają Pomerico, bo budujemy stabilne, wydajne zespoły, a nie tylko obsadzamy stanowiska.",
+    description: "W ciągu kilku tygodni wprowadzamy specjalistów gotowych do pracy, ograniczamy rotację i dbamy o sprawne wdrożenie. Opłaty są stałe i przejrzyste, bez ukrytych kosztów.",
   },
   process: {
     heading: "Proces współpracy",
     steps: [
-      { number: "01.", heading: "Analiza potrzeb i strategia nearshoringu", description: "Zaczynamy od poznania Twoich celów biznesowych, zakresu projektu, struktury zespołu, technologii, harmonogramu i priorytetów rekrutacyjnych. Otrzymujesz przejrzystą mapę drogową z rekomendowanymi rolami, przewidywaną dostępnością kandydatów, kosztami i modelami współpracy (EOR, kontraktowanie, zatrudnienie na stałe, model hybrydowy)." },
-      { number: "02.", heading: "Projektowanie współpracy", description: "Pomerico przygotowuje dopasowany plan pozyskania kandydatów na Twoje stanowiska. Określamy:\n\nwymagane kompetencje i poziom doświadczenia,\nwskaźniki sukcesu dla każdej roli,\noczekiwania behawioralne i kulturowe,\nstos technologiczny i potrzeby projektowe." },
-      { number: "03.", heading: "Wybór modelu zatrudnienia", description: "Wspólnie wybieramy strukturę dopasowaną do Twojej strategii:\n\nEOR – najszybsze zatrudnienie, bez lokalnej spółki\nKontraktowanie / staff augmentation – maksymalna elastyczność\nRekrutacja stała / RPO – budowa zespołu na lata\nModel hybrydowy – połączenie modeli dla optymalnego kosztu i stabilności.\n\nWszystkie kwestie prawne, płacowe i compliance bierze na siebie Pomerico." },
-      { number: "04.", heading: "Onboarding i integracja operacyjna", description: "Koordynujemy wszystkie formalności. Twój zespół nearshore staje się w pełni operacyjny i zintegrowany z Twoimi procesami, narzędziami, rytuałami i stylem komunikacji." },
-      { number: "05.", heading: "Bieżące wsparcie HR, płacowe i operacyjne", description: "Twój zespół skupia się na realizacji zadań – my zajmujemy się całą resztą." },
-      { number: "06.", heading: "Skalowanie zespołu", description: "Wraz z rozwojem Twojej działalności Pomerico szybko rozbudowuje zespół nearshore – niezależnie od tego, czy potrzebujesz jednego dodatkowego specjalisty, całego zespołu, czy rozbudowy kilku działów. Skalowanie przebiega płynnie, zgodnie z przepisami i z pełnym wsparciem operacyjnym." },
+      { number: "01.", heading: "Analiza potrzeb i strategia nearshoringu", description: "Najpierw poznajemy Twoje cele biznesowe, zakres projektu, strukturę zespołu, technologie, harmonogram i priorytety rekrutacyjne. Dostajesz czytelny plan: jakie role rekomendujemy, jakiej dostępności kandydatów się spodziewać, ile to będzie kosztować i w jakim modelu możemy współpracować (EOR, kontraktowanie, zatrudnienie na stałe, model hybrydowy)." },
+      { number: "02.", heading: "Projektowanie współpracy", description: "Przygotowujemy plan pozyskania kandydatów na Twoje stanowiska. Określamy:\n\nwymagane kompetencje i poziom doświadczenia,\nwskaźniki sukcesu dla każdej roli,\noczekiwania behawioralne i kulturowe,\nużywane technologie i potrzeby projektu." },
+      { number: "03.", heading: "Wybór modelu zatrudnienia", description: "Razem wybieramy model, który pasuje do Twojej strategii:\n\nEOR – najszybsze zatrudnienie, bez lokalnej spółki\nKontraktowanie / staff augmentation – maksymalna elastyczność\nRekrutacja stała / RPO – budowa zespołu na lata\nModel hybrydowy – połączenie modeli, które godzi koszt ze stabilnością.\n\nWszystkie kwestie prawne, płacowe i compliance bierze na siebie Pomerico." },
+      { number: "04.", heading: "Onboarding i integracja operacyjna", description: "Zajmujemy się wszystkimi formalnościami. Zespół nearshore zaczyna pracę i wchodzi w Twoje procesy, narzędzia, zespołowe rytuały i sposób komunikacji." },
+      { number: "05.", heading: "Bieżące wsparcie HR, płacowe i operacyjne", description: "Twój zespół robi swoją pracę, a my zajmujemy się całą resztą." },
+      { number: "06.", heading: "Skalowanie zespołu", description: "Kiedy Twoja firma rośnie, szybko rozbudowujemy zespół nearshore: o jednego specjalistę, o cały zespół albo o kilka działów. Robimy to sprawnie, zgodnie z przepisami i z pełnym wsparciem operacyjnym." },
     ],
   },
   testimonials: [

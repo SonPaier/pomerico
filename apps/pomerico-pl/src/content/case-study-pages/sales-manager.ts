@@ -4,7 +4,7 @@ export const seoTitle = "Rekrutacja Country Sales Managera dla Kardex | Pomerico
 
 export const data: CaseStudyPageData = {
   slug: "country-sales-manager-kardex",
-  title: "Rekrutacja strategicznego Country Sales Managera na potrzeby ekspansji rynkowej",
+  title: "Rekrutacja Country Sales Managera na potrzeby ekspansji rynkowej",
   metaDescription:
     "Jak Pomerico zrekrutowało Country Sales Managera dla Kardex w procesie executive search – ponad 1600 kandydatów i trzech najlepszych finalistów.",
   industry: "Intralogistyka / automatyzacja magazynów",
@@ -13,9 +13,9 @@ export const data: CaseStudyPageData = {
 
   tagline: {
     heading:
-      "Pomerico napędza Twoją intralogistykę – stabilne zespoły, szybkie wdrożenie i mierzalna efektywność operacyjna.",
+      "Budujemy dla intralogistyki stabilne zespoły, szybko je wdrażamy i pokazujemy mierzalne wyniki operacyjne.",
     description:
-      "Rotacja na poziomie 0–7%, w pełni przeszkolone zespoły, płynna integracja.",
+      "Rotacja na poziomie 0–7%, przeszkolone zespoły, sprawne wdrożenie.",
   },
 
   testimonial: {
@@ -27,29 +27,29 @@ export const data: CaseStudyPageData = {
     companyLogo: "/images/kardex-logo-trimmed.webp",
   },
 
-  goal: `<p>Kardex, jeden z wiodących na świecie dostawców rozwiązań do automatyzacji magazynów, zwrócił się do nas ze strategicznie kluczowym zadaniem – rekrutacją Country Sales Managera.</p>
-<p>Kluczowym wymaganiem było zatrudnienie doświadczonego lidera sprzedaży, odpowiedzialnego za rozwój biznesu Kardex w Polsce, prowadzenie procesów sprzedażowych na poziomie zarządów i reprezentowanie marki w relacjach z największymi klientami przemysłowymi w kraju.</p>`,
+  goal: `<p>Kardex, jeden z czołowych światowych dostawców rozwiązań do automatyzacji magazynów, zlecił nam rekrutację na kluczowe stanowisko: Country Sales Managera.</p>
+<p>Szukaliśmy doświadczonego lidera sprzedaży, który odpowie za rozwój biznesu Kardex w Polsce, poprowadzi sprzedaż na poziomie zarządów i będzie reprezentował markę wobec największych klientów przemysłowych w kraju.</p>`,
 
-  challenges: `<p>Potrzeba zrekrutowania kandydata, który potrafi prowadzić <b>sprzedaż opartą na wartości</b> – skupioną na jakości i efektach biznesowych, a nie na konkurowaniu ceną.</p>`,
+  challenges: `<p>Trzeba było znaleźć kandydata, który potrafi prowadzić <b>sprzedaż opartą na wartości</b>, czyli na jakości i efektach biznesowych, a nie na konkurowaniu ceną.</p>`,
 
-  approach: `<p>Projekt rozpoczęliśmy od <b>diagnozy biznesowych i kulturowych wyzwań klienta</b> w środowisku sprzedaży intralogistycznej oraz analizy strategii Kardex. Na tej podstawie stworzyliśmy <b>wielowymiarową matrycę kompetencji</b> opartą na jedenastu filarach, obejmującą m.in.:</p>
+  approach: `<p>Zaczęliśmy od <b>diagnozy biznesowych i kulturowych wyzwań klienta</b> w sprzedaży intralogistycznej oraz od analizy strategii Kardex. Na tej podstawie przygotowaliśmy <b>matrycę kompetencji</b> obejmującą jedenaście obszarów, m.in.:</p>
 <ul>
 <li>styl przywództwa i zarządzania,</li>
 <li>umiejętność prowadzenia rozmów sprzedażowych na poziomie zarządów,</li>
 <li>prezentowanie rozwiązań technicznych w kategoriach <b>wartości biznesowej</b>,</li>
 <li>dopasowanie do kultury i etyki firmy.</li>
 </ul>
-<p>Ta struktura pozwoliła nam precyzyjnie zaprojektować proces rekrutacji – określić, <b>kogo szukamy</b>, jak dotrzeć do takich kandydatów i jak oceniać nie tylko ich twarde kwalifikacje, ale też <b>styl pracy i komunikacji w złożonych środowiskach decyzyjnych</b>.</p>
-<p>Równolegle opracowaliśmy strategię sourcingu, która dostarczyła ponad <b>1600 potencjalnych kandydatów</b> z różnych kanałów: direct search, naszej autorskiej bazy kandydatów, portali z ogłoszeniami i kampanii online.</p>
-<p>Po wstępnej selekcji i rozmowach z <b>78 kandydatami</b> przeprowadziliśmy pogłębione spotkania online z <b>23 osobami</b>, obejmujące:</p>
+<p>Dzięki niej mogliśmy dokładnie zaplanować rekrutację: określić, <b>kogo szukamy</b>, jak dotrzeć do takich kandydatów i jak oceniać nie tylko ich twarde kwalifikacje, ale też <b>styl pracy i komunikacji w organizacjach o złożonym procesie decyzyjnym</b>.</p>
+<p>Równolegle przygotowaliśmy strategię sourcingu, dzięki której dotarliśmy do ponad <b>1600 potencjalnych kandydatów</b> z różnych kanałów: direct search, naszej własnej bazy kandydatów, portali z ogłoszeniami i kampanii online.</p>
+<p>Po wstępnej selekcji i rozmowach z <b>78 kandydatami</b> przeprowadziliśmy pogłębione spotkania online z <b>23 osobami</b>. Obejmowały one:</p>
 <ul>
 <li>elementy assessment center,</li>
 <li>symulacje rozmów sprzedażowych i sytuacji konfliktowych w zespole,</li>
 <li>analizę lejka sprzedażowego,</li>
 <li>szczegółową ocenę kompetencji miękkich i technicznych.</li>
 </ul>
-<p>Z tej grupy wybraliśmy <b>trzech najlepszych kandydatów</b> – każdy z nich miał bogate doświadczenie w sprzedaży projektowej i wykazał umiejętność prowadzenia <b>procesów sprzedaży opartych na wartości</b>.</p>
-<p><b>Realizacja projektu – kluczowe etapy:</b></p>
+<p>Z tej grupy wybraliśmy <b>trzech najlepszych kandydatów</b> – każdy z nich miał bogate doświadczenie w sprzedaży projektowej i pokazał, że umie prowadzić <b>sprzedaż opartą na wartości</b>.</p>
+<p><b>Najważniejsze etapy projektu:</b></p>
 <ol>
 <li><b>Projekt strategii rekrutacyjnej</b> – stworzenie matrycy kompetencji, zdefiniowanie profilu idealnego kandydata i ustalenie kryteriów oceny.</li>
 <li><b>Sourcing kandydatów</b> – identyfikacja i zaangażowanie 1611 kandydatów poprzez direct search, kampanie sourcingowe, naszą bazę, sieci branżowe i ogłoszenia.</li>
@@ -65,7 +65,7 @@ export const data: CaseStudyPageData = {
   results: `<ul>
 <li>Klient zatrudnił ostatecznie kandydata wyróżniającego się <b>głęboką wiedzą branżową</b> i <b>dojrzałym podejściem do budowania zespołów sprzedażowych i strategicznych lejków</b>.</li>
 <li>Klient określił proces rekrutacji jako <b>„precyzyjny i niezwykle wartościowy”</b>.</li>
-<li><b>Po udanym zatrudnieniu Kardex zaprosił Pomerico do kolejnych projektów – co potwierdza zarówno jakość naszej metodologii, jak i biznesową wartość rezultatów.</b></li>
+<li><b>Po tym zatrudnieniu Kardex zaprosił Pomerico do kolejnych projektów. To dla nas potwierdzenie, że nasza metoda działa i daje firmie realne korzyści.</b></li>
 </ul>
 <p><strong>Najważniejsze wnioski:</strong></p>
 <p>Projekt dla Kardex pokazał, że skuteczny <b>executive search</b> wymaga połączenia:</p>
@@ -74,6 +74,6 @@ export const data: CaseStudyPageData = {
 <li><b>oceny behawioralnej i psychologicznej</b>,</li>
 <li>oraz <b>dogłębnego zrozumienia branży i otoczenia biznesowego klienta</b>.</li>
 </ul>
-<p>Dzięki tej metodologii klient otrzymał nie tylko kandydatów wysokiej jakości, ale też <b>zminimalizował ryzyko nietrafionego zatrudnienia na strategicznym stanowisku</b>, zwiększając szanse na realizację długoterminowych celów organizacji.</p>
-<p>Zarządowi klienta proces zaoszczędził cenny czas i pozwolił skupić się na kluczowych celach biznesowych.</p>`,
+<p>Dzięki temu klient dostał bardzo dobrych kandydatów i <b>ograniczył ryzyko nietrafionego zatrudnienia na strategicznym stanowisku</b>, a tym samym zwiększył szanse na realizację długoterminowych celów firmy.</p>
+<p>Zarząd klienta zaoszczędził dużo czasu i mógł zająć się najważniejszymi celami biznesowymi.</p>`,
 };

@@ -32,13 +32,13 @@ const DESCRIPTION =
 const PHRASE_SECTIONS = [
   {
     heading: "Outsourcing procesów biznesowych (BPO) w Gdańsku",
-    text: "Przejmujemy wybrane procesy operacyjne – finanse, HR i administrację – i prowadzimy je z dedykowanym zespołem oraz uzgodnionymi KPI. Ty dostajesz gotowe rezultaty.",
+    text: "Przejmujemy wybrane procesy operacyjne, np. finanse, HR czy administrację, i prowadzimy je zespołem przypisanym do Twojej firmy, według uzgodnionych KPI. Ty dostajesz gotowy wynik.",
     linkLabel: "BPO – outsourcing procesów biznesowych",
     href: "/uslugi/bpo/",
   },
   {
     heading: "Outsourcing finansów i księgowości",
-    text: "Zespoły finansowe i księgowe, które przejmują rozrachunki, zamknięcie miesiąca, raportowanie i płace – z dbałością o zgodność z przepisami.",
+    text: "Nasze zespoły finansowe i księgowe przejmują rozrachunki, zamknięcie miesiąca, raportowanie i płace. Pilnujemy przy tym zgodności z przepisami.",
     linkLabel: "Outsourcing finansów i księgowości",
     href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
   },
@@ -50,13 +50,13 @@ const PHRASE_SECTIONS = [
   },
   {
     heading: "Agencja HR i outsourcing HR",
-    text: "Strategiczne wsparcie HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji: audyty HR, matryce kompetencji i interim HR management.",
+    text: "Wspieramy HR od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji. Robimy audyty HR i matryce kompetencji, prowadzimy też interim HR management.",
     linkLabel: "Outsourcing i doradztwo HR",
     href: "/oferta/hr-outsourcing/",
   },
   {
     heading: "Agencja rekrutacyjna i RPO",
-    text: "Rekrutacja end-to-end prowadzona przez doświadczonych specjalistów: od sourcingu i selekcji po zatrudnienie, także Direct Search i Executive Search. Decyzję o kandydacie zawsze podejmuje człowiek.",
+    text: "Doświadczeni rekruterzy prowadzą cały proces: od sourcingu i selekcji po zatrudnienie. Zajmujemy się też Direct Search i Executive Search. Decyzję o kandydacie zawsze podejmuje człowiek.",
     linkLabel: "Agencja rekrutacyjna i RPO",
     href: "/oferta/agencja-rekrutacyjna/",
   },
@@ -97,16 +97,15 @@ export default function Home() {
           <div className="max-w-2xl">
             <p className="mb-4 flex items-center gap-2 font-ui text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
               <span className="inline-block h-5 w-1 rounded bg-primary-red" />
-              Strategiczna doskonałość w BPO
+              BPO i outsourcing od 2015 roku
             </p>
             <h1 className="font-heading text-4xl font-bold leading-tight text-white lg:text-6xl">
               Partner BPO i outsourcingu z Gdańska: finanse, HR i rekrutacja
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-white/80">
-              Z Gdańska dostarczamy precyzyjnie dopracowane rozwiązania w zakresie
-              outsourcingu finansów i procesów biznesowych (BPO). Łączymy globalną
-              skalę z lokalną, polską wiedzą ekspercką dla wiodących przedsiębiorstw
-              na świecie.
+              Z Gdańska prowadzimy outsourcing finansów i procesów biznesowych
+              (BPO) dla dużych firm z całego świata. Działamy międzynarodowo,
+              a polski rynek i przepisy znamy od podszewki.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
@@ -119,7 +118,7 @@ export default function Home() {
                 href="/uslugi/"
                 className="inline-flex items-center gap-2 rounded border border-white px-8 py-4 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/10"
               >
-                Nasze kompetencje
+                Zobacz usługi
               </Link>
             </div>
           </div>
@@ -130,7 +129,7 @@ export default function Home() {
       <section id="client-logos" className="py-10 scroll-mt-4">
         <div className="mx-auto max-w-7xl px-6">
           <h2 className="mb-6 text-center font-ui text-xs font-semibold uppercase tracking-[0.2em] text-dark/60">
-            Zaufali nam światowi liderzy branż
+            Pracują z nami firmy z całego świata
           </h2>
           <ImageCarousel images={clientLogos} ariaLabels={plImageCarouselAriaLabels} />
         </div>
@@ -141,7 +140,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeader
             heading="W czym się specjalizujemy?"
-            subtitle="Kompleksowe rozwiązania outsourcingowe na każdą potrzebę biznesową."
+            subtitle="Outsourcing, rekrutacja i zatrudnienie w Polsce u jednego partnera."
           />
           <ServiceCardGrid cards={homepageServiceCards} linkLabel="Dowiedz się więcej" />
           <div className="mt-10 text-center">
@@ -192,7 +191,7 @@ export default function Home() {
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
               <h2 className="font-heading text-3xl font-bold">
-                Zaufanie na całym świecie
+                Pomerico w liczbach
               </h2>
               <CounterSection items={counters} variant="dark" decimalSeparator="," />
             </div>
@@ -229,15 +228,15 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="mx-auto max-w-3xl text-center">
             <p className="font-ui text-xs font-semibold uppercase tracking-[0.2em] text-primary-red">
-              Wyjątkowe kompetencje
+              Co nas wyróżnia
             </p>
             <h2 className="font-heading mt-4 text-3xl font-bold text-primary-blue lg:text-5xl">
               Dlaczego większość klientów zostaje z nami na lata?
             </h2>
             <p className="mt-4 text-base text-dark/70">
-              Tworzymy operacyjny fundament, dzięki któremu globalne
-              przedsiębiorstwa skalują się bez przeszkód – łącząc doskonałość
-              techniczną ze strategicznym myśleniem.
+              Bierzemy na siebie codzienną pracę operacyjną, żeby
+              międzynarodowe firmy mogły spokojnie rosnąć. Łączymy fachową
+              wiedzę z myśleniem o celach biznesowych klienta.
             </p>
           </div>
 
@@ -269,10 +268,10 @@ export default function Home() {
       {/* Case studies */}
       <CaseStudyGrid
         cards={homepageCaseStudyCards}
-        heading={"Case studies –\nrealne wyniki naszych klientów"}
-        subtitle="Strategiczna doskonałość na rynkach międzynarodowych."
+        heading={"Case studies –\nwyniki naszych klientów"}
+        subtitle="Projekty dla firm z różnych krajów i branż."
         viewLabel="Zobacz case study"
-        tagline="Precyzyjne rozwiązania dla nowoczesnego biznesu."
+        tagline="Zobacz, jak pracujemy w praktyce."
         exploreLabel="Zobacz wszystkie realizacje"
         basePath="/realizacje"
         pathSuffix="/"

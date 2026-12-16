@@ -45,7 +45,7 @@ export default function ContactPage() {
             {/* Lewa kolumna: dane */}
             <div>
               <h2 className="font-heading text-3xl font-bold text-dark lg:text-4xl">
-                Skonsultuj się z ekspertem
+                Porozmawiaj z ekspertem
               </h2>
 
               <div className="mt-6 space-y-3">

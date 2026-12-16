@@ -8,7 +8,7 @@ import { BlogPostTemplate } from "@pomerico/ui";
 
 const TITLE = "DORA a outsourcing finansowy: co musisz wiedzieć | Pomerico";
 const DESCRIPTION =
-  "DORA nie kończy outsourcingu finansowego – zmienia jego warunki. Praktyczny przewodnik dla CFO i COO: umowy, ryzyka i bezpieczny BPO w świecie regulacji.";
+  "DORA nie kończy outsourcingu finansowego – zmienia jego warunki. Przewodnik dla CFO i COO: umowy, ryzyka i bezpieczny BPO pod nowymi przepisami.";
 
 export const metadata: Metadata = withOgImage(
   {

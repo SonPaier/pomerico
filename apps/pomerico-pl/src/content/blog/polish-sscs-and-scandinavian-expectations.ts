@@ -45,7 +45,7 @@ export const polishSscsAndScandinavianExpectations = {
 <p>Warto powiedzieć to wprost: polska kultura pracy wnosi do tej współpracy elementy, które Skandynawowie naprawdę cenią.</p>
 <p><strong>Elastyczność operacyjna.</strong> Polskie zespoły są przyzwyczajone do pracy w warunkach zmieniających się priorytetów, niestandardowych zleceń i procesów ad hoc. Skandynawska firma, która chce szybko uruchomić nową operację albo obsłużyć szczyty wolumenu, znajdzie w Polsce zdolność do szybkiego działania, której nie zawsze ma u siebie.</p>
 <p><strong>Kompetencje językowe.</strong> Polscy specjaliści F&amp;A władający angielskim, duńskim, szwedzkim czy norweskim to realny atut – i to nie przypadek. Zwłaszcza Trójmiasto, z historią powiązań z rynkiem nordyckim, kształci profesjonalistów, którzy potrafią pracować w tej kulturze.</p>
-<p><strong>Wysoki poziom wiedzy merytorycznej.</strong> Polskie uczelnie ekonomiczne i kilkanaście lat budowania <a href="/branze/centra-uslug-wspolnych-ssc/">ekosystemu SSC w Polsce</a> wykształciły pokolenie finansistów, którzy rozumieją procesy end-to-end, znają MSSF (IFRS) i potrafią pracować w systemach takich jak SAP czy Workday. To nie „tani zasób”. To kompetentny zasób w niższej cenie.</p>
+<p><strong>Wysoki poziom wiedzy merytorycznej.</strong> Polskie uczelnie ekonomiczne i kilkanaście lat budowania <a href="/branze/centra-uslug-wspolnych-ssc/">ekosystemu SSC w Polsce</a> wykształciły pokolenie finansistów, którzy rozumieją procesy end-to-end, znają MSSF (IFRS) i potrafią pracować w systemach takich jak SAP czy Workday. To nie „tania siła robocza”. To kompetentni ludzie za niższą stawkę.</p>
 
 <h2>Jak to przekłada się na współpracę w praktyce</h2>
 <p>Z moich obserwacji wynika, że organizacje, którym najlepiej udaje się zbudować trwałą relację polsko-skandynawską, robią wspólnie kilka rzeczy:</p>
@@ -79,7 +79,7 @@ export const polishSscsAndScandinavianExpectations = {
       },
       {
         question:
-          "Jak ułożyć współpracę polsko-skandynawską, by przyniosła długoterminowy sukces?",
+          "Jak ułożyć współpracę polsko-skandynawską, żeby sprawdziła się na dłuższą metę?",
         answer:
           "Uzgodnić zasady komunikacji w pierwszym miesiącu – czas odpowiedzi, reguły eskalacji i pierwsze punkty kontaktu po obu stronach. Przeprowadzić onboarding kulturowy polskich zespołów oparty na konkretnych scenariuszach i zbudować regularny, dwustronny feedback, na przykład kwartalny przegląd tego, co działa, a co nie.",
       },
@@ -91,5 +91,5 @@ export const polishSscsAndScandinavianExpectations = {
       },
     ],
   },
-  contentAfterFaq: `<p><em>Wiktoria Wierzbicka jest HR Project &amp; Operations Managerem w Pomerico Group – partnerze BPO specjalizującym się w outsourcingu finansów i HR dla międzynarodowych firm działających w Polsce. Pomerico współpracuje z organizacjami z rynków skandynawskich i środkowoeuropejskich, wspierając budowę efektywnych zespołów operacyjnych. Kontakt: consult@pomerico.com.</em></p>`,
+  contentAfterFaq: `<p><em>Wiktoria Wierzbicka jest HR Project &amp; Operations Managerem w Pomerico Group – partnerze BPO specjalizującym się w outsourcingu finansów i HR dla międzynarodowych firm działających w Polsce. Pomerico współpracuje z organizacjami z rynków skandynawskich i środkowoeuropejskich, pomagając im budować sprawne zespoły operacyjne. Kontakt: consult@pomerico.com.</em></p>`,
 };

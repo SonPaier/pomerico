@@ -1,6 +1,6 @@
 export const hiringInPoland = {
   title:
-    "Chcesz zatrudnić kogoś w Polsce? Oto co musisz zrobić, zanim podpiszesz umowę",
+    "Chcesz zatrudnić kogoś w Polsce? Oto, co musisz zrobić, zanim podpiszesz umowę",
   preheading: "Artykuł ekspercki | HR i zatrudnienie w Polsce",
   date: "30/09/2026",
   author: [
@@ -29,11 +29,11 @@ export const hiringInPoland = {
 <p>Na żadne z tych pytań nie ma prostej odpowiedzi. Polska ma własny, szczegółowy system prawny i podatkowy, który wymaga od zagranicznego pracodawcy konkretnych działań – niezależnie od tego, czy zamierza otworzyć tu oddział, założyć spółkę, czy zatrudniać bezpośrednio z zagranicy.</p>
 <p>Ten artykuł rozkłada temat na czynniki pierwsze.</p>
 
-<h2>Trzy drogi wejścia na rynek. Każda z innym bagażem obowiązków.</h2>
+<h2>Trzy drogi wejścia na rynek, każda z innymi obowiązkami</h2>
 <p>Zagraniczna firma, która chce zatrudnić pracownika w Polsce, ma do wyboru trzy ścieżki:</p>
-<p><strong>Spółka z ograniczoną odpowiedzialnością – sp. z o.o. (spółka zależna)</strong> – pełnoprawna polska spółka z kapitałem zakładowym od 5 000 zł. Ma osobowość prawną, własny zarząd, numer NIP, rachunek bankowy i obowiązki sprawozdawcze. Idealna, gdy firma planuje <a href="/uslugi/wejscie-na-rynek-polski/">długoterminową, aktywną działalność handlową w Polsce</a>. Wymaga aktu notarialnego, wpisu do Krajowego Rejestru Sądowego (KRS) oraz zgłoszenia do Centralnego Rejestru Beneficjentów Rzeczywistych (CRBR) w ciągu 14 dni roboczych.</p>
+<p><strong>Spółka z ograniczoną odpowiedzialnością – sp. z o.o. (spółka zależna)</strong> – pełnoprawna polska spółka z kapitałem zakładowym od 5 000 zł. Ma osobowość prawną, własny zarząd, numer NIP, rachunek bankowy i obowiązki sprawozdawcze. Sprawdza się, gdy firma planuje <a href="/uslugi/wejscie-na-rynek-polski/">długoterminową, aktywną działalność handlową w Polsce</a>. Wymaga aktu notarialnego, wpisu do Krajowego Rejestru Sądowego (KRS) oraz zgłoszenia do Centralnego Rejestru Beneficjentów Rzeczywistych (CRBR) w ciągu 14 dni roboczych.</p>
 <p><strong>Oddział przedsiębiorcy zagranicznego</strong> – nie ma osobowości prawnej, ale jest formalnie wpisany do KRS. Może działać wyłącznie w zakresie przedmiotu działalności zagranicznej firmy. Wymaga ustanowienia przedstawiciela w Polsce i prowadzenia odrębnej księgowości w języku polskim. Oddział to nie to samo co zakład podatkowy – choć oba mogą istnieć jednocześnie.</p>
-<p><strong>Zatrudnienie bezpośrednie (bez rejestracji spółki)</strong> – zagraniczna firma jako pracodawca zawiera z polskim pracownikiem umowę o pracę lub umowę zlecenia. Formalnie prostsze na starcie, ale generuje pełen zakres obowiązków płatnika składek w Polsce: rejestrację w ZUS, comiesięczne deklaracje, listy płac i formularze PIT. Możliwe jest też przeniesienie obowiązków płatnika składek na pracownika, ale firma nadal odpowiada za zaległości wobec ZUS, jeśli pracownik ich nie opłaci.</p>
+<p><strong>Zatrudnienie bezpośrednie (bez rejestracji spółki)</strong> – zagraniczna firma jako pracodawca zawiera z polskim pracownikiem umowę o pracę lub umowę zlecenia. Formalnie prostsze na starcie, ale oznacza pełen zakres obowiązków płatnika składek w Polsce: rejestrację w ZUS, comiesięczne deklaracje, listy płac i formularze PIT. Możliwe jest też przeniesienie obowiązków płatnika składek na pracownika, ale firma nadal odpowiada za zaległości wobec ZUS, jeśli pracownik ich nie opłaci.</p>
 
 <h2>Czego oczekuje od Ciebie Polska (i gdzie myli się większość firm)</h2>
 <p>Niezależnie od wybranej formy – jeśli zatrudniasz kogoś w Polsce, czeka Cię zestaw obowiązków, który łatwo zlekceważyć na etapie planowania.</p>
@@ -50,10 +50,10 @@ export const hiringInPoland = {
 <p>To nie jest scenariusz teoretyczny. Wystarczy jedna długoterminowa współpraca B2B z osobą, która faktycznie działa w imieniu firmy, a nie jako niezależny podmiot, by otworzyć tę dyskusję z urzędem skarbowym. A ta dyskusja zwykle nie jest tania.</p>
 
 <h2>Co ma sens, jeśli nie planujesz budować infrastruktury w Polsce</h2>
-<p>Założenie spółki w Polsce to inwestycja – czasu, zasobów prawnych i księgowych, zarządzania. Ma sens, gdy firma planuje tu aktywną sprzedaż, większy zespół, długoterminową obecność.</p>
-<p>Jeśli celem jest zatrudnienie jednej, trzech czy pięciu osób – i skupienie się na pracy, a nie na administracji – rozsądną alternatywą jest <a href="/uslugi/eor/">model Employer of Record (EOR) w Polsce</a> / outsourcing HR. Oznacza to współpracę z lokalną firmą, która formalnie jest pracodawcą i realizuje pełen zakres obowiązków wobec ZUS, urzędu skarbowego i wynikających z prawa pracy, podczas gdy zagraniczna firma zarządza pracownikami operacyjnie.</p>
+<p>Założenie spółki w Polsce to inwestycja czasu, pracy prawnej i księgowej oraz zaangażowania zarządu. Ma sens, gdy firma planuje tu aktywną sprzedaż, większy zespół, długoterminową obecność.</p>
+<p>Jeśli celem jest zatrudnienie jednej, trzech czy pięciu osób – i skupienie się na pracy, a nie na administracji – rozsądną alternatywą jest <a href="/uslugi/eor/">model Employer of Record (EOR) w Polsce</a> / outsourcing HR. Oznacza to współpracę z lokalną firmą, która formalnie jest pracodawcą i wykonuje wszystkie obowiązki wobec ZUS i urzędu skarbowego oraz te wynikające z prawa pracy, podczas gdy zagraniczna firma zarządza pracownikami operacyjnie.</p>
 <p>Bez rejestracji spółki. Bez własnych deklaracji ZUS. Bez ryzyka powstania zakładu podatkowego. Pracownicy mają polskie umowy i pełne ubezpieczenie, wszystko zgodnie z prawem.</p>
-<p>Dla firm, które chcą szybko i legalnie zatrudniać talenty w Polsce – bez budowania od zera własnego zaplecza HR i płacowego – to po prostu tańsze i szybsze rozwiązanie.</p>
+<p>Dla firm, które chcą szybko i legalnie zatrudniać specjalistów w Polsce – bez budowania od zera własnego zaplecza HR i płacowego – to po prostu tańsze i szybsze rozwiązanie.</p>
 <p>Wejście na polski rynek to dobra decyzja biznesowa. Polska ma jeden z najsilniejszych rynków wykwalifikowanych specjalistów w regionie CEE, atrakcyjne koszty operacyjne i <a href="/uslugi/wynajem-specjalistow/">duże zasoby wykwalifikowanych ludzi w finansach, IT i operacjach</a>.</p>
 <p>Pytanie, które warto sobie zadać przed rozpoczęciem rekrutacji: czy chcesz tu również prowadzić firmę – ze wszystkim, co się z tym wiąże – czy chcesz tu zatrudniać ludzi?</p>
 <p>To dwa różne projekty. I wymagają dwóch różnych podejść.</p>`,
@@ -80,7 +80,7 @@ export const hiringInPoland = {
       {
         question: "Kiedy w Polsce opłaca się Employer of Record?",
         answer:
-          "Gdy firma chce zatrudnić kilka osób i skupić się na pracy, a nie na administracji. EOR jest formalnym pracodawcą i realizuje obowiązki wobec ZUS, urzędu skarbowego i wynikające z prawa pracy, a zagraniczna firma zarządza pracownikami operacyjnie – bez rejestracji spółki i bez ryzyka powstania zakładu podatkowego.",
+          "Gdy firma chce zatrudnić kilka osób i skupić się na pracy, a nie na administracji. EOR jest formalnym pracodawcą i wykonuje obowiązki wobec ZUS i urzędu skarbowego oraz te wynikające z prawa pracy, a zagraniczna firma zarządza pracownikami operacyjnie – bez rejestracji spółki i bez ryzyka powstania zakładu podatkowego.",
       },
     ],
   },

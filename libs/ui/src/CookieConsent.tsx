@@ -72,9 +72,9 @@ const TEXTS_EN: ConsentTexts = {
 const TEXTS_PL: ConsentTexts = {
   title: "Szanujemy Twoją prywatność",
   intro:
-    "Używamy plików cookie, aby ułatwić nawigację, dostarczać spersonalizowane treści i analizować ruch. Klikając „Akceptuję wszystkie”, wyrażasz zgodę na używanie plików cookie.",
+    "Używamy plików cookie, żeby ułatwić poruszanie się po stronie, pokazywać spersonalizowane treści i analizować ruch. Klikając „Akceptuję wszystkie”, wyrażasz zgodę na używanie plików cookie.",
   details:
-    "Pliki cookie oznaczone jako „Niezbędne” są zapisywane na Twoim urządzeniu, ponieważ są konieczne do działania podstawowych funkcji strony. Używamy również plików cookie podmiotów trzecich, które pomagają nam analizować, jak korzystasz z tej strony, zapamiętywać Twoje preferencje oraz dostarczać odpowiednie treści i reklamy. Te pliki cookie będą przechowywane w Twojej przeglądarce wyłącznie po wyrażeniu zgody.",
+    "Pliki cookie oznaczone jako „Niezbędne” są zapisywane na Twoim urządzeniu, ponieważ są konieczne do działania podstawowych funkcji strony. Używamy również plików cookie podmiotów trzecich, które pomagają nam analizować, jak korzystasz z tej strony, zapamiętywać Twoje preferencje oraz wyświetlać dopasowane treści i reklamy. Te pliki cookie będą przechowywane w Twojej przeglądarce wyłącznie po wyrażeniu zgody.",
   acceptAll: "Akceptuję wszystkie",
   rejectAll: "Odrzuć wszystkie",
   customise: "Dostosuj",

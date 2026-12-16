@@ -85,10 +85,10 @@ export const plTestimonialBlockHeading = "Głos naszych klientów";
 export const plCaseStudyGridLabels: Omit<CaseStudyGridProps, "cards"> = {
   basePath: "/realizacje",
   pathSuffix: "/",
-  heading: "Case studies –\nrealne wyniki naszych klientów",
-  subtitle: "Strategiczna doskonałość na rynkach międzynarodowych.",
+  heading: "Case studies –\nwyniki naszych klientów",
+  subtitle: "Projekty dla firm z różnych krajów i branż.",
   viewLabel: "Zobacz case study",
-  tagline: "Precyzyjne rozwiązania dla nowoczesnego biznesu.",
+  tagline: "Zobacz, jak pracujemy w praktyce.",
   exploreLabel: "Zobacz wszystkie realizacje",
   defaultTag: "CASE STUDY",
 };
@@ -135,17 +135,17 @@ export const plCtaFormLabels: CTAFormLabels = {
 
 export const plCtaSectionLabels: CTASectionLabels = {
   badgesImage: "/images/pomerico-zaufany-partner-od-2015.webp",
-  heading: "Twój następny krok zaczyna się tutaj.",
+  heading: "Zacznijmy od rozmowy.",
   intro:
-    "Chcesz usprawnić procesy, powiększyć zespół lub wejść na nowy rynek? Wystarczy jedna rozmowa, by sprawdzić, czy jesteśmy właściwym partnerem.",
+    "Chcesz usprawnić procesy, powiększyć zespół lub wejść na nowy rynek? Po jednej rozmowie będziesz wiedzieć, czy jesteśmy dla Ciebie właściwym partnerem.",
   points: [
     {
-      title: "Działamy jak Twój wewnętrzny zespół",
+      title: "Pracujemy jak część Twojego zespołu",
       desc: "Nie jesteśmy agencją. Bierzemy pełną odpowiedzialność za ludzi i procesy.",
     },
     {
-      title: "Skalujesz, kiedy potrzebujesz",
-      desc: "Zatrudniaj szybciej, elastyczniej i bez długoterminowych zobowiązań.",
+      title: "Zespół rośnie, kiedy tego potrzebujesz",
+      desc: "Zatrudniasz szybciej i elastyczniej, bez długoterminowych zobowiązań.",
     },
     {
       title: "Skuteczność potwierdzona liczbami",
@@ -195,7 +195,7 @@ export const plCaseStudyLayoutLabels: CaseStudyLayoutLabels = {
   caseStudiesHref: "/realizacje/",
   servicesHref: "/uslugi/",
   heroImageAlt: "Szklana fasada nowoczesnego biurowca na tle błękitnego nieba",
-  clientSpotlight: "Klient w centrum uwagi",
+  clientSpotlight: "O kliencie",
   client: "Klient",
   industry: "Branża",
   projectGoal: "Cel projektu",
@@ -248,16 +248,16 @@ const category = (label: string): ServiceComparisonRow => ({ kind: "category", l
 // Body leasing | RPO / rekrutacja | Nearshoring | Wejście na rynek | Doradztwo biznesowe | Kontraktowanie IT | Transformacja AI
 const plServiceComparisonColumns: ServiceComparisonColumn[] = [
   { badge: "Zatrudnienie", name: "EOR", desc: "Employer of Record – Pomerico jest formalnym pracodawcą", href: "/uslugi/eor/", group: "employment" },
-  { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR z dedykowanym zarządzaniem i koordynacją na miejscu", href: "/uslugi/eor-on-site/", group: "employment" },
+  { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR plus koordynator na miejscu, który zarządza zespołem", href: "/uslugi/eor-on-site/", group: "employment" },
   { badge: "Zatrudnienie", name: "PEO", desc: "Professional Employer Organization – współzatrudnienie", href: "/uslugi/peo/", group: "employment" },
   { badge: "Outsourcing", name: "BPO", desc: "Outsourcing procesów biznesowych – pełna odpowiedzialność za proces", href: "/uslugi/bpo/", group: "outsourcing" },
   { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i kontraktowanie – doświadczeni specjaliści finansowi", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/", group: "outsourcing" },
   { badge: "Outsourcing", name: "Outsourcing HR", desc: "Outsourcing i doradztwo HR – strategiczne wsparcie HR", href: "/oferta/hr-outsourcing/", group: "outsourcing" },
-  { badge: "Kadry", name: "Body leasing", desc: "Staff augmentation – specjaliści na żądanie", href: "/uslugi/wynajem-specjalistow/", group: "staffing" },
+  { badge: "Kadry", name: "Body leasing", desc: "Staff augmentation – specjaliści wtedy, gdy ich potrzebujesz", href: "/uslugi/wynajem-specjalistow/", group: "staffing" },
   { badge: "Kadry", name: "RPO / rekrutacja", desc: "Outsourcing procesów rekrutacyjnych – rekrutacja end-to-end", href: "/oferta/agencja-rekrutacyjna/", group: "staffing" },
-  { badge: "Kadry", name: "Nearshoring", desc: "Dedykowane zespoły w Polsce – lokalizacja w UE, Twoja strefa czasowa", href: "/uslugi/nearshoring/", group: "staffing" },
+  { badge: "Kadry", name: "Nearshoring", desc: "Własne zespoły w Polsce – w UE i w Twojej strefie czasowej", href: "/uslugi/nearshoring/", group: "staffing" },
   { badge: "Doradztwo", name: "Wejście na rynek", desc: "Wsparcie prawne, podatkowe i kadrowe przy starcie działalności w Polsce", href: "/uslugi/wejscie-na-rynek-polski/", group: "advisory" },
-  { badge: "Doradztwo", name: "Doradztwo biznesowe", desc: "Podatki i prawo – doradztwo w zakresie polskich przepisów i compliance", href: "/oferta/consulting-biznesowy/", group: "advisory" },
+  { badge: "Doradztwo", name: "Doradztwo biznesowe", desc: "Podatki i prawo – doradztwo dotyczące polskich przepisów i compliance", href: "/oferta/consulting-biznesowy/", group: "advisory" },
   { badge: "IT i technologie", name: "Kontraktowanie IT", desc: "Specjaliści IT do projektów i stałej pracy technologicznej", href: "/oferta/it-contracting/", group: "it" },
   { badge: "Doradztwo", name: "Transformacja AI", desc: "Doradztwo i pilotaż", href: "/uslugi/transformacja-ai/", group: "advisory" },
 ];
@@ -272,7 +272,7 @@ const plServiceComparisonRows: ServiceComparisonRow[] = [
   category("HR i płace"),
   row("Płace obsługiwane przez Pomerico", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), N(), N(), Y(), T("–")]),
   row("Administracja HR (umowy, urlopy, benefity)", [Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Pełna"), Y("Kluczowa usługa"), Y("Pełna"), N(), Y("Pełna"), P("Tylko na starcie"), N(), Y("Pełna"), T("–")]),
-  row("Dedykowany HR Business Partner", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Na życzenie"), Y(), P("Na życzenie"), N(), Y(), T("–")]),
+  row("Stały HR Business Partner", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Na życzenie"), Y(), P("Na życzenie"), N(), Y(), T("–")]),
   row("Kierownik / koordynator na miejscu", [N(), Y("Tak – kluczowa cecha"), N(), P("Opcjonalnie"), N(), P("Opcjonalnie"), N(), N(), Y(), N(), N(), N(), T("–")]),
 
   category("Talenty i rekrutacja"),
@@ -315,7 +315,7 @@ const visibleColumns = <T,>(items: T[]): T[] => items.filter((_, i) => !hiddenCo
 export const plServiceComparisonLabels: ServiceComparisonLabels = {
   heading: "Który model współpracy\njest dla Ciebie?",
   subtitle:
-    "Porównaj nasze modele zatrudnienia i outsourcingu, aby wybrać rozwiązanie najlepiej dopasowane do celów Twojej firmy.",
+    "Porównaj nasze modele zatrudnienia i outsourcingu i wybierz ten, który najlepiej pasuje do celów Twojej firmy.",
   filters: [
     { label: "Wszystkie usługi", value: "all" },
     { label: "Modele zatrudnienia", value: "employment" },
@@ -331,13 +331,13 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     "Firmy, które potrzebują EOR oraz aktywnej obecności na miejscu, koordynacji i bieżącego zarządzania zespołem w Polsce.",
     "Firmy, które chcą przekazać administrację HR, zachowując status pracodawcy i pełną kontrolę operacyjną.",
     "Organizacje outsourcujące całe działy: HR, finanse, IT, back office, marketing.",
-    "Firmy potrzebujące rzetelnych specjalistów finansowych zintegrowanych z istniejącymi procesami, z pełną zgodnością z przepisami.",
+    "Firmy, które potrzebują rzetelnych specjalistów finansowych pracujących w ich obecnych procesach, w pełni zgodnie z przepisami.",
     "Rozwijające się firmy, które potrzebują strategicznego wsparcia HR – od rekrutacji po retencję i rozwój organizacji.",
     "Zespoły, które szybko potrzebują konkretnych specjalistów – IT, finanse, HR, operacje – krótko- lub długoterminowo.",
     "Firmy, które chcą zatrudniać na stałe i szukają partnera do rekrutacji end-to-end.",
-    "Firmy wykorzystujące wykwalifikowane kadry w Polsce i lokalizację w UE do efektywnego kosztowo budowania zespołów zdalnych.",
+    "Firmy, które budują zespoły zdalne w Polsce: wykwalifikowani specjaliści, lokalizacja w UE, niższe koszty.",
     "Zagraniczne firmy uruchamiające działalność w Polsce – od założenia spółki po zatrudnienie pierwszego lokalnego zespołu.",
-    "Międzynarodowe firmy, które potrzebują wsparcia w zakresie polskiego prawa podatkowego, regulacji i strategii biznesowej.",
+    "Międzynarodowe firmy, które potrzebują pomocy z polskim prawem podatkowym, regulacjami i strategią biznesową.",
     "Firmy potrzebujące doświadczonych programistów, inżynierów lub tech leadów do projektów lub stałej pracy IT.",
     "–",
   ]),

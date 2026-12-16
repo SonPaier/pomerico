@@ -3,7 +3,7 @@ import type { ComparisonTableProps } from "@pomerico/ui/ComparisonTable";
 import type { DecisionCard } from "@pomerico/ui/DecisionCards";
 
 export const marketEntryComparisonTable: ComparisonTableProps = {
-  title: "4 modele. Jeden właściwy wybór\nw Twojej sytuacji.",
+  title: "4 modele. Który pasuje\ndo Twojej sytuacji?",
   subtitle: "Jak wejść na rynek polski",
   columns: [
     {
@@ -24,7 +24,7 @@ export const marketEntryComparisonTable: ComparisonTableProps = {
     },
     {
       name: "Własna spółka (sp. z o.o.)",
-      tagline: "Pełna niezależność – i pełna złożoność",
+      tagline: "Pełna niezależność, ale też najwięcej formalności",
       highlight: "bad",
     },
   ],
@@ -61,7 +61,7 @@ export const marketEntryComparisonTable: ComparisonTableProps = {
       values: [
         "Wskazówki i rekomendacje – wdrażasz samodzielnie",
         { text: "✓ W całości po stronie Pomerico", type: "good" },
-        { text: "✓ Prowadzone w fazie przejściowej", type: "good" },
+        { text: "✓ Po stronie Pomerico w okresie przejściowym", type: "good" },
         { text: "✗ Pełna odpowiedzialność po Twojej stronie – wymaga lokalnej wiedzy", type: "bad" },
       ],
     },
@@ -69,7 +69,7 @@ export const marketEntryComparisonTable: ComparisonTableProps = {
       label: "Kadry i płace",
       values: [
         "Poza zakresem",
-        { text: "✓ Kompleksowo: umowy, płace, ZUS, benefity", type: "good" },
+        { text: "✓ Wszystko: umowy, płace, ZUS, benefity", type: "good" },
         { text: "✓ W outsourcingu, dopóki nie zbudujesz własnych zasobów", type: "good" },
         { text: "✗ Twój zespół musi to prowadzić lub zatrudnić księgowego", type: "bad" },
       ],
@@ -107,15 +107,15 @@ export const marketEntryComparisonTable: ComparisonTableProps = {
         "Dowolna – etap przed zatrudnieniem",
         { text: "1–50 pracowników", type: "good" },
         "5–100 pracowników",
-        "Ponad 50 pracowników, aby koszty się uzasadniały",
+        "Ponad 50 pracowników – dopiero wtedy koszty się opłacają",
       ],
     },
     {
       label: "Droga do własnej spółki",
       values: [
-        "Pomagamy podjąć decyzję – bez wbudowanego etapu przejścia",
-        { text: "✓ Płynne przekazanie, gdy będziesz gotowy", type: "good" },
-        { text: "✓ Pomyślany jako pomost – założenie spółki w zakresie", type: "good" },
+        "Pomagamy podjąć decyzję – bez etapu przejściowego w pakiecie",
+        { text: "✓ Sprawne przejście, gdy będziesz gotowy", type: "good" },
+        { text: "✓ Pomost do własnej spółki – jej założenie wchodzi w zakres", type: "good" },
         "Masz ją już od początku",
       ],
     },
@@ -132,7 +132,7 @@ export const marketEntryDecisionCards: DecisionCard[] = [
     model: "Doradztwo przy wejściu na rynek",
     quote: "„Rozważamy Polskę, ale jeszcze nie podjęliśmy decyzji.”",
     description:
-      "Otrzymaj mapę drogową w zakresie prawa, podatków i operacji, zanim zaangażujesz jakiekolwiek zasoby. Idealny pierwszy krok.",
+      "Dostajesz plan działania obejmujący prawo, podatki i operacje, zanim zainwestujesz czas i pieniądze. Dobry pierwszy krok.",
   },
   {
     icon: "⚡",
@@ -144,9 +144,9 @@ export const marketEntryDecisionCards: DecisionCard[] = [
   {
     icon: "📈",
     model: "Wejście i skalowanie",
-    quote: "„Planujemy długoterminową obecność, ale chcemy uporządkowanego przejścia.”",
+    quote: "„Chcemy zostać w Polsce na dłużej, ale dojść do tego krok po kroku.”",
     description:
-      "Zacznij w outsourcingu, skaluj stopniowo i przenieś operacje do własnej spółki, gdy będziesz gotowy.",
+      "Zaczynasz od outsourcingu, stopniowo się rozwijasz, a gdy będziesz gotowy, przenosisz działalność do własnej spółki.",
   },
   {
     icon: "🏢",
@@ -165,50 +165,50 @@ export const data: ServicePageData = {
   hero: {
     heading: "Wejście na rynek polski",
     description:
-      "<p>Usługa <b>wejścia na rynek polski</b> w Pomerico to kompleksowe wsparcie dla zagranicznych firm planujących rozpoczęcie działalności w Polsce. Oferujemy trzy elastyczne modele współpracy dopasowane do potrzeb Twojego biznesu.</p><p><b>Doradztwo przy wejściu na rynek</b> – doradztwo prawne i podatkowe, analiza kosztów oraz rekomendacja optymalnej formy prawnej wejścia na rynek.</p><p><b>Lokalna obsługa operacyjna</b> – przejmujemy pełne wsparcie operacyjne, dzięki czemu możesz działać bez zakładania lokalnej spółki. Zajmujemy się zatrudnianiem pracowników, zarządzaniem HR, księgowością i zgodnością z przepisami. Możemy też oddelegować naszych specjalistów ds. księgowości, finansów, a nawet sprzedaży, którzy będą reprezentować Twoją firmę i sprzedawać jej usługi w Polsce.</p><p><b>Wejście i skalowanie</b> – połączenie doradztwa strategicznego z praktycznym outsourcingiem wybranych funkcji operacyjnych (HR, księgowość, administracja, IT) jako etap przejściowy przed utworzeniem własnej spółki.</p><p><b>Sales-as-a-Service</b> – uruchom i skaluj sprzedaż w Polsce, korzystając z naszej znajomości lokalnego rynku.</p><p><b>Marketing-as-a-Service</b> – pełne wsparcie w budowaniu i rozwijaniu Twojej marki na polskim rynku.</p><p><b>Doradztwo podatkowe i prawne</b> – zintegrowane wsparcie prawne i podatkowe dla bezpiecznego i efektywnego działania.</p>",
+      "<p>Usługa <b>wejścia na rynek polski</b> to pomoc dla zagranicznych firm, które chcą zacząć działalność w Polsce. Masz do wyboru trzy modele współpracy, które dopasujemy do Twojej firmy.</p><p><b>Doradztwo przy wejściu na rynek</b> – doradztwo prawne i podatkowe, analiza kosztów i rekomendacja najlepszej formy prawnej wejścia na rynek.</p><p><b>Lokalna obsługa operacyjna</b> – przejmujemy całą obsługę operacyjną, więc możesz działać bez zakładania lokalnej spółki. Zatrudniamy pracowników, prowadzimy HR i księgowość oraz pilnujemy zgodności z przepisami. Możemy też oddelegować naszych specjalistów od księgowości, finansów, a nawet sprzedaży, którzy będą reprezentować Twoją firmę i sprzedawać jej usługi w Polsce.</p><p><b>Wejście i skalowanie</b> – doradztwo strategiczne i outsourcing wybranych obszarów (HR, księgowość, administracja, IT) na czas przejściowy, zanim założysz własną spółkę.</p><p><b>Sales-as-a-Service</b> – uruchamiamy i rozwijamy Twoją sprzedaż w Polsce, korzystając ze znajomości lokalnego rynku.</p><p><b>Marketing-as-a-Service</b> – pomagamy budować i rozwijać Twoją markę na polskim rynku.</p><p><b>Doradztwo podatkowe i prawne</b> – pomoc prawna i podatkowa w jednym miejscu, żeby firma działała bezpiecznie i sprawnie.</p>",
     iconList: [
-      { bold: "Prostsze wejście na rynek –", text: "Pomerico zajmuje się wszystkimi aspektami uruchomienia działalności w Polsce, w tym kwestiami prawnymi, podatkowymi, kadrowymi i płacowymi, dzięki czemu wchodzisz na rynek bez operacyjnych problemów." },
-      { bold: "Szybki start operacyjny –", text: "Uporządkowane procesy i znajomość lokalnego rynku pozwalają szybko rozpocząć i skalować działalność, bez opóźnień i ryzyk na etapie uruchamiania." },
-      { bold: "Zgodność z przepisami i kontrola ryzyka –", text: "Dzięki kompleksowemu wsparciu prawnemu, podatkowemu i operacyjnemu Twoja firma działa w pełni zgodnie z przepisami, minimalizując ryzyko regulacyjne i zapewniając płynność działania." },
+      { bold: "Prostsze wejście na rynek –", text: "Pomerico zajmuje się całym uruchomieniem działalności w Polsce, w tym sprawami prawnymi, podatkowymi, kadrowymi i płacowymi, więc wchodzisz na rynek bez problemów operacyjnych." },
+      { bold: "Szybki start operacyjny –", text: "Dzięki sprawdzonym procesom i znajomości lokalnego rynku szybko zaczynasz i rozwijasz działalność, bez opóźnień i ryzyka na starcie." },
+      { bold: "Zgodność z przepisami i kontrola ryzyka –", text: "Pomagamy w sprawach prawnych, podatkowych i operacyjnych, więc firma działa w pełni zgodnie z przepisami, z minimalnym ryzykiem regulacyjnym i bez przestojów." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
-    { icon: "/images/icon-shield-compliance-protection.png", heading: "Kompleksowe wsparcie", description: "Obejmujemy wszystkie kluczowe aspekty wejścia na polski rynek." },
-    { icon: "/images/icon-strategy-market-entry.png", heading: "Elastyczne wejście na rynek", description: "Rozpocznij działalność bez formalnych obowiązków związanych z zakładaniem spółki." },
-    { icon: "/images/icon-wrench-technical-support.png", heading: "Optymalizacja kosztów i ryzyka", description: "Unikaj kosztów administracyjnych i prawnych, korzystając z lokalnej infrastruktury Pomerico." },
+    { icon: "/images/icon-shield-compliance-protection.png", heading: "Wsparcie na każdym etapie", description: "Zajmujemy się wszystkimi ważnymi sprawami związanymi z wejściem na polski rynek." },
+    { icon: "/images/icon-strategy-market-entry.png", heading: "Elastyczne wejście na rynek", description: "Zaczynasz działalność bez formalności związanych z zakładaniem spółki." },
+    { icon: "/images/icon-wrench-technical-support.png", heading: "Optymalizacja kosztów i ryzyka", description: "Korzystasz z lokalnego zaplecza Pomerico i unikasz kosztów administracyjnych i prawnych." },
     { icon: "/images/icon-checklist-full-support.png", heading: "Pełne wsparcie operacyjne", description: "Od biura i zarządzania zespołem po HR i compliance." },
   ],
   targetAudience: {
     heading: "Dla kogo jest nasze wsparcie wejścia na rynek polski?",
-    description: "Usługa wejścia na rynek polski jest przeznaczona dla organizacji międzynarodowych, które chcą rozpocząć działalność w Polsce szybko, zgodnie z przepisami i bez zbędnej złożoności. Zapewniamy kompletne rozwiązanie – od kwestii prawnych, podatkowych i kadrowych po wsparcie operacyjne i administracyjne – abyś mógł budować biznes, a nie zmagać się z biurokracją.",
+    description: "Usługa wejścia na rynek polski jest dla organizacji międzynarodowych, które chcą zacząć działalność w Polsce szybko, zgodnie z przepisami i bez niepotrzebnych komplikacji. Bierzemy na siebie wszystko – od spraw prawnych, podatkowych i kadrowych po obsługę operacyjną i administracyjną – żebyś mógł budować biznes, a nie walczyć z biurokracją.",
     items: [
       { bold: "Firm planujących ekspansję do Polski –", text: "które potrzebują lokalnego partnera do obsługi kwestii prawnych, podatkowych i kadrowych." },
       { bold: "Firm otwierających nowy zakład (greenfield) –", text: "nową fabrykę, magazyn lub centrum operacyjne w Polsce, dla których przed startem trzeba zrekrutować, zatrudnić i wdrożyć cały zespół." },
       { bold: "Firm, które chcą przetestować polski rynek –", text: "zanim założą spółkę." },
       { bold: "Firm, które chcą zatrudniać lokalnych specjalistów i nimi zarządzać –", text: "(marketing, finanse, IT, operacje) bez otwierania spółki w Polsce." },
-      { bold: "Firm ceniących elastyczność i efektywność kosztową –", text: "przy zachowaniu pełnej kontroli i przejrzystości działań." },
-      { bold: "Firm szukających partnera, a nie tylko dostawcy –", text: "kogoś, kto rozumie ich cele, działa lokalnie i dostarcza mierzalne wyniki." },
+      { bold: "Firm, które cenią elastyczność i rozsądne koszty –", text: "a przy tym chcą zachować pełną kontrolę i wgląd w działania." },
+      { bold: "Firm szukających partnera, a nie tylko dostawcy –", text: "kogoś, kto rozumie ich cele, działa na miejscu i daje mierzalne wyniki." },
     ],
   },
   tagline: {
-    heading: "Niezależnie od skali – działamy jako Twój lokalny zespół w Polsce.",
+    heading: "Bez względu na skalę działamy jak Twój lokalny zespół w Polsce.",
     description: "Wspieramy zarówno globalne korporacje wchodzące na polski rynek, jak i szybko rosnące firmy technologiczne i usługowe rozwijające działalność w Europie Środkowej.",
   },
   process: {
     heading: "Proces współpracy",
     steps: [
-      { number: "01.", heading: "Analiza i diagnoza", description: "Zaczynamy od zrozumienia Twojej organizacji. Analizujemy obecne procesy, możliwości zespołu, koszty i wyzwania operacyjne. Na tej podstawie wskazujemy obszary, w których outsourcing przyniesie najwyższy zwrot z inwestycji." },
-      { number: "02.", heading: "Projektowanie współpracy", description: "Budujemy model BPO dopasowany do Twoich potrzeb: definiujemy zakres, KPI, strukturę zespołu i narzędzia raportowe. Każdy projekt ma dedykowanego Project Managera i Team Leadera odpowiedzialnych za jakość i komunikację." },
-      { number: "03.", heading: "Wdrożenie i onboarding", description: "W ciągu kilku tygodni przejmujemy Twoje procesy operacyjne. Zajmujemy się rekrutacją, onboardingiem, zgodnością z przepisami, administracją kadrową i płacową, zapewniając płynne przejście bez przestojów i zakłóceń. Twój zespół działa od pierwszego dnia." },
-      { number: "04.", heading: "Raportowanie i optymalizacja", description: "Dostarczamy regularne raporty i strategiczne rekomendacje. Na podstawie danych stale optymalizujemy procesy, koszty i efektywność. Tak współpraca zmienia się w długoterminowe partnerstwo, a nie jednorazową usługę." },
+      { number: "01.", heading: "Analiza i diagnoza", description: "Zaczynamy od poznania Twojej organizacji. Analizujemy obecne procesy, możliwości zespołu, koszty i wyzwania operacyjne. Na tej podstawie wskazujemy obszary, w których outsourcing najbardziej się opłaci." },
+      { number: "02.", heading: "Projektowanie współpracy", description: "Ustalamy model BPO pod Twoje potrzeby: zakres, KPI, strukturę zespołu i narzędzia do raportowania. Każdy projekt ma swojego Project Managera i Team Leadera, którzy odpowiadają za jakość i komunikację." },
+      { number: "03.", heading: "Wdrożenie i onboarding", description: "W ciągu kilku tygodni przejmujemy Twoje procesy operacyjne. Zajmujemy się rekrutacją, onboardingiem, zgodnością z przepisami, administracją kadrową i płacową, więc przejście odbywa się bez przestojów i zakłóceń. Twój zespół działa od pierwszego dnia." },
+      { number: "04.", heading: "Raportowanie i optymalizacja", description: "Regularnie przesyłamy raporty i rekomendacje strategiczne. Na podstawie danych stale poprawiamy procesy, koszty i efektywność. Dzięki temu współpraca staje się długoterminowym partnerstwem, a nie jednorazową usługą." },
     ],
   },
   details: {
     heading: "Jak to działa",
     cards: [
       { icon: "/images/icon-recruitment-talent-search.png", heading: "Rekrutacja", description: "Znajdujemy specjalistów, do których nie dotrzesz samodzielnie – od inżynierów po analityków i ekspertów IT." },
-      { icon: "/images/icon-handshake-partnership-reliability.png", heading: "Zatrudnienie", description: "Zatrudniamy ich na zgodnych z prawem umowach, prowadzimy płace i zapewniamy pełne bezpieczeństwo prawne." },
+      { icon: "/images/icon-handshake-partnership-reliability.png", heading: "Zatrudnienie", description: "Zatrudniamy ich na umowach zgodnych z prawem, prowadzimy płace i dbamy o pełne bezpieczeństwo prawne." },
       { icon: "/images/icon-puzzle-team-integration.png", heading: "Onboarding", description: "Wprowadzamy nowych pracowników do zespołu i kultury Twojej firmy." },
       { icon: "/images/icon-strategy-market-entry.png", heading: "Operacje", description: "Zajmujemy się bieżącym HR, motywacją, organizacją biura i wyposażeniem." },
       { icon: "/images/icon-shield-compliance-protection.png", heading: "Wsparcie", description: "Masz stałą opiekę naszych ekspertów, którzy działają jak Twój wewnętrzny zespół." },
@@ -233,15 +233,15 @@ export const data: ServicePageData = {
 export const faqItems: FAQItem[] = [
   {
     question: "Jak Pomerico może pomóc mi wejść na polski rynek?",
-    answer: "Oferujemy doradztwo, outsourcing i modele hybrydowe – obejmujące HR, płace, sprzedaż, zarządzanie biurem, podatki i kwestie prawne. Możesz działać bez zakładania spółki, w pełni zgodnie z przepisami."
+    answer: "Oferujemy doradztwo, outsourcing i modele mieszane. Obejmują one HR, płace, sprzedaż, zarządzanie biurem, podatki i sprawy prawne. Możesz działać bez zakładania spółki, w pełni zgodnie z przepisami."
   },
   {
     question: "Jakie korzyści daje współpraca z Pomerico przy wejściu na rynek?",
-    answer: "Szybsze wejście, niższe koszty i mniejsze ryzyko. Wspieraliśmy firmy, które w ciągu kilku tygodni przeszły od zera do pełnych zespołów, oszczędzając miesiące przygotowań."
+    answer: "Szybsze wejście, niższe koszty i mniejsze ryzyko. Pomagaliśmy firmom, które w kilka tygodni zbudowały od zera pełne zespoły i oszczędziły w ten sposób miesiące przygotowań."
   },
   {
     question: "Dlaczego Polska to strategiczna lokalizacja dla biznesu?",
-    answer: "Polska to największy rynek Europy Środkowo-Wschodniej, z wysoko wykwalifikowanymi kadrami i konkurencyjnymi kosztami pracy. Dzięki położeniu jest jednym z najatrakcyjniejszych ośrodków nearshoringu, zwłaszcza dla firm nordyckich i unijnych – z Kopenhagi do Gdańska leci się zaledwie godzinę. Z Pomerico zyskujesz lokalnego partnera w zakresie outsourcingu w Polsce i doradztwa przy wejściu na rynek, który zna ten rynek od podszewki."
+    answer: "Polska to największy rynek Europy Środkowo-Wschodniej, z wysoko wykwalifikowanymi kadrami i konkurencyjnymi kosztami pracy. Dzięki położeniu jest jednym z najatrakcyjniejszych ośrodków nearshoringu, zwłaszcza dla firm nordyckich i unijnych – z Kopenhagi do Gdańska leci się zaledwie godzinę. Pomerico to lokalny partner od outsourcingu i doradztwa przy wejściu na rynek, który zna Polskę od podszewki."
   },
   {
     question: "Czy muszę założyć spółkę, aby rozpocząć działalność w Polsce?",
@@ -249,7 +249,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Czy Pomerico może pomóc mi zatrudnić pracowników przed założeniem spółki?",
-    answer: "Tak, to jedna z największych zalet. W modelu EOR Pomerico zostaje formalnym pracodawcą, dzięki czemu możesz zatrudniać i działać od razu, przygotowując się do długoterminowej obecności na rynku."
+    answer: "Tak, to jedna z największych zalet tego rozwiązania. W modelu EOR Pomerico zostaje formalnym pracodawcą, więc możesz zatrudniać i działać od razu, a w tym czasie przygotować się do długoterminowej obecności na rynku."
   },
   {
     question: "Czy Pomerico może zbudować zespół dla nowej lokalizacji lub fabryki w Polsce?",
@@ -257,11 +257,11 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Czy Pomerico wspiera organizację biura lub pracę hybrydową?",
-    answer: "Tak, pomagamy w organizacji przestrzeni biurowej, modeli pracy hybrydowej, zarządzaniu sprzętem i procesach onboardingu dopasowanych do Twoich potrzeb operacyjnych."
+    answer: "Tak. Pomagamy zorganizować biuro i pracę hybrydową, zarządzamy sprzętem i przygotowujemy onboarding dopasowany do Twoich potrzeb operacyjnych."
   },
   {
     question: "Czy mogę przetestować polski rynek, zanim w pełni się zaangażuję?",
-    answer: "Tak, zatrudnienie w modelu EOR pozwala uruchomić zespół pilotażowy lub niewielką działalność i skalować ją później w zależności od wyników i popytu."
+    answer: "Tak, zatrudnienie w modelu EOR pozwala uruchomić zespół pilotażowy lub niewielką działalność i rozwijać ją później, zależnie od wyników i popytu."
   },
   {
     question: "Jak rozpocząć wejście na polski rynek z Pomerico?",
@@ -269,6 +269,6 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Co obejmuje wejście na rynek polski i jak to działa?",
-    answer: "Wejście na rynek polski oznacza uruchomienie lub rozwój działalności w Polsce przy wsparciu Pomerico w zakresie zgodności z przepisami, rekrutacji, płac, zatrudnienia w modelu EOR/PEO, organizacji biura, procesów HR i onboardingu operacyjnego – bez konieczności budowania lokalnej infrastruktury od zera."
+    answer: "Wejście na rynek polski to uruchomienie lub rozwój działalności w Polsce. Pomerico pomaga przy zgodności z przepisami, rekrutacji, płacach, zatrudnieniu w modelu EOR/PEO, organizacji biura, procesach HR i onboardingu – nie musisz budować lokalnej infrastruktury od zera."
   },
 ];

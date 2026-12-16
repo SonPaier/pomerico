@@ -11,57 +11,57 @@ export const data: ServicePageData & {
   slug: "nearshoring-in-poland",
   title: "Nearshoring w Polsce",
   metaDescription:
-    "Nearshoring w Polsce: zespoły finansowe, HR i back office w UE, blisko Twojej strefy czasowej – efektywnie kosztowo i bez operacyjnej złożoności.",
+    "Nearshoring w Polsce: zespoły finansowe, HR i back office w UE, w podobnej strefie czasowej. Niższe koszty i bez operacyjnych komplikacji.",
   hero: {
     heading: "Nearshoring w Polsce",
     description:
-      "<p><b>Buduj w Polsce wysokiej jakości, efektywne kosztowo zespoły – szybko, bezpiecznie i bez operacyjnej złożoności.</b></p><p>Polska to jeden z czołowych kierunków nearshoringu w Europie: oferuje specjalistów światowej klasy, konkurencyjne koszty, dobrą znajomość języka angielskiego, standardy zgodności na poziomie UE i wyjątkową niezawodność biznesową.<br/>Pomerico pomaga globalnym firmom budować i skalować zespoły nearshore w obszarach IT, finansów, operacji, danych, obsługi klienta i inżynierii – bez potrzeby tworzenia lokalnej infrastruktury.</p><p>Zapewniamy rekrutację, HR, płace, zgodność z przepisami, zatrudnienie w modelu EOR/PEO, kontraktowanie i pełne wsparcie operacyjne – Ty skupiasz się na realizacji, a my zajmujemy się resztą.</p>",
+      "<p><b>Zbuduj w Polsce mocny zespół w rozsądnych kosztach – szybko, bezpiecznie i bez operacyjnych komplikacji.</b></p><p>Polska to jeden z głównych kierunków nearshoringu w Europie: są tu świetni specjaliści, konkurencyjne koszty, dobra znajomość angielskiego, unijne standardy prawne i rzetelność w biznesie.<br/>Pomerico pomaga międzynarodowym firmom budować i rozwijać zespoły nearshore w IT, finansach, operacjach, analizie danych, obsłudze klienta i inżynierii – bez tworzenia lokalnej infrastruktury.</p><p>Zajmujemy się rekrutacją, HR, płacami, zgodnością z przepisami, zatrudnieniem w modelu EOR/PEO, kontraktowaniem i całą obsługą operacyjną. Ty skupiasz się na pracy, my na reszcie.</p>",
     iconList: [
-      { bold: "Mniejsze obciążenie zespołu –", text: "Pomerico prowadzi rekrutację, HR, płace, compliance i wsparcie operacyjne, dzięki czemu możesz skupić się na kluczowej działalności bez ciężaru administracji." },
-      { bold: "Szybsze efekty operacyjne –", text: "Zespoły budujemy i wdrażamy w tygodnie, a nie miesiące, zapewniając natychmiastową produktywność i płynną integrację z Twoimi operacjami." },
-      { bold: "Przewidywalna jakość –", text: "Stabilne, zmotywowane zespoły z rotacją na poziomie 0–7% gwarantują stałą jakość, efektywność i powodzenie projektów." },
+      { bold: "Mniejsze obciążenie zespołu –", text: "Pomerico prowadzi rekrutację, HR, płace, compliance i wsparcie operacyjne, więc możesz skupić się na swojej podstawowej działalności, bez administracji." },
+      { bold: "Szybsze efekty operacyjne –", text: "Zespoły budujemy i wdrażamy w kilka tygodni, a nie miesięcy. Od razu zaczynają pracę i sprawnie włączają się w Twoje procesy." },
+      { bold: "Przewidywalna jakość –", text: "Stabilne, zmotywowane zespoły z rotacją 0–7% to stała jakość, efektywność i udane projekty." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
-    { icon: "/images/icon-gears-recruitment-process.png", heading: "Dostęp do najlepszych specjalistów w UE", description: "Polska słynie z wysoko wykwalifikowanych kadr, świetnych uczelni i silnej kultury inżynierskiej. Zespoły nearshore zapewniają wysoką produktywność i jakość na poziomie zachodnich standardów." },
-    { icon: "/images/icon-shield-employer-compliance.png", heading: "Niższe koszty – nawet o 40% w porównaniu z Europą Zachodnią", description: "Polscy specjaliści oferują kompetencje światowej klasy w bardzo konkurencyjnej cenie, co pozwala optymalizować budżety, zwiększać efektywność operacyjną i szybciej osiągać cele biznesowe." },
-    { icon: "/images/icon-workflow-process-automation.png", heading: "Pełna zgodność z prawem (prawo pracy UE i polskie)", description: "Prowadzimy całość spraw kadrowych, płacowych, umów i compliance – Twoje operacje są w pełni zgodne ze standardami UE." },
-    { icon: "/images/icon-checklist-regulatory-compliance.png", heading: "Różne modele zatrudnienia", description: "EOR, PEO, body leasing, kontraktowanie, rekrutacja na stałe. Wybierz model dopasowany do Twojego biznesu – resztą zajmiemy się my." },
-    { icon: "/images/icon-brain-it-expertise.png", heading: "Bliskość, zbieżna strefa czasowa i sprawna komunikacja", description: "Polska ma wspólne godziny pracy ze wszystkimi rynkami europejskimi, co zapewnia płynną współpracę i zgodność kulturową." },
+    { icon: "/images/icon-gears-recruitment-process.png", heading: "Dostęp do najlepszych specjalistów w UE", description: "Polska słynie z wysoko wykwalifikowanych kadr, świetnych uczelni i silnej kultury inżynierskiej. Zespoły nearshore pracują wydajnie i na poziomie zachodnich standardów." },
+    { icon: "/images/icon-shield-employer-compliance.png", heading: "Niższe koszty – nawet o 40% w porównaniu z Europą Zachodnią", description: "Polscy specjaliści mają kompetencje na światowym poziomie, a kosztują wyraźnie mniej. Dzięki temu lepiej wykorzystujesz budżet, pracujesz wydajniej i szybciej osiągasz cele biznesowe." },
+    { icon: "/images/icon-workflow-process-automation.png", heading: "Pełna zgodność z prawem (prawo pracy UE i polskie)", description: "Prowadzimy wszystkie sprawy kadrowe i płacowe, umowy i compliance, więc Twoja działalność jest w pełni zgodna ze standardami UE." },
+    { icon: "/images/icon-checklist-regulatory-compliance.png", heading: "Różne modele zatrudnienia", description: "EOR, PEO, body leasing, kontraktowanie, rekrutacja na stałe. Wybierasz model, który pasuje do Twojej firmy, a resztą zajmujemy się my." },
+    { icon: "/images/icon-brain-it-expertise.png", heading: "Bliskość, podobna strefa czasowa i łatwa komunikacja", description: "Godziny pracy w Polsce pokrywają się z godzinami na wszystkich rynkach europejskich, więc współpraca idzie sprawnie, a różnice kulturowe są niewielkie." },
   ],
   targetAudience: {
     heading: "Dla kogo jest nearshoring w Polsce?",
-    description: "Buduj w Polsce wysokiej jakości, efektywne kosztowo zespoły – szybko, bezpiecznie i bez operacyjnej złożoności.",
+    description: "Dla firm, które chcą zbudować w Polsce mocny zespół w rozsądnych kosztach – szybko, bezpiecznie i bez operacyjnych komplikacji.",
     items: [
-      { bold: "Firm rozbudowujących zespoły technologiczne, finansowe lub operacyjne –", text: "idealne rozwiązanie do skalowania bez ograniczeń wewnętrznej rekrutacji." },
-      { bold: "Firm, które chcą jakości na poziomie UE w konkurencyjnej cenie –", text: "Polska jest znacznie bardziej efektywna kosztowo niż Europa Zachodnia, przy zachowaniu wysokich standardów." },
-      { bold: "Firm planujących długoterminowe projekty realizacyjne lub transformacyjne –", text: "stabilne zespoły z niską rotacją zapewniają przewidywalne rezultaty." },
-      { bold: "Firm bez lokalnych zasobów HR, płacowych i prawnych –", text: "przejmujemy całą złożoność operacyjną, prawną i związaną z zatrudnieniem." },
+      { bold: "Firm rozbudowujących zespoły technologiczne, finansowe lub operacyjne –", text: "rozwijasz zespół bez ograniczeń, jakie stawia własna rekrutacja." },
+      { bold: "Firm, które chcą jakości na poziomie UE w konkurencyjnej cenie –", text: "w Polsce zatrudnisz znacznie taniej niż w Europie Zachodniej, przy tych samych wysokich standardach." },
+      { bold: "Firm planujących długoterminowe projekty realizacyjne lub transformacyjne –", text: "stabilne zespoły z niską rotacją dają przewidywalne wyniki." },
+      { bold: "Firm bez lokalnych zasobów HR, płacowych i prawnych –", text: "bierzemy na siebie wszystkie sprawy operacyjne, prawne i kadrowe." },
       { bold: "Firm uruchamiających nowe operacje (greenfield) w Polsce –", text: "zupełnie nowa lokalizacja, w której cały zespół trzeba jednocześnie zrekrutować, zatrudnić i wdrożyć." },
-      { bold: "Firm międzynarodowych stopniowo wchodzących do Polski –", text: "zacznij od zespołów nearshore i później przejdź na własną spółkę – albo pozostań w pełnym outsourcingu." },
+      { bold: "Firm międzynarodowych stopniowo wchodzących do Polski –", text: "zaczynasz od zespołu nearshore, a później przechodzisz na własną spółkę albo zostajesz przy pełnym outsourcingu." },
     ],
   },
   tagline: {
-    heading: "Buduj w Polsce wydajne, efektywne kosztowo zespoły – szybko, bezpiecznie i bez operacyjnej złożoności – i skup się na realizacji oraz rozwoju.",
-    description: "Zyskaj dostęp do najlepszych europejskich specjalistów, obniż koszty ogólne i płynnie skaluj operacje dzięki naszemu kompleksowemu wsparciu.",
+    heading: "Zbudujemy w Polsce wydajny zespół w rozsądnych kosztach – szybko i bezpiecznie. Ty skupiasz się na pracy i rozwoju firmy.",
+    description: "Masz dostęp do najlepszych specjalistów w Europie, obniżasz koszty ogólne i bez przeszkód rozwijasz działalność, bo całą resztą zajmujemy się my.",
   },
   process: {
     heading: "Proces współpracy",
     steps: [
-      { number: "01.", heading: "Analiza potrzeb i strategia nearshoringu", description: "Zaczynamy od zrozumienia Twoich celów biznesowych, zakresu projektu, struktury zespołu, technologii, harmonogramu i priorytetów rekrutacyjnych. Otrzymujesz przejrzystą mapę drogową z rekomendowanymi stanowiskami, przewidywaną dostępnością, kosztami i modelami współpracy (EOR, kontraktowanie, rekrutacja na stałe, model hybrydowy)." },
-      { number: "02.", heading: "Projektowanie współpracy", description: "Pomerico przygotowuje plan pozyskania kandydatów dopasowany do Twoich stanowisk. Definiujemy: wymagane kompetencje i poziom doświadczenia, wskaźniki sukcesu dla każdej roli, oczekiwania behawioralne i kulturowe, stack technologiczny i potrzeby realizacyjne." },
-      { number: "03.", heading: "Wybór modelu zatrudnienia", description: "Wspólnie wybieramy strukturę dopasowaną do Twojej strategii:\n\nEOR – najszybsze zatrudnienie, bez potrzeby zakładania spółki;\nkontraktowanie / staff augmentation – maksymalna elastyczność;\nrekrutacja na stałe – długoterminowe budowanie zespołu;\nmodel hybrydowy – połączenie modeli dla optymalnego kosztu i stabilności. Wszystkie kwestie prawne, płacowe i compliance prowadzi Pomerico." },
-      { number: "04.", heading: "Onboarding i integracja operacyjna", description: "Koordynujemy wszystkie formalności. Twój zespół nearshore staje się w pełni operacyjny i zintegrowany z Twoimi procesami, narzędziami, rytuałami i stylem komunikacji." },
-      { number: "05.", heading: "Bieżące wsparcie HR, płacowe i realizacyjne", description: "Twój zespół skupia się na realizacji – my zajmujemy się całą resztą." },
-      { number: "06.", heading: "Skalowanie zespołu nearshore", description: "Wraz z rozwojem Twoich operacji Pomerico szybko rozbudowuje zespół nearshore – niezależnie od tego, czy potrzebujesz jednego dodatkowego specjalisty, całego zespołu, czy rozbudowy kilku działów. Skalowanie przebiega płynnie, zgodnie z przepisami i z pełnym wsparciem operacyjnym." },
+      { number: "01.", heading: "Analiza potrzeb i strategia nearshoringu", description: "Zaczynamy od poznania Twoich celów biznesowych, zakresu projektu, struktury zespołu, technologii, harmonogramu i priorytetów rekrutacyjnych. Dostajesz jasny plan: proponowane stanowiska, przewidywaną dostępność kandydatów, koszty i modele współpracy (EOR, kontraktowanie, rekrutacja na stałe, model hybrydowy)." },
+      { number: "02.", heading: "Projektowanie współpracy", description: "Przygotowujemy plan rekrutacji pod Twoje stanowiska. Ustalamy: wymagane kompetencje i poziom doświadczenia, mierniki sukcesu dla każdej roli, oczekiwania behawioralne i kulturowe, stack technologiczny i potrzeby projektu." },
+      { number: "03.", heading: "Wybór modelu zatrudnienia", description: "Wspólnie wybieramy strukturę dopasowaną do Twojej strategii:\n\nEOR – najszybsze zatrudnienie, bez potrzeby zakładania spółki;\nkontraktowanie / staff augmentation – maksymalna elastyczność;\nrekrutacja na stałe – długoterminowe budowanie zespołu;\nmodel hybrydowy – połączenie kilku modeli, które daje najlepszą relację kosztów i stabilności. Wszystkie kwestie prawne, płacowe i compliance prowadzi Pomerico." },
+      { number: "04.", heading: "Onboarding i integracja operacyjna", description: "Koordynujemy wszystkie formalności. Zespół nearshore zaczyna pracować na pełnych obrotach i wchodzi w Twoje procesy, narzędzia, zwyczaje zespołowe i sposób komunikacji." },
+      { number: "05.", heading: "Bieżące wsparcie HR, płacowe i realizacyjne", description: "Twój zespół skupia się na pracy, a my na całej reszcie." },
+      { number: "06.", heading: "Skalowanie zespołu nearshore", description: "Gdy Twoja działalność rośnie, szybko rozbudowujemy zespół nearshore – o jednego specjalistę, cały zespół albo kilka działów. Wszystko odbywa się sprawnie, zgodnie z przepisami i z pełnym wsparciem operacyjnym." },
     ],
   },
   details: {
     heading: "Jak to działa?",
     cards: [
       { icon: "/images/icon-recruitment-talent-search.png", heading: "Rekrutacja", description: "Znajdujemy specjalistów, do których nie dotrzesz samodzielnie – od inżynierów po analityków i ekspertów IT." },
-      { icon: "/images/icon-handshake-partnership-reliability.png", heading: "Zatrudnienie", description: "Zatrudniamy ich na zgodnych z prawem umowach, prowadzimy płace i zapewniamy pełne bezpieczeństwo prawne." },
+      { icon: "/images/icon-handshake-partnership-reliability.png", heading: "Zatrudnienie", description: "Zatrudniamy ich na umowach zgodnych z prawem, prowadzimy płace i dbamy o pełne bezpieczeństwo prawne." },
       { icon: "/images/icon-puzzle-team-integration.png", heading: "Onboarding", description: "Wprowadzamy nowych pracowników do zespołu i kultury Twojej firmy." },
       { icon: "/images/icon-strategy-market-entry.png", heading: "Operacje", description: "Zajmujemy się bieżącym HR, motywacją, organizacją biura i wyposażeniem." },
       { icon: "/images/icon-shield-compliance-protection.png", heading: "Wsparcie", description: "Masz stałą opiekę naszych ekspertów, którzy działają jak Twój wewnętrzny zespół." },
@@ -85,11 +85,11 @@ export const data: ServicePageData & {
   whatWeHandle: {
     superheading: "Zbuduj zespół nearshore. Resztą zajmiemy się my.",
     heading: "Czym się dla Ciebie zajmujemy?",
-    description: "Nie musisz myśleć o rekrutacji, podatkach ani formalnościach – wszystko robimy za Ciebie.\n\nWyobraź sobie wszystkie operacje w jednym miejscu – bez stresu związanego z zatrudnieniem, umowami, płacami czy compliance.\nZ Pomerico otrzymujesz kompleksową usługę end-to-end, która pozwala Ci w pełni skupić się na rozwoju biznesu.",
+    description: "Nie musisz myśleć o rekrutacji, podatkach ani formalnościach – wszystko robimy za Ciebie.\n\nWszystkie sprawy masz w jednym miejscu, bez stresu związanego z zatrudnieniem, umowami, płacami czy compliance.\nPomerico prowadzi cały proces od początku do końca, a Ty możesz w pełni skupić się na rozwoju firmy.",
     subsections: [
       {
-        heading: "Twój dedykowany lokalny partner",
-        description: "Otrzymujesz dedykowanego Project Managera, który rozumie Twój biznes, szybko reaguje i zarządza całym Twoim zespołem w Polsce.\nZapewniamy pełne wsparcie kadrowe, płacowe i prawne oraz bezpośredni kontakt, kiedy tylko go potrzebujesz.\n\nDzięki dogłębnej znajomości lokalnych realiów optymalizujemy Twoje procesy i model zatrudnienia, aby operacje przebiegały sprawniej i efektywniej.",
+        heading: "Twój partner na miejscu",
+        description: "Dostajesz własnego Project Managera, który rozumie Twój biznes, szybko reaguje i zarządza całym Twoim zespołem w Polsce.\nZajmujemy się sprawami kadrowymi, płacowymi i prawnymi, a kontakt z nami masz zawsze, kiedy go potrzebujesz.\n\nDobrze znamy polskie realia, więc usprawniamy Twoje procesy i model zatrudnienia, żeby wszystko działało sprawniej.",
       },
     ],
   },
@@ -98,15 +98,15 @@ export const data: ServicePageData & {
 export const faqItems: FAQItem[] = [
   {
     question: "Dlaczego Polska to najlepsza lokalizacja nearshoringowa w Europie?",
-    answer: "Polska oferuje duże zasoby wysoko wykwalifikowanych kadr, konkurencyjne koszty pracy oraz silne kompetencje w IT i finansach. Bliskość rynków nordyckich i unijnych (zaledwie godzina lotu z Gdańska do Kopenhagi) sprawia, że to idealny wybór dla firm szukających efektywności, dopasowania kulturowego i sprawnej współpracy."
+    answer: "Polska oferuje duże zasoby wysoko wykwalifikowanych kadr, konkurencyjne koszty pracy oraz silne kompetencje w IT i finansach. Bliskość rynków nordyckich i unijnych (zaledwie godzina lotu z Gdańska do Kopenhagi) sprawia, że Polska świetnie się sprawdza w firmach, które szukają efektywności, podobnej kultury pracy i sprawnej współpracy."
   },
   {
     question: "Jak Pomerico wspiera nearshoring w Polsce?",
-    answer: "Zapewniamy pełny pakiet: rekrutację, outsourcing IT, usługi kadrowo-płacowe, compliance i organizację biura. Dzięki usługom Employer of Record i BPO w Polsce Twój zespół jest legalnie zatrudniony, w pełni zgodny z przepisami i gotowy do pracy od pierwszego dnia."
+    answer: "Oferujemy pełny pakiet: rekrutację, outsourcing IT, usługi kadrowo-płacowe, compliance i organizację biura. W ramach usług Employer of Record i BPO w Polsce Twój zespół jest zatrudniony legalnie, zgodnie z przepisami i gotowy do pracy od pierwszego dnia."
   },
   {
     question: "Jakich korzyści biznesowych mogę się spodziewać z nearshoringu z Pomerico?",
-    answer: "<ul><li>Szybsze wprowadzanie produktów na rynek</li><li>Do 30–40% oszczędności w porównaniu z Europą Zachodnią</li><li>Dedykowane zespoły o niskiej rotacji (0–7%)</li><li>Pełna zgodność z przepisami UE i lokalnymi</li></ul>"
+    answer: "<ul><li>Szybsze wprowadzanie produktów na rynek</li><li>Do 30–40% oszczędności w porównaniu z Europą Zachodnią</li><li>Zespoły pracujące tylko dla Ciebie, z niską rotacją (0–7%)</li><li>Pełna zgodność z przepisami UE i lokalnymi</li></ul>"
   },
   {
     question: "Czy muszę założyć spółkę, aby rozpocząć nearshoring w Polsce?",
@@ -126,6 +126,6 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Jak rozpocząć nearshoring z Pomerico?",
-    answer: "Wystarczy, że przekażesz nam swoje potrzeby kadrowe. Przygotujemy dopasowany plan nearshoringu: stanowiska, koszty, harmonogram i najlepszy model współpracy."
+    answer: "Wystarczy, że przekażesz nam swoje potrzeby kadrowe. Przygotujemy plan nearshoringu dla Twojej firmy: stanowiska, koszty, harmonogram i najlepszy model współpracy."
   },
 ];
