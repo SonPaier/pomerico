@@ -4,7 +4,6 @@ import { aiTransformationCard } from "./services/ai-transformation";
 // ── Karty usług („W czym się specjalizujemy?”) ──────────
 
 export const homepageServiceCards: ServiceCard[] = [
-  aiTransformationCard,
   {
     icon: "/images/icon-person-growth-performance.png",
     heading: "Outsourcing finansów i kontraktowanie",
@@ -17,6 +16,7 @@ export const homepageServiceCards: ServiceCard[] = [
     description: "Elastyczne skalowanie zespołu, szybki dostęp do specjalistów, bez długoterminowych zobowiązań.",
     href: "/uslugi/wynajem-specjalistow/",
   },
+  aiTransformationCard,
   {
     icon: "/images/icon-id-card-employer-of-record.png",
     heading: "Employer of Record (EOR)",
