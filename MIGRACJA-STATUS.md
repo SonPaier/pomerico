@@ -43,3 +43,10 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 - Do decyzji Moniki: (1) H1 strony głównej: obecny z planu albo a) „BPO i outsourcing w Gdańsku – finanse, HR i rekrutacja” (rekomendacja), b) „Outsourcing BPO z Gdańska: przejmujemy finanse, HR i rekrutację”, c) „Finanse, HR i rekrutacja w outsourcingu – BPO z Gdańska”; (2) nazwa usługi „Outsourcing finansów i kontraktowanie” → „Outsourcing finansów i księgowości”?; (3) PEO – sprzeczność, kto jest pracodawcą (pytanie do Sebastiana); (4) „Jak skuteczniej rekrutować” (tłumaczenie wpisu Sebastiana) – zostawić poprawki czy cofnąć; (5) drobne: „Gwarantujemy zero kar” w FAQ finansów, SSI Schaefer/Schäfer, dwa tłumaczenia opinii Datumo; (6) FAQ pod „Jawnością wynagrodzeń” – usunąć czy do Olgi.
 - Po decyzjach: nowe zrzuty i aktualizacja podglądu dla Sebastiana (artifact 8DW9ks2zCC4YCuL9SBfFQe + PDF) – obecny podgląd pokazuje teksty sprzed poprawek.
 - Wypchnąć na GitHub: 820aed9 (status GTM) i 986c20a (teksty) – czekają na zgodę.
+
+## 17.12
+
+- Zrobione (commit 03f8927, lokalnie): H1 strony głównej = tłumaczenie 1:1 z .com („Partner BPO w Polsce”); usługa przemianowana na „Outsourcing finansów i księgowości” w całym serwisie.
+- PEO: ta sama sprzeczność („kto jest pracodawcą”) jest na .com – pytanie do Sebastiana, poprawka na obu stronach naraz.
+- „Jak skuteczniej rekrutować”: brak polskiego oryginału (dysk, Drive, stara strona) – zostaje nasze tłumaczenie, chyba że Sebastian ma polski tekst.
+- Otwarte przed przekazaniem Tomkowi: decyzje 5 i 6, akceptacja podglądu przez Sebastiana, zgoda na wypchnięcie commitów na GitHub.
