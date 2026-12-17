@@ -2,11 +2,11 @@ import type { ServicePageData, FAQItem } from "@pomerico/content";
 
 export const data: ServicePageData = {
   slug: "finance-outsourcing-contracting",
-  title: "Outsourcing finansów i kontraktowanie",
+  title: "Outsourcing finansów i księgowości",
   metaDescription:
     "Outsourcing finansów w Polsce: zespoły AP/AR, controlling i IFRS, specjaliści finansowi interim i konsultanci finansowi dla firm międzynarodowych.",
   hero: {
-    heading: "Outsourcing finansów i kontraktowanie w Polsce",
+    heading: "Outsourcing finansów i księgowości w Polsce",
     description:
       "<p><b>Niższe koszty, dokładniejsze rozliczenia i więcej czasu na rozwój firmy.</b></p><p>Pomerico Group prowadzi outsourcing finansów w Polsce i deleguje specjalistów oraz konsultantów finansowych do firm międzynarodowych i centrów usług wspólnych (SSC). Wspieramy obszary AP (accounts payable – rozrachunki z dostawcami), AR, RTR, controlling i raportowanie według MSSF (IFRS), w tym projekty SAP FI/CO, migracje do S/4HANA i transfery procesów do SSC. Pomagamy też automatyzować procesy finansowe, także z użyciem AI.</p><p>Nasi konsultanci finansowi pracowali m.in. dla rynków nordyckich (Dania, Szwecja, Norwegia) i niemieckiego, także przy transakcjach transgranicznych i fakturach międzynarodowych.</p>",
     iconList: [
@@ -100,7 +100,7 @@ export const data: ServicePageData = {
     ],
   },
   targetAudience: {
-    heading: "Dla kogo jest outsourcing finansów i kontraktowanie?",
+    heading: "Dla kogo jest outsourcing finansów i księgowości?",
     description: "Dla firm, które potrzebują dokładnych i przewidywalnych finansów oraz szybkiego wsparcia ekspertów, ale nie chcą zatrudniać na etat. To dobre rozwiązanie, jeśli chcesz wzmocnić lub powiększyć zespół finansowy bez wysokich kosztów, ryzyka i komplikacji.",
     items: [
       { bold: "Firmy bez własnego działu finansowego –", text: "startupy, scale-upy i firmy międzynarodowe wchodzące do Polski lub UE, które od razu potrzebują księgowości, controllingu, koordynacji płac lub raportowania – bez budowania wewnętrznego zespołu." },

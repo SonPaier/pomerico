@@ -6,7 +6,7 @@ import { aiTransformationCard } from "./services/ai-transformation";
 export const homepageServiceCards: ServiceCard[] = [
   {
     icon: "/images/icon-person-growth-performance.png",
-    heading: "Outsourcing finansów i kontraktowanie",
+    heading: "Outsourcing finansów i księgowości",
     description: "Sprawniej działające finanse, szybsze efekty, zgodność z przepisami i rzetelne raportowanie.",
     href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
   },

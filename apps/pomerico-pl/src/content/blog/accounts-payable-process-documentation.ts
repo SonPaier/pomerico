@@ -90,5 +90,5 @@ export const accountsPayableProcessDocumentation = {
     ],
   },
   contentAfterFaq: `<h2>Potrzebujesz wsparcia dla zespołu AP w Polsce?</h2>
-<p>W Pomerico Group zapewniamy międzynarodowym firmom <a href="/uslugi/outsourcing-finansow-i-ksiegowosci/">outsourcing i kontraktowanie w finansach w Polsce</a> – w tym specjalistami Accounts Payable, którzy mogą wesprzeć Twój zespół w okresach przejściowych lub podczas dłuższych nieobecności. Przeczytaj więcej o <a href="/blog/accounts-payable-pod-presja/">odporności operacyjnej w AP</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a>.</p>`,
+<p>W Pomerico Group zapewniamy międzynarodowym firmom <a href="/uslugi/outsourcing-finansow-i-ksiegowosci/">outsourcing finansów i księgowości w Polsce</a> – w tym specjalistów Accounts Payable, którzy mogą wesprzeć Twój zespół w okresach przejściowych lub podczas dłuższych nieobecności. Przeczytaj więcej o <a href="/blog/accounts-payable-pod-presja/">odporności operacyjnej w AP</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a>.</p>`,
 };

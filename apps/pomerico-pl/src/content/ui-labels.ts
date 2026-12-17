@@ -251,7 +251,7 @@ const plServiceComparisonColumns: ServiceComparisonColumn[] = [
   { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR plus koordynator na miejscu, który zarządza zespołem", href: "/uslugi/eor-on-site/", group: "employment" },
   { badge: "Zatrudnienie", name: "PEO", desc: "Professional Employer Organization – współzatrudnienie", href: "/uslugi/peo/", group: "employment" },
   { badge: "Outsourcing", name: "BPO", desc: "Outsourcing procesów biznesowych – pełna odpowiedzialność za proces", href: "/uslugi/bpo/", group: "outsourcing" },
-  { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i kontraktowanie – doświadczeni specjaliści finansowi", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/", group: "outsourcing" },
+  { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i księgowość – doświadczeni specjaliści finansowi", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/", group: "outsourcing" },
   { badge: "Outsourcing", name: "Outsourcing HR", desc: "Outsourcing i doradztwo HR – strategiczne wsparcie HR", href: "/oferta/hr-outsourcing/", group: "outsourcing" },
   { badge: "Kadry", name: "Body leasing", desc: "Staff augmentation – specjaliści wtedy, gdy ich potrzebujesz", href: "/uslugi/wynajem-specjalistow/", group: "staffing" },
   { badge: "Kadry", name: "RPO / rekrutacja", desc: "Outsourcing procesów rekrutacyjnych – rekrutacja end-to-end", href: "/oferta/agencja-rekrutacyjna/", group: "staffing" },

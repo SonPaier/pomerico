@@ -14,7 +14,7 @@ export const mainNav: NavItem[] = [
     children: [
       { label: "Transformacja AI", href: "/uslugi/transformacja-ai/" },
       { label: "BPO – outsourcing procesów biznesowych", href: "/uslugi/bpo/" },
-      { label: "Outsourcing finansów i kontraktowanie", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/" },
+      { label: "Outsourcing finansów i księgowości", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/" },
       { label: "Nearshoring w Polsce", href: "/uslugi/nearshoring/" },
       { label: "Wejście na rynek polski", href: "/uslugi/wejscie-na-rynek-polski/" },
       { label: "Doradztwo biznesowe / podatki i prawo", href: "/oferta/consulting-biznesowy/" },
@@ -66,7 +66,7 @@ export const footerServiceLinks: NavLink[] = [
   { label: "Outsourcing i doradztwo HR", href: "/oferta/hr-outsourcing/" },
   { label: "Body leasing / staff augmentation", href: "/uslugi/wynajem-specjalistow/" },
   { label: "PEO – Professional Employer Organization", href: "/uslugi/peo/" },
-  { label: "Outsourcing finansów i kontraktowanie", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/" },
+  { label: "Outsourcing finansów i księgowości", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/" },
   { label: "BPO – outsourcing procesów biznesowych", href: "/uslugi/bpo/" },
 ];
 

@@ -21,9 +21,9 @@ import {
 import { homepageCaseStudyCards } from "@/content/case-studies";
 import { plImageCarouselAriaLabels, plTestimonialCarouselProps } from "@/content/ui-labels";
 
-// Title, description, H1 and the H2 sections below come from the migration plan (task #11136):
-// the six phrases ranking today (BPO / outsourcing / agencja HR / agencja rekrutacyjna / RPO + Gdańsk)
-// must stay in the title, description and H2s of the homepage.
+// Title, description and the H2 sections below come from the migration plan (task #11136); the H1 is a 1:1 translation
+// of the pomerico.com H1 (Monika, 2026-12-17). The six phrases ranking today (BPO / outsourcing / agencja HR /
+// agencja rekrutacyjna / RPO + Gdańsk) must stay in the title, description and H2s of the homepage.
 const TITLE = "BPO, outsourcing i agencja rekrutacyjna Gdańsk | Pomerico";
 const DESCRIPTION =
   "Pomerico z Gdańska: BPO, outsourcing finansów i HR, agencja HR i rekrutacyjna, RPO. Zespoły finansowe, specjaliści i automatyzacja procesów.";
@@ -100,7 +100,7 @@ export default function Home() {
               BPO i outsourcing od 2015 roku
             </p>
             <h1 className="font-heading text-4xl font-bold leading-tight text-white lg:text-6xl">
-              Partner BPO i outsourcingu z Gdańska: finanse, HR i rekrutacja
+              Partner BPO w Polsce
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-white/80">
               Z Gdańska prowadzimy outsourcing finansów i procesów biznesowych
