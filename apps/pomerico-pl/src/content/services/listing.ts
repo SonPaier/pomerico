@@ -16,9 +16,9 @@ export const servicesListingHero = {
 };
 
 export const allServiceCards: ServiceCard[] = [
+  aiTransformationCard,
   { icon: "/images/icon-target-bpo-outsourcing.png", heading: "BPO – outsourcing procesów biznesowych", description: "Przejmujemy kompletne procesy biznesowe, dzięki czemu możesz skupić się na kluczowej strategii. Od operacji back office po obsługę klienta – nasze zespoły zapewniają mierzalny wzrost efektywności.", href: "/uslugi/bpo/" },
   { icon: "/images/icon-shield-trusted-by-candidates.png", heading: "PEO – Professional Employer Organization", description: "Dziel się obowiązkami pracodawcy, zachowując pełną kontrolę operacyjną. Zajmujemy się płacami, benefitami i zgodnością z przepisami, a Ty możesz skupić się na zarządzaniu zespołem.", href: "/uslugi/peo/" },
-  aiTransformationCard,
   { icon: "/images/icon-effectiveness-employee-growth.png", heading: "Outsourcing finansów i księgowości", description: "Zoptymalizowane operacje finansowe, niezawodna zgodność z przepisami i rzetelne raportowanie. Zapewniamy wykwalifikowanych specjalistów finansowych, którzy włączają się w Twoje procesy i szybciej dostarczają wyniki.", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/" },
   { icon: "/images/icon-gears-recruitment-process.png", heading: "Body leasing / staff augmentation", description: "Elastycznie powiększaj zespół o sprawdzonych specjalistów, bez długoterminowych zobowiązań. Zyskaj szybki dostęp do ekspertów, którzy płynnie włączają się w Twoją obecną strukturę.", href: "/uslugi/wynajem-specjalistow/" },
   { icon: "/images/icon-hr-team-search.png", heading: "Outsourcing i doradztwo HR", description: "Strategiczne wsparcie HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji. Projektujemy i wdrażamy rozwiązania HR dopasowane do etapu rozwoju Twojej firmy.", href: "/oferta/hr-outsourcing/" },
