@@ -83,6 +83,102 @@ export default function RootLayout({
       <body className="font-body text-dark">
         {IS_PRODUCTION && <Analytics gtmId={GTM_ID} />}
         {IS_PRODUCTION && <GtmNoScript gtmId={GTM_ID} />}
+        {/* Organization + WebSite – the same graph as on pomerico.com (app/layout.tsx), in the .pl version */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Organization",
+                  "@id": "https://pomerico.pl/#organization",
+                  name: "Pomerico Group",
+                  legalName: "Pomerico Group Sp. z o.o.",
+                  url: "https://pomerico.pl",
+                  logo: {
+                    "@type": "ImageObject",
+                    url: "https://pomerico.pl/images/pomerico-group-logo-brand-colors.png",
+                  },
+                  description:
+                    "Pomerico Group to partner BPO i outsourcingu finansów z siedzibą w Gdańsku. Od 2015 roku dostarczamy zespoły finansowe, rekrutację, EOR i outsourcing HR dla międzynarodowych firm działających w Polsce.",
+                  foundingDate: "2015",
+                  foundingLocation: { "@type": "Place", name: "Gdańsk, Polska" },
+                  founder: {
+                    "@type": "Person",
+                    name: "Sebastian Kunc",
+                    jobTitle: "General Manager",
+                    url: "https://www.linkedin.com/in/sebastian-kunc/",
+                  },
+                  numberOfEmployees: { "@type": "QuantitativeValue", minValue: 11, maxValue: 50 },
+                  slogan: "Budujemy skuteczne zespoły",
+                  knowsAbout: [
+                    "outsourcing procesów biznesowych (BPO)",
+                    "outsourcing finansów i księgowości",
+                    "rekrutacja w finansach",
+                    "accounts payable i accounts receivable (AP/AR)",
+                    "controlling",
+                    "outsourcing rekrutacji (RPO)",
+                    "obsługa płac",
+                    "Employer of Record (EOR)",
+                    "body leasing / staff augmentation",
+                    "outsourcing HR",
+                    "nearshoring",
+                    "wejście na rynek polski",
+                    "transformacja AI",
+                    "mapowanie procesów biznesowych",
+                    "ocena gotowości na AI",
+                    "zgodność z AI Act",
+                    "centra usług wspólnych (SSC)",
+                    "BPO",
+                  ],
+                  // Same list as ServiceJsonLd (lib/service-json-ld.tsx) – keep both in sync.
+                  areaServed: [
+                    { "@type": "Country", name: "Poland" },
+                    { "@type": "Country", name: "Denmark" },
+                    { "@type": "Country", name: "United States" },
+                    { "@type": "Country", name: "Australia" },
+                    { "@type": "Continent", name: "Europe" },
+                  ],
+                  address: {
+                    "@type": "PostalAddress",
+                    streetAddress: "Szafarnia 11/F8",
+                    addressLocality: "Gdańsk",
+                    addressRegion: "województwo pomorskie",
+                    postalCode: "80-755",
+                    addressCountry: "PL",
+                  },
+                  contactPoint: [
+                    {
+                      "@type": "ContactPoint",
+                      telephone: phones.pl.schema,
+                      email: "biuro@pomerico.pl",
+                      contactType: "sales",
+                      availableLanguage: ["Polish", "English", "Danish"],
+                    },
+                  ],
+                  sameAs: [
+                    "https://www.linkedin.com/company/pomerico/",
+                    "https://www.facebook.com/pomericogroup/",
+                    "https://clutch.co/profile/pomerico-group",
+                    "https://www.outsourceaccelerator.com/company/pomerico-group-2/",
+                    "https://www.refetrust.com/agency/pomerico-group",
+                    "https://www.wikidata.org/wiki/Q138844186",
+                    "https://pomerico.com",
+                  ],
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://pomerico.pl/#website",
+                  url: "https://pomerico.pl",
+                  name: "Pomerico Group",
+                  publisher: { "@id": "https://pomerico.pl/#organization" },
+                  inLanguage: "pl-PL",
+                },
+              ],
+            }),
+          }}
+        />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:rounded focus:bg-primary-blue focus:px-4 focus:py-2 focus:text-white"

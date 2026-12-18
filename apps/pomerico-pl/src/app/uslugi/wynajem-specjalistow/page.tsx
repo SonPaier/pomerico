@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
+import { relatedServices } from "@/content/services/related";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import { ServicePageTemplate } from "@pomerico/ui";
@@ -27,14 +29,18 @@ export const metadata: Metadata = withOgImage({
 
 export default function Page() {
   return (
-    <ServicePageTemplate
-      data={data}
-      allCaseStudyCards={allCaseStudyCards}
-      clutchBadge={clutchBadge}
-      submitAction={submitContactForm}
-      faqItems={faqItems}
-      labels={plServicePageLabels}
-      siteUrl={plSiteUrl}
-    />
+    <>
+      <ServiceJsonLd name="Body leasing / staff augmentation w Polsce" serviceType="Staff augmentation" path="/uslugi/wynajem-specjalistow" description={data.metaDescription} />
+      <ServicePageTemplate
+        relatedServices={relatedServices("body-leasing-staff-augmentation")}
+        data={data}
+        allCaseStudyCards={allCaseStudyCards}
+        clutchBadge={clutchBadge}
+        submitAction={submitContactForm}
+        faqItems={faqItems}
+        labels={plServicePageLabels}
+        siteUrl={plSiteUrl}
+      />
+    </>
   );
 }

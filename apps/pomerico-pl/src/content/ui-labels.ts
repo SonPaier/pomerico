@@ -39,6 +39,7 @@ export const plSiteUrl = "https://pomerico.pl";
 // ── Drobne, pojedyncze teksty ────────────────────────────
 
 export const plBreadcrumbHome = "Strona główna";
+export const plRelatedServicesHeading = "Powiązane usługi";
 export const plBreadcrumbAria: NonNullable<BreadcrumbsProps["ariaLabel"]> = "Ścieżka nawigacji";
 export const plHeroTrustImageAlt = "Stabilność zespołu, działamy od 2015 roku, zaufany partner biznesowy";
 export const plTrustBadgesAlt = "Zaufany partner od 2015 roku – stabilność, partner biznesowy";
@@ -179,6 +180,7 @@ export const plServicePageLabels: ServicePageTemplateLabels = {
   breadcrumbServices: "Usługi",
   targetAudiencePreheading: "POMERICO GROUP",
   clutchBadgeAlt: "Zweryfikowany partner Clutch – Top HR Outsourcing Company, Polska 2023",
+  relatedServicesHeading: plRelatedServicesHeading,
 };
 
 export const plIndustryPageLabels: IndustryPageTemplateLabels = {

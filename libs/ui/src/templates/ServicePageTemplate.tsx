@@ -13,7 +13,8 @@ import { TaglineSection } from "../TaglineSection";
 import { Breadcrumbs } from "../Breadcrumbs";
 import { Accordion } from "../Accordion";
 import { FaqJsonLd } from "../FaqJsonLd";
-import type { CaseStudyCard } from "@pomerico/content";
+import type { CaseStudyCard, ServiceCard } from "@pomerico/content";
+import { RelatedServices } from "../RelatedServices";
 import { PAGE_TEMPLATE_COMMON_LABELS_EN, type PageTemplateCommonLabels } from "./labels";
 
 export interface ServicePageTemplateLabels extends PageTemplateCommonLabels {
@@ -23,6 +24,8 @@ export interface ServicePageTemplateLabels extends PageTemplateCommonLabels {
   /** Small red label above the target-audience heading */
   targetAudiencePreheading: string;
   clutchBadgeAlt: string;
+  /** Heading of the "Related services" block */
+  relatedServicesHeading: string;
 }
 
 export const SERVICE_PAGE_TEMPLATE_LABELS_EN: ServicePageTemplateLabels = {
@@ -31,6 +34,7 @@ export const SERVICE_PAGE_TEMPLATE_LABELS_EN: ServicePageTemplateLabels = {
   servicesHref: "/services",
   targetAudiencePreheading: "POMERICO GROUP",
   clutchBadgeAlt: "Clutch verified partner – Top HR Outsourcing Company, Poland 2023",
+  relatedServicesHeading: "Related Services",
 };
 
 function TargetAudienceSection({
@@ -92,9 +96,11 @@ interface ServicePageTemplateProps {
   labels?: Partial<ServicePageTemplateLabels>;
   /** Absolute origin for JSON-LD (default https://pomerico.com) */
   siteUrl?: string;
+  /** Cards for the "Related services" block above the bottom CTA */
+  relatedServices?: ServiceCard[];
 }
 
-export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, submitAction, faqItems, labels, siteUrl }: ServicePageTemplateProps) {
+export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, submitAction, faqItems, labels, siteUrl, relatedServices }: ServicePageTemplateProps) {
   const l = { ...SERVICE_PAGE_TEMPLATE_LABELS_EN, ...labels };
   const slugs = data.caseStudySlugs;
 
@@ -260,6 +266,11 @@ export function ServicePageTemplate({ data, allCaseStudyCards, clutchBadge, subm
             <Accordion items={faqItems} defaultOpen={0} />
           </div>
         </section>
+      )}
+
+      {/* Related services (internal links) */}
+      {relatedServices && relatedServices.length > 0 && (
+        <RelatedServices cards={relatedServices} heading={l.relatedServicesHeading} linkLabel={l.cardLinkLabel} />
       )}
 
       {/* Bottom CTA */}

@@ -1,4 +1,8 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
+import { relatedServices } from "@/content/services/related";
+import { RelatedServices } from "@pomerico/ui";
+import { plRelatedServicesHeading, plCardLinkLabel } from "@/content/ui-labels";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import Image from "next/image";
@@ -57,6 +61,7 @@ export default function Page() {
 
   return (
     <>
+      <ServiceJsonLd name="Wejście na rynek polski" serviceType="Doradztwo przy wejściu na rynek polski" path="/uslugi/wejscie-na-rynek-polski" description={data.metaDescription} />
       {/* Hero */}
       <HeroSection data={data.hero} trustImageAlt={plHeroTrustImageAlt} />
 
@@ -211,6 +216,8 @@ export default function Page() {
       </section>
 
       {/* Bottom CTA */}
+      <RelatedServices cards={relatedServices("market-entry-in-poland")} heading={plRelatedServicesHeading} linkLabel={plCardLinkLabel} />
+
       <CTASection submitAction={submitContactForm} labels={plCtaSectionLabels} />
     </>
   );

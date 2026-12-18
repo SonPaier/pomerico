@@ -1,4 +1,8 @@
 import type { Metadata } from "next";
+import { ServiceJsonLd } from "@/lib/service-json-ld";
+import { relatedServices } from "@/content/services/related";
+import { RelatedServices } from "@pomerico/ui";
+import { plRelatedServicesHeading } from "@/content/ui-labels";
 import { plAlternates } from "@/lib/routes";
 import { withOgImage } from "@/lib/og-image";
 import Image from "next/image";
@@ -50,6 +54,7 @@ export default function Page() {
 
   return (
     <>
+      <ServiceJsonLd name="Outsourcing i doradztwo HR w Polsce" serviceType="Outsourcing HR" path="/oferta/hr-outsourcing" description={data.metaDescription} />
       {/* Hero */}
       <HeroSection data={data.hero} trustImageAlt={plHeroTrustImageAlt} />
 
@@ -198,6 +203,8 @@ export default function Page() {
       </section>
 
       {/* CTA */}
+      <RelatedServices cards={relatedServices("hr-outsourcing-consulting")} heading={plRelatedServicesHeading} linkLabel={plCardLinkLabel} />
+
       <CTASection submitAction={submitContactForm} labels={plCtaSectionLabels} />
     </>
   );
