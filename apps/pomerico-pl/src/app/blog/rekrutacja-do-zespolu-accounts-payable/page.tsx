@@ -9,7 +9,7 @@ import { BlogPostTemplate } from "@pomerico/ui";
 const SLUG = "rekrutacja-do-zespolu-accounts-payable";
 const TITLE = "Rekrutacja do zespołu Accounts Payable | Pomerico";
 const DESCRIPTION =
-  "Czego Accounts Payable Manager naprawdę szuka w kandydatach do zespołu AP: dokładności, spokoju przy zamknięciu miesiąca, ciekawości liczb i uczciwości.";
+  "Czego naprawdę szuka Accounts Payable Manager, rekrutując do zespołu Accounts Payable – dokładności, spokoju pod presją zamknięcia miesiąca, ciekawości liczb i uczciwości.";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },

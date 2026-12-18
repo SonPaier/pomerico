@@ -6,15 +6,15 @@ export const data: CaseStudyPageData = {
   slug: "60-zatrudnien-1600-aplikacji",
   title: "60 zatrudnionych, 1600 aplikacji, 40 000 osób w zasięgu",
   metaDescription:
-    "Jak Pomerico zrekrutowało ponad 60 osób na nową linię przetwórstwa ryb Babord VAP: współpraca z lokalną społecznością, działania w terenie i sourcing.",
+    "Jak Pomerico zrekrutowało ponad 60 pracowników na nową linię produkcyjną przetwórstwa ryb Babord VAP dzięki zaangażowaniu lokalnej społeczności, obecności w terenie i kreatywnemu sourcingowi.",
   industry: "Przetwórstwo spożywcze / produkcja",
   client: "Babord VAP",
   image: "/images/babord-case-study-logo.png",
 
   tagline: {
     heading:
-      "Szybko budujemy wydajne zespoły produkcyjne, bez zbędnych formalności i z przewidywalnymi kosztami",
-    description: "Gwarantujemy mierzalne i rzetelne rezultaty.",
+      "Buduj wydajne zespoły produkcyjne w rekordowym tempie, bez kłopotów i z przewidywalnymi kosztami",
+    description: "Gwarantowana mierzalna efektywność i niezawodne wyniki.",
   },
 
   testimonial: {
@@ -26,7 +26,7 @@ export const data: CaseStudyPageData = {
     companyLogo: "/images/babord-logo-trimmed.webp",
   },
 
-  goal: `<p>Babord VAP, firma zajmująca się przetwórstwem ryb, powierzyła nam dużą rekrutację <b>60 pracowników</b> do nowej linii produkcyjnej.<br />(W ramach długoletniej współpracy z tym klientem zrekrutowaliśmy dotąd ponad <b>100 pracowników</b> – na stanowiska produkcyjne, administracyjne, HR i kierownicze).</p>
+  goal: `<p>Babord VAP, firma zajmująca się przetwórstwem ryb, powierzyła nam przeprowadzenie szeroko zakrojonej rekrutacji <b>60 pracowników</b> na potrzeby uruchomienia nowej linii produkcyjnej.<br />(W ramach długoletniej współpracy z tym klientem zrekrutowaliśmy dotąd ponad <b>100 pracowników</b> – nie tylko na stanowiska produkcyjne, ale też administracyjne, HR i kierownicze).</p>
 <p>Zakres stanowisk obejmował:</p>
 <ul>
 <li>pracowników produkcji,</li>
@@ -35,22 +35,22 @@ export const data: CaseStudyPageData = {
 <li>kierownika produkcji,</li>
 <li>kierownika technicznego.</li>
 </ul>
-<p>Mieliśmy szybko zbudować zespół, z którym nowa linia ruszy zgodnie z harmonogramem.</p>`,
+<p>Naszym zadaniem było szybkie i skuteczne zbudowanie zespołu, który pozwoliłby uruchomić nową linię na czas.</p>`,
 
   challenges: `<ul>
 <li><b>Niskie zainteresowanie branżą przetwórstwa rybnego</b> (chłód, wilgoć, specyficzny zapach).</li>
 <li><b>Silna konkurencja</b> ze strony innych zakładów produkcyjnych w regionie.</li>
 <li><b>Odległa lokalizacja</b> – zakład znajdował się z dala od dużych ośrodków miejskich, w okolicach Darłowa.</li>
-<li><b>Presja czasu</b> – rekrutacja musiała nadążać za napiętym harmonogramem wdrożenia.</li>
+<li><b>Presja czasu</b> – rekrutacja musiała przebiegać zgodnie z napiętym harmonogramem wdrożenia.</li>
 </ul>
 <p><b>Niska aktywność zawodowa</b> lokalnych społeczności – wiele osób pozostawało bez pracy od dłuższego czasu.</p>`,
 
   approach: `<p>Od początku wiedzieliśmy, że projekt wymaga <b>niestandardowych działań i obecności w terenie</b>:</p>
 <ul>
-<li>Spędziliśmy kilka dni w zakładzie, analizując istniejące i planowane linie produkcyjne oraz warunki pracy. Dzięki temu mogliśmy rozmawiać z kandydatami <b>konkretnie i szczerze</b>.</li>
+<li>Spędziliśmy kilka dni w zakładzie, analizując istniejące i planowane linie produkcyjne oraz warunki pracy. Dzięki temu mogliśmy prowadzić z kandydatami <b>autentyczną komunikację</b>.</li>
 <li>Rozmawialiśmy bezpośrednio z mieszkańcami, wsłuchując się w ich obawy i wątpliwości – to pomogło przełamać bariery i pokazać <b>realne korzyści z zatrudnienia</b>.</li>
 </ul>
-<p>Byliśmy <b>partnerem na miejscu</b>: nie pośrednikiem, tylko realnym wsparciem dla kandydatów i lokalnej społeczności.</p>
+<p>Staliśmy się <b>partnerem na miejscu</b> – nie tylko pośrednikiem, ale realnym wsparciem dla kandydatów i lokalnej społeczności.</p>
 <p><b>Współpraca z lokalną społecznością:</b></p>
 <ul>
 <li>Nawiązaliśmy kontakt z burmistrzami, wójtami i sołtysami, aby organizować spotkania z mieszkańcami i zachęcać ich do aktywności zawodowej.</li>
@@ -63,21 +63,21 @@ export const data: CaseStudyPageData = {
 <li>Przeprowadziliśmy kampanie direct mail – tysiące ulotek trafiły do gospodarstw domowych z ograniczonym dostępem do internetu.</li>
 <li>Spotykaliśmy się z dyrektorami szkół technicznych i doradcami zawodowymi oraz uczestniczyliśmy w targach pracy.</li>
 <li>Dzwoniliśmy bezpośrednio do kandydatów pracujących w firmach konkurencyjnych.</li>
-<li>Uruchomiliśmy targetowaną kampanię rekrutacyjną online, w tym filmy employer brandingowe prezentujące zakład, warunki pracy i benefity.</li>
+<li>Prowadziliśmy kampanię rekrutacyjną online precyzyjnie dopasowaną do grupy docelowej, w tym filmy employer brandingowe prezentujące zakład, warunki pracy i benefity pracownicze.</li>
 </ul>
 <p><b>Wsparcie operacyjne klienta:</b></p>
 <ul>
 <li>Przeanalizowaliśmy miejsca zamieszkania kandydatów i zaprojektowaliśmy nową linię autobusową, dzięki której ponad 20 pracowników mogło dojeżdżać do pracy.</li>
-<li>Wspieraliśmy klienta w planowaniu i koordynacji zatrudnień oraz logistyki pracowniczej.</li>
+<li>Wspieraliśmy klienta w planowaniu i koordynacji zatrudniania pracowników oraz logistyki.</li>
 </ul>`,
 
   results: `<ul>
-<li>Rekrutację zamknęliśmy w terminie, a nowa linia produkcyjna ruszyła zgodnie z planem.</li>
+<li>Rekrutacja zakończyła się sukcesem w terminie, co pozwoliło uruchomić nową linię produkcyjną zgodnie z harmonogramem.</li>
 <li>Klient zatrudnił kompletny zespół – zarówno pracowników produkcji, jak i kluczową kadrę techniczną.</li>
-<li>Mocny efekt employer brandingowy: zakład stał się w regionie znany jako atrakcyjne miejsce pracy.</li>
+<li>Silny efekt employer brandingowy – zakład zyskał rozpoznawalność w regionie jako atrakcyjne miejsce pracy.</li>
 </ul>
 <p><strong>Najważniejsze wnioski:</strong></p>
-<p>Projekt <b>wykraczał poza zwykłą rekrutację</b>: łączył działania operacyjne, strategiczne i lokalne i wymagał pełnego zaangażowania w regionie.</p>
-<p>Dzięki obecności na miejscu, zrozumieniu realiów kandydatów i aktywnej współpracy z samorządami oraz lokalną społecznością obsadziliśmy potrzebne stanowiska, a przy okazji <b>pomogliśmy wielu osobom wrócić na rynek pracy</b>.</p>
-<p>To case study pokazuje, że skuteczna rekrutacja to coś więcej niż selekcja kandydatów. Chodzi o <b>rozwiązania, w których potrzeby firmy spotykają się z szansami dla ludzi</b>.</p>`,
+<p>Projekt <b>wykraczał poza standardowe ramy rekrutacji</b> – łączył działania operacyjne, strategiczne i lokalne, wymagając pełnego zaangażowania w regionie.</p>
+<p>Dzięki obecności na miejscu, zrozumieniu realiów kandydatów i aktywnej współpracy z samorządami oraz lokalną społecznością nie tylko zaspokoiliśmy potrzeby kadrowe, ale też <b>pomogliśmy wielu osobom wrócić na rynek pracy</b>.</p>
+<p>To case study dowodzi, że skuteczna rekrutacja to nie tylko selekcja kandydatów – to tworzenie <b>rozwiązań, które łączą potrzeby biznesu z szansami dla ludzi</b>.</p>`,
 };

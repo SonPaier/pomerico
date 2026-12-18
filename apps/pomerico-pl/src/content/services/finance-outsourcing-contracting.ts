@@ -4,58 +4,58 @@ export const data: ServicePageData = {
   slug: "finance-outsourcing-contracting",
   title: "Outsourcing finansów i księgowości",
   metaDescription:
-    "Outsourcing finansów w Polsce: zespoły AP/AR, controlling i IFRS, specjaliści finansowi interim i konsultanci finansowi dla firm międzynarodowych.",
+    "Outsourcing finansów i księgowości w Polsce: zespoły AP/AR, controllingu i IFRS, specjaliści finansowi interim oraz konsultanci dla firm międzynarodowych.",
   hero: {
     heading: "Outsourcing finansów i księgowości w Polsce",
     description:
-      "<p><b>Niższe koszty, dokładniejsze rozliczenia i więcej czasu na rozwój firmy.</b></p><p>Pomerico Group prowadzi outsourcing finansów w Polsce i deleguje specjalistów oraz konsultantów finansowych do firm międzynarodowych i centrów usług wspólnych (SSC). Wspieramy obszary AP (accounts payable – rozrachunki z dostawcami), AR, RTR, controlling i raportowanie według MSSF (IFRS), w tym projekty SAP FI/CO, migracje do S/4HANA i transfery procesów do SSC. Pomagamy też automatyzować procesy finansowe, także z użyciem AI.</p><p>Nasi konsultanci finansowi pracowali m.in. dla rynków nordyckich (Dania, Szwecja, Norwegia) i niemieckiego, także przy transakcjach transgranicznych i fakturach międzynarodowych.</p>",
+      "<p><b>Obniż koszty. Zwiększ dokładność. Skup się na tym, co napędza Twój biznes.</b></p><p>Pomerico Group świadczy specjalistyczne usługi outsourcingu finansów i księgowości w Polsce, zapewnia specjalistów finansowych w modelu kontraktowym oraz konsultantów finansowych dla firm międzynarodowych i centrów usług wspólnych (SSC). Wspieramy obszary AP, AR, RTR, controlling i raportowanie według MSSF (IFRS), w tym projekty SAP FI/CO, migracje do S/4HANA i transfery procesów do SSC. Nasz zespół wspiera też usprawnienia z wykorzystaniem AI i automatyzację procesów finansowych.</p><p>Nasi konsultanci finansowi mają doświadczenie we wspieraniu m.in. rynków nordyckich (Dania, Szwecja, Norwegia) i niemieckiego, w tym transakcji transgranicznych i faktur międzynarodowych.</p>",
     iconList: [
-      { bold: "Uporządkowane operacje finansowe –", text: "Pomerico prowadzi księgowość, controlling, płace i finanse operacyjne, dzięki czemu Twój zespół może skupić się na strategii i rozwoju." },
-      { bold: "Szybsze efekty –", text: "Eksperci finansowi przypisani do Twojej firmy szybko i rzetelnie wykonują pracę, a Ty masz pełny wgląd w jej przebieg." },
-      { bold: "Pewna zgodność z przepisami i raportowanie –", text: "Obowiązki finansowe i płacowe prowadzimy zgodnie z przepisami i co miesiąc na tym samym poziomie." },
+      { bold: "Zoptymalizowane operacje finansowe –", text: "Pomerico prowadzi księgowość, controlling, płace i finanse operacyjne, dzięki czemu Twój zespół może skupić się na strategii i rozwoju." },
+      { bold: "Szybsze rezultaty finansowe –", text: "Eksperci finansowi przypisani do Twojej firmy szybko dostarczają rzetelne wyniki, zapewniając pełną przejrzystość i efektywność." },
+      { bold: "Niezawodna zgodność z przepisami i raportowanie –", text: "Wszystkie obowiązki finansowe i płacowe realizujemy profesjonalnie, gwarantując zgodność z przepisami i stałą jakość pracy." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
-    { icon: "/images/icon-strategy-market-entry.png", heading: "Niższe koszty", description: "Outsourcing operacji finansowych eliminuje koszty zatrudniania, szkoleń, nieobecności i oprogramowania, a także koszty ogólne i ryzyka związane z compliance. Klienci Pomerico zwykle sporo oszczędzają, a jakość pracy przy tym rośnie." },
-    { icon: "/images/icon-folders-document-management.png", heading: "Zgodność z przepisami i dokładność", description: "Pilnujemy zgodności z polskimi i unijnymi przepisami: rachunkowymi, podatkowymi, płacowymi, sprawozdawczymi i o ochronie danych. Finanse działają bez błędów i niespodzianek, a dokumenty są zawsze gotowe do audytu." },
-    { icon: "/images/icon-target-bpo-outsourcing.png", heading: "Doświadczeni eksperci", description: "Pracują dla Ciebie doświadczeni konsultanci i specjaliści finansowi: AP, AR, RTR, controlling i raportowanie IFRS, a także SAP FI/CO, migracje do S/4HANA i transfery procesów do SSC." },
-    { icon: "/images/icon-checklist-compliance-audit.png", heading: "Finanse, HR, płace i prawo u jednego partnera", description: "Nie musisz koordynować kilku dostawców. Prowadzimy procesy finansowe, administrację kadrową, płace, sprawy podatkowe i compliance w jednym miejscu." },
+    { icon: "/images/icon-strategy-market-entry.png", heading: "Redukcja kosztów", description: "Outsourcing operacji finansowych eliminuje koszty zatrudniania pracowników, szkoleń, nieobecności, oprogramowania i koszty ogólne, a także ryzyka związane ze zgodnością z przepisami. Klienci współpracujący z Pomerico regularnie osiągają znaczące oszczędności, a jednocześnie podnoszą jakość." },
+    { icon: "/images/icon-folders-document-management.png", heading: "Gwarantowana zgodność z przepisami i dokładność", description: "Zapewniamy pełną zgodność z polskimi i unijnymi przepisami finansowymi – w zakresie rachunkowości, podatków, płac, sprawozdawczości i ochrony danych. Twoje operacje finansowe stają się wolne od błędów, przewidywalne i gotowe do audytu." },
+    { icon: "/images/icon-target-bpo-outsourcing.png", heading: "Dostęp do ekspertów najwyższej klasy", description: "Zyskujesz dostęp do doświadczonych konsultantów i specjalistów finansowych w obszarach AP, AR, RTR, controllingu i raportowania IFRS, w tym SAP FI/CO, migracji do S/4HANA i transferów procesów do SSC." },
+    { icon: "/images/icon-checklist-compliance-audit.png", heading: "Jeden partner do finansów, HR, płac i spraw prawnych", description: "Koniec z chaosem wielu dostawców. Prowadzimy procesy finansowe, administrację kadrową, płace, sprawy podatkowe i zgodność z przepisami – wszystko w jednym miejscu." },
   ],
   services: {
-    heading: "Usługi outsourcingu finansów w Polsce",
+    heading: "Co oferujemy: usługi outsourcingu finansów i księgowości w Polsce",
     cards: [
-      { icon: "/images/icon-checklist-task-management.png", heading: "AP / AR / RTR", description: "Accounts Payable w ramach procesu Procure-to-Pay (PTP / P2P), Accounts Receivable w ramach Order-to-Cash (OTC / O2C) oraz Record-to-Report (RTR / R2R). Zajmujemy się fakturami, uzgodnieniami, płatnościami zbiorczymi, windykacją, księgowaniem transakcji wewnątrzgrupowych i zamknięciami okresów." },
-      { icon: "/images/icon-gears-system-integration.png", heading: "Migracje SAP i przenoszenie procesów do SSC", description: "Wsparcie migracji SAP FI/CO i S/4HANA, transfer wiedzy, przejęcie procesów i organizacja pracy po migracji. Mamy doświadczenie w harmonizacji AP/RTR po fuzjach i w testowaniu przepływów w Coupa, Ariba i OCR." },
+      { icon: "/images/icon-checklist-task-management.png", heading: "AP / AR / RTR", description: "Outsourcing accounts payable w ramach procesu Procure-to-Pay (PTP / P2P), accounts receivable w ramach Order-to-Cash (OTC / O2C) oraz Record-to-Report (RTR / R2R). Wsparcie obejmuje faktury, uzgodnienia, płatności zbiorcze, windykację, księgowość wewnątrzgrupową i zamknięcia okresów." },
+      { icon: "/images/icon-gears-system-integration.png", heading: "Migracje SAP i transfery procesów do SSC", description: "Wsparcie migracji SAP FI/CO i S/4HANA, transfer wiedzy, przejęcie procesów i organizacja pracy operacyjnej po migracji. Nasze doświadczenie obejmuje harmonizację AP/RTR po fuzjach oraz testowanie przepływów pracy w Coupa, Ariba i OCR." },
       { icon: "/images/icon-chart-growth-scalability.png", heading: "Controlling i IFRS", description: "Budżetowanie, prognozowanie, analiza odchyleń, modele alokacji kosztów oraz raportowanie zgodnie z MSSF (IFRS) i lokalnymi standardami rachunkowości." },
-      { icon: "/images/icon-workflow-process-automation.png", heading: "AI i automatyzacja finansów", description: "Usprawnienia w finansach i controllingu z użyciem AI, Pythona, SQL, RPA, Power Query, VBA, R i Power BI.", link: { label: "Zobacz transformację AI", href: "/uslugi/transformacja-ai/" } },
-      { icon: "/images/icon-shield-compliance-protection.png", heading: "Specjalistyczna sprawozdawczość ubezpieczeniowa", description: "Solvency II i formularze QRT (Quantitative Reporting Templates), MSSF 9 i oczekiwane straty kredytowe (ECL), kontrola portfela inwestycyjnego i raportowanie wewnątrzgrupowe oraz rozliczanie podatku od składek ubezpieczeniowych (IPT) w krajach europejskich." },
+      { icon: "/images/icon-workflow-process-automation.png", heading: "AI i automatyzacja finansów", description: "Wsparcie usprawnień w finansach i controllingu z wykorzystaniem AI, Pythona, SQL, RPA, Power Query, VBA, R i Power BI.", link: { label: "Zobacz Transformację AI", href: "/uslugi/transformacja-ai/" } },
+      { icon: "/images/icon-shield-compliance-protection.png", heading: "Specjalistyczna sprawozdawczość ubezpieczeniowa", description: "Solvency II i formularze QRT (Quantitative Reporting Templates), MSSF 9 i oczekiwane straty kredytowe (ECL), kontrola portfela inwestycyjnego i raportowanie wewnątrzgrupowe oraz raportowanie podatku od składek ubezpieczeniowych (IPT) w krajach europejskich." },
     ],
     itemsHeading: "Konsultanci finansowi w Polsce",
     items: [
       {
         icon: "lightbulb",
-        heading: "Doradztwo księgowe, AP/AR, controlling i AI",
+        heading: "Doradztwo w zakresie księgowości, AI, AP/AR i controllingu",
         paragraphs: [
-          "Doradzamy zespołom finansowym i biurom rachunkowym i pracujemy razem z nimi: księgowość, usprawnienia z użyciem AI, Accounts Payable, Accounts Receivable i controlling. Możemy też dać doświadczonego księgowego, który pracuje bezpośrednio z Twoim zespołem.",
-          "Przeglądamy uzgodnione procesy, wskazujemy, co można usprawnić, i ustalamy rekomendacje oraz to, kto odpowiada za ich wdrożenie.",
+          "Praktyczne doradztwo i bezpośrednie wsparcie dla zespołów finansowych i biur rachunkowych w zakresie księgowości, usprawnień z wykorzystaniem AI, accounts payable, accounts receivable i controllingu – w tym doświadczony księgowy pracujący bezpośrednio z Twoim zespołem.",
+          "Analizujemy uzgodnione procesy, wskazujemy możliwości usprawnień oraz określamy rekomendacje i odpowiedzialność za ich wdrożenie.",
         ],
       },
       {
         icon: "users",
         heading: "Specjaliści finansowi interim",
         paragraphs: [
-          "Zatrudnij przez Pomerico doświadczonego, zweryfikowanego konsultanta finansowego, który wesprze Twoje SSC lub dział finansowy podczas transferów procesów, migracji systemów, nieobecności w zespole lub chwilowych szczytów pracy.",
-          "Zajmujemy się rekrutacją, płacami i administracją zatrudnienia, a Twój zespół kieruje uzgodnionymi zadaniami. Rozliczenie godzinowe lub miesięczne, na uzgodniony okres zlecenia.",
-          "Konsultant pracuje z Twoim zespołem, ale nie ma umowy o pracę z Twoją firmą. Jeśli mamy dostępnego konsultanta o pasującym profilu, zlecenie może ruszyć od razu; w pozostałych przypadkach staramy się rozpocząć w ciągu dwóch tygodni. Termin startu potwierdzamy dla każdego zlecenia.",
+          "Zatrudnij przez Pomerico doświadczonego, sprawdzonego konsultanta finansowego, który wesprze Twoje SSC lub zespół finansowy podczas transferów procesów, migracji systemów, nieobecności w zespole lub przejściowych szczytów pracy.",
+          "Zajmujemy się rekrutacją, płacami i administracją zatrudnienia, a Twój zespół kieruje uzgodnionymi zadaniami – przy rozliczeniu godzinowym lub miesięcznym i na uzgodniony okres zlecenia.",
+          "Konsultant wspiera Twój zespół bez bezpośredniej umowy o pracę z Twoją organizacją. Jeśli dostępny jest konsultant o odpowiednim profilu, zlecenie może rozpocząć się od razu; w przeciwnym razie staramy się rozpocząć je w ciągu dwóch tygodni. Datę rozpoczęcia potwierdzamy dla każdego zlecenia.",
         ],
       },
       {
         icon: "cog",
         heading: "Konsultant ds. transformacji finansów",
         paragraphs: [
-          "Do projektu transformacji dostajesz osobę, która zna i finanse, i technologię. Konsultant ds. transformacji finansów (Finance Transformation Consultant) pomaga przy automatyzacji, migracji SAP i usprawnianiu procesów finansowych, tak żeby potrzeby finansów operacyjnych zgadzały się z systemami i raportowaniem.",
-          "Konsultant pracuje przy projekcie od trzech do sześciu miesięcy. Rezultaty i zakres odpowiedzialności ustalamy przed startem.",
+          "Wnieś wiedzę z zakresu finansów i technologii do konkretnego projektu transformacyjnego. Konsultant ds. transformacji finansów (Finance Transformation Consultant) wspiera automatyzację, prace związane z migracją SAP i optymalizację procesów finansowych, łącząc wymagania finansów operacyjnych z systemami i raportowaniem.",
+          "Zaangażuj konsultanta do projektu trwającego od trzech do sześciu miesięcy – z rezultatami i zakresem odpowiedzialności uzgodnionymi przed rozpoczęciem prac.",
         ],
       },
       {
@@ -63,70 +63,70 @@ export const data: ServicePageData = {
         heading: "Specjaliści finansowi do projektów",
         paragraphs: [
           "Zaangażuj specjalistę lub zespół finansowy do konkretnego projektu, np. transferu procesów, transformacji lub migracji systemu.",
-          "Wspólnie z Twoją organizacją ustalamy wymagane kompetencje, czas trwania projektu, rezultaty i sposób raportowania.",
+          "Wymagane kompetencje, czas trwania projektu, rezultaty i sposób raportowania uzgadniamy z Twoją organizacją.",
         ],
       },
       {
         icon: "user-check",
-        heading: "Specjaliści finansowi na długi okres",
+        heading: "Długoterminowi specjaliści finansowi",
         paragraphs: [
-          "Stały specjalista lub zespół finansowy, który na co dzień obsługuje Twoje procesy finansowe.",
-          "Pomerico odpowiada za rekrutację, zatrudnienie i administrację kadrową, a zakres prac, godziny pracy i podział odpowiedzialności ustalamy z Twoją organizacją.",
+          "Pozyskaj stałego specjalistę lub zespół finansowy, który będzie na bieżąco wspierać Twoje procesy finansowe.",
+          "Pomerico zajmuje się rekrutacją w obszarze finansów, zatrudnieniem i administracją kadrową, a zakres prac, godziny pracy i podział odpowiedzialności są uzgadniane z Twoją organizacją.",
         ],
       },
       {
         icon: "git-merge",
-        heading: "Projekty transferu procesów i integracji po fuzjach",
+        heading: "Realizacja projektów transferu procesów i fuzji",
         paragraphs: [
           "Wsparcie przy transferach procesów finansowych i integracji po fuzjach, w tym transfer wiedzy, przejęcie procesów, harmonizacja AP/RTR i przekazanie prac.",
-          "Zakres projektu, odpowiedzialności i rezultaty ustalamy wspólnie z Twoją organizacją.",
+          "Zakres projektu, odpowiedzialności i rezultaty określamy wspólnie z Twoją organizacją.",
         ],
       },
       {
         icon: "file-warning",
         heading: "Specjalista ds. wyjątków finansowych na żądanie",
         paragraphs: [
-          "Po automatycznym przetwarzaniu w zespołach finansowych często zostają przypadki wymagające specjalistycznej analizy: sporne faktury, błędy w danych dostawców, niezgodności między zamówieniem a przyjęciem towaru czy faktury transgraniczne wymagające ręcznego uzgodnienia.",
-          "Specjalista ds. wyjątków finansowych (Finance Exception Specialist) analizuje takie przypadki, koordynuje ich rozwiązanie z właściwymi zespołami i dokumentuje powtarzające się problemy. Pracuje stale, w ramach uzgodnionej puli godzin w każdym okresie, a zakres, raportowanie i zasady eskalacji dopasowujemy do liczby takich spraw u Ciebie.",
+          "Automatyczne przetwarzanie może pozostawiać zespołom finansowym przypadki wymagające specjalistycznej analizy: sporne faktury, błędy w danych dostawców, niezgodności między zamówieniem a przyjęciem towaru czy faktury transgraniczne wymagające ręcznego uzgodnienia.",
+          "Specjalista ds. wyjątków finansowych (Finance Exception Specialist) analizuje takie przypadki, koordynuje ich rozwiązanie z właściwymi zespołami i dokumentuje powtarzające się problemy. Usługa zapewnia stałe wsparcie w ramach uzgodnionej, cyklicznej puli godzin, a zakres, raportowanie i zasady eskalacji dopasowujemy do Twojego obciążenia pracą.",
         ],
       },
       {
         icon: "handshake",
         heading: "Wsparcie HR Business Partnera dla zespołów finansowych",
         paragraphs: [
-          "Twój zespół finansowy dostaje wsparcie HR Business Partnera. Na czas zlecenia ustalamy, jakimi sprawami kadrowymi się zajmuje, za co odpowiada i jak współpracuje z Twoim działem HR.",
+          "Zapewnij swojemu zespołowi finansowemu wsparcie HR Business Partnera – z zakresem spraw pracowniczych, odpowiedzialnością i zasadami współpracy z Twoim wewnętrznym działem HR uzgodnionymi na potrzeby zlecenia.",
         ],
       },
     ],
   },
   targetAudience: {
     heading: "Dla kogo jest outsourcing finansów i księgowości?",
-    description: "Dla firm, które potrzebują dokładnych i przewidywalnych finansów oraz szybkiego wsparcia ekspertów, ale nie chcą zatrudniać na etat. To dobre rozwiązanie, jeśli chcesz wzmocnić lub powiększyć zespół finansowy bez wysokich kosztów, ryzyka i komplikacji.",
+    description: "Dla firm, które potrzebują dokładności, szybkości, wsparcia ekspertów i przewidywalnych operacji finansowych – bez zatrudniania pracowników na etat. Outsourcing finansów i księgowości w Pomerico jest przeznaczony dla organizacji, które chcą wzmocnić lub rozbudować swoje kompetencje finansowe, utrzymując przy tym niskie koszty, ryzyko i złożoność.",
     items: [
-      { bold: "Firmy bez własnego działu finansowego –", text: "startupy, scale-upy i firmy międzynarodowe wchodzące do Polski lub UE, które od razu potrzebują księgowości, controllingu, koordynacji płac lub raportowania – bez budowania wewnętrznego zespołu." },
-      { bold: "Organizacje, które chcą obniżyć koszty operacji finansowych –", text: "firmy, które chcą obniżyć koszty zespołów finansowych o 30–40% dzięki outsourcingowi, stałym miesięcznym opłatom i lepszym procesom. (Przykład: klient zoptymalizował koszty o 33% i zwiększył produktywność o 38%)." },
-      { bold: "Firmy szukające trudno dostępnych specjalistów finansowych –", text: "SSC, międzynarodowe zespoły finansowe i zagraniczne biura rachunkowe szukające specjalistów AP, AR, RTR lub controllingu z doświadczeniem procesowym, w SAP FI/CO i w raportowaniu wymaganym w danym zleceniu." },
-      { bold: "Firmy objęte rygorystycznymi wymogami compliance –", text: "instytucje finansowe, grupy ubezpieczeniowe i duże firmy międzynarodowe, które muszą być gotowe do audytu, przestrzegać prawa i RODO, poprawnie rozliczać podatki i bezpiecznie raportować." },
-      { bold: "Firmy w okresie wzrostu, transformacji lub M&A –", text: "zespoły finansowe potrzebujące wsparcia interim lub projektowego podczas transferów procesów, migracji ERP, fuzji lub nieobecności w zespole – w tym konsultanta ds. transformacji finansów do konkretnego projektu." },
-      { bold: "Organizacje z wysoką rotacją lub trudnościami rekrutacyjnymi –", text: "jeśli stanowiska finansowe trudno obsadzić lub utrzymać, Pomerico daje specjalistów na długi okres przy rotacji 0–7%, więc praca idzie bez przerw, a wiedza zostaje w zespole." },
-      { bold: "Firmy, które chcą automatyzować lub modernizować procesy –", text: "zespoły finansowe i biura rachunkowe usprawniające księgowość, AP, AR lub controlling dzięki AI i automatyzacji albo potrzebujące specjalistycznego wsparcia przy wyjątkach fakturowych, których nie rozwiązało automatyczne przetwarzanie." },
-      { bold: "Firmy międzynarodowe zatrudniające w Polsce lub regionie CEE –", text: "outsourcing finansów pozwala rozwijać się w Polsce przy niskim ryzyku, bez zakładania spółki i zatrudniania lokalnych pracowników finansowych." },
-      { bold: "Liderzy, którzy chcą skupić się na strategii, a nie na administracji finansowej –", text: "prezesi, dyrektorzy finansowi i założyciele, którzy wolą zajmować się wzrostem, rentownością i relacjami z inwestorami, a bieżące finanse, ich poprawność i zgodność z przepisami zostawiają Pomerico." },
+      { bold: "Firmy bez wewnętrznego działu finansowego –", text: "startupy, scale-upy i firmy międzynarodowe wchodzące do Polski lub UE, które potrzebują natychmiastowego dostępu do księgowości, controllingu, koordynacji płac lub raportowania – bez budowania wewnętrznego zespołu." },
+      { bold: "Organizacje, które chcą obniżyć koszty operacji finansowych –", text: "firmy, które chcą obniżyć koszty zespołów finansowych o 30–40% dzięki outsourcingowi, przewidywalnym miesięcznym opłatom i optymalizacji procesów. (Przykład: klient osiągnął 33% optymalizacji kosztów i 38% wzrostu produktywności)." },
+      { bold: "Firmy potrzebujące trudno dostępnych specjalistów finansowych –", text: "SSC, międzynarodowe zespoły finansowe i zagraniczne biura rachunkowe szukające specjalistów AP, AR, RTR lub controllingu z doświadczeniem procesowym, w SAP FI/CO i w raportowaniu, jakiego wymaga dane zlecenie." },
+      { bold: "Firmy działające przy rygorystycznych wymogach zgodności z przepisami –", text: "instytucje finansowe, grupy ubezpieczeniowe, globalne przedsiębiorstwa – organizacje, które muszą zapewnić gotowość do audytu, zgodność z prawem i RODO, poprawność rozliczeń podatkowych oraz raportowanie wolne od ryzyka." },
+      { bold: "Firmy w okresie wzrostu, transformacji lub M&A –", text: "zespoły finansowe potrzebujące wsparcia interim lub projektowego podczas transferów procesów, migracji ERP, fuzji lub nieobecności w zespole – w tym konsultanta ds. transformacji finansów do określonego projektu." },
+      { bold: "Organizacje z wysoką rotacją lub trudnościami rekrutacyjnymi –", text: "jeśli stanowiska finansowe są trudne do obsadzenia lub niestabilne, Pomerico zapewnia długoterminowych specjalistów przy rotacji na poziomie 0–7%, co gwarantuje ciągłość pracy i zachowanie wiedzy w zespole." },
+      { bold: "Firmy, które chcą automatyzować lub modernizować procesy –", text: "zespoły finansowe i biura rachunkowe usprawniające księgowość, AP, AR lub controlling dzięki AI i automatyzacji albo potrzebujące specjalistycznego wsparcia przy wyjątkach fakturowych, które pozostają nierozwiązane po automatycznym przetwarzaniu." },
+      { bold: "Firmy międzynarodowe zatrudniające w Polsce lub regionie CEE –", text: "outsourcing finansów to mało ryzykowna opcja dla globalnych firm rozwijających działalność w Polsce bez zakładania spółki i zatrudniania lokalnych pracowników finansowych." },
+      { bold: "Liderzy, którzy chcą skupić się na strategii, a nie na administracji finansowej –", text: "prezesi, dyrektorzy finansowi i założyciele, którzy wolą skupić się na wzroście, rentowności i relacjach z inwestorami, podczas gdy Pomerico dba o bieżące operacje, ich poprawność i zgodność z przepisami." },
     ],
   },
   tagline: {
-    heading: "Usprawnij finanse w swojej firmie",
-    description: "Przejmujemy finanse w całości albo dajemy specjalistów do Twojego zespołu. Raporty są rzetelne i zgodne z przepisami, a praca idzie sprawnie.",
+    heading: "Zoptymalizuj swoje operacje finansowe",
+    description: "Pomerico prowadzi outsourcing finansów od początku do końca procesu i zapewnia specjalistów finansowych w modelu kontraktowym, dbając o rzetelne raportowanie, zgodność z przepisami i sprawność operacyjną.",
   },
   process: {
     heading: "Proces współpracy",
     steps: [
-      { number: "01.", heading: "Analiza i diagnoza", description: "Najpierw poznajemy Twój model biznesowy, obecne procesy finansowe, problemy i cele. Sprawdzamy m.in.: zakres zadań księgowych, controllingowych i raportowych, wymogi compliance, narzędzia i oprogramowanie (ERP/SAP/SQL), obciążenie pracą i wymaganą dostępność oraz definicję KPI. Dostajesz konkretną propozycję z wyceną i harmonogramem." },
-      { number: "02.", heading: "Wybór modelu współpracy", description: "Wybierasz model, który najlepiej pasuje do Twojej organizacji: outsourcing finansów – Pomerico prowadzi cały proces (end-to-end); kontraktowanie specjalistów – eksperci przypisani do Twojej firmy wspierają Twój dział finansowy; model hybrydowy – odpowiadamy za proces, a nasi eksperci pracują też w Twoim zespole. Model dopasowujemy do tego, jak faktycznie działa Twoja firma." },
+      { number: "01.", heading: "Analiza i diagnoza", description: "Zaczynamy od poznania Twojego modelu biznesowego, obecnych procesów finansowych, wyzwań i celów. Obejmuje to: zakres zadań księgowych, controllingowych i raportowych, wymogi zgodności z przepisami, narzędzia i oprogramowanie (ERP/SAP/SQL), obciążenie pracą i wymaganą dostępność oraz definicję KPI. Otrzymujesz przejrzystą propozycję z jasną wyceną i harmonogramem." },
+      { number: "02.", heading: "Wybór modelu współpracy", description: "Wybierasz strukturę najlepiej dopasowaną do Twojej organizacji: outsourcing finansów – Pomerico prowadzi proces od początku do końca; kontraktowanie specjalistów finansowych – przypisani do Twojej firmy specjaliści wspierają Twój wewnętrzny dział finansowy; model hybrydowy – przejęcie odpowiedzialności za proces plus eksperci pracujący w Twoim zespole. Ta elastyczność zapewnia pełne dopasowanie do realiów działania Twojej firmy." },
       { number: "03.", heading: "Rekrutacja, weryfikacja i onboarding", description: "Jeśli potrzebujesz nowych specjalistów, Pomerico prowadzi rekrutację bezpłatnie dla klientów outsourcingowych. Wszystkie formalności, płace i kwestie prawne bierze na siebie Pomerico." },
-      { number: "04.", heading: "Bieżąca praca i stałe wsparcie", description: "Specjalista lub zespół finansowy zaczyna pracę według Twoich procesów i KPI. Odpowiadamy za poprawność i zgodność z przepisami, dokumentację, bezpieczne przetwarzanie danych, płace i administrację kadrową." },
-      { number: "05.", heading: "Zwiększanie lub zmniejszanie zespołu w dowolnym momencie", description: "Potrzebujesz dodatkowego księgowego? Controllera na okres szczytu? Całego zespołu do projektu transformacyjnego? Powiększamy lub zmniejszamy zespół w ciągu dni lub tygodni, a nie miesięcy – bez długiej rekrutacji i opóźnień we wdrożeniu." },
-      { number: "06.", heading: "Długoterminowa współpraca i wsparcie strategiczne", description: "Z czasem stajemy się Twoim stałym partnerem w finansach. Wspieramy Cię przy audytach, cyklach budżetowych, zmianach podatkowych, ekspansji międzynarodowej i wdrożeniach systemów. Finanse działają stabilnie i przewidywalnie, a ich organizacja rośnie razem z firmą." },
+      { number: "04.", heading: "Bieżąca praca i stałe wsparcie", description: "Przypisany do Twojej firmy specjalista lub zespół finansowy rozpoczyna pracę zgodnie z Twoimi procesami i KPI. Bierzemy odpowiedzialność za poprawność i zgodność z przepisami, dokumentację, bezpieczne przetwarzanie danych, płace i administrację kadrową." },
+      { number: "05.", heading: "Zwiększanie lub zmniejszanie skali w dowolnym momencie", description: "Potrzebujesz jednego dodatkowego księgowego? Controllera na okres szczytu? Całego zespołu do projektu transformacyjnego? Możemy zwiększyć lub zmniejszyć skalę Twoich operacji finansowych w ciągu dni lub tygodni, a nie miesięcy – bez długich procesów rekrutacyjnych i opóźnień we wdrażaniu." },
+      { number: "06.", heading: "Długofalowe partnerstwo i wsparcie strategiczne", description: "Pomerico staje się Twoim długoterminowym partnerem w finansach. Wspieramy Cię przy: audytach, cyklach budżetowych, zmianach podatkowych, ekspansji międzynarodowej i wdrożeniach systemów. Twoje operacje finansowe stają się stabilne, przewidywalne i w pełni dopasowane do rozwoju Twojej firmy." },
     ],
   },
   testimonials: [
@@ -148,23 +148,23 @@ export const data: ServicePageData = {
 export const faqItems: FAQItem[] = [
   {
     question: "Co obejmuje outsourcing finansów w Pomerico?",
-    answer: "Prowadzimy księgowość, controlling, sprawozdawczość finansową, rozrachunki z odbiorcami i przygotowanie do audytu. Wielu klientów międzynarodowych powierza nam cały dział finansowy albo jego wzmocnienie. Dzięki temu finanse działają stabilnie, zgodnie z przepisami i sprawnie."
+    answer: "Zajmujemy się księgowością, controllingiem, sprawozdawczością finansową, należnościami i przygotowaniem do audytu. Wielu naszych klientów międzynarodowych powierza nam całkowite zastąpienie lub wzmocnienie swoich działów finansowych – co zapewnia stabilność, zgodność z przepisami i efektywność."
   },
   {
     question: "W jaki sposób outsourcing finansów obniża koszty?",
-    answer: "Utrzymanie własnego zespołu finansowego bywa kosztowne i ryzykowne. Z Pomerico masz niższe koszty ogólne i dostęp do zespołu doświadczonych ekspertów finansowych. W praktyce oznacza to niższe koszty wynagrodzeń, mniejsze ryzyko w obszarze compliance i przewidywalne wydatki rozliczane jedną miesięczną fakturą."
+    answer: "Utrzymanie własnego zespołu finansowego może być kosztowne i ryzykowne. Z Pomerico obniżasz koszty ogólne, a jednocześnie zyskujesz dostęp do zespołu doświadczonych ekspertów finansowych. W praktyce oznacza to niższe koszty wynagrodzeń, mniejsze ryzyko naruszenia przepisów i przewidywalne wydatki rozliczane jedną miesięczną fakturą."
   },
   {
     question: "Skąd mam pewność, że moje finanse są w Pomerico bezpieczne?",
-    answer: "Od ponad 10 lat pracujemy dla firm międzynarodowych. Gwarantujemy zero kar za naruszenia przepisów i terminowe oddawanie wszystkich raportów. Pilnujemy terminów za Ciebie, a Ty możesz skupić się na wyprzedzaniu konkurencji."
+    answer: "Mamy ponad 10 lat doświadczenia we wspieraniu firm międzynarodowych, dlatego gwarantujemy zero kar za naruszenia przepisów i terminowe dostarczanie wszystkich raportów. Działamy jako Twój partner finansowy – zawsze przed terminem, dzięki czemu Ty możesz wyprzedzać rynek."
   },
   {
     question: "Czy wspieracie w sprawach podatkowych i prawnych?",
-    answer: "Tak. Nasze doradztwo prawne i podatkowe obejmuje umowy o pracę i zgodność z prawem pracy, RODO, podatki od wynagrodzeń i ZUS, optymalizację podatkową dla pracowników i współpracowników oraz zakładanie spółki w Polsce. Więcej informacji znajdziesz na stronie <a href=\"/oferta/consulting-biznesowy/\">Doradztwo biznesowe, podatkowe i prawne</a>."
+    answer: "Tak. Nasze doradztwo prawne i podatkowe obejmuje umowy o pracę i zgodność z prawem pracy, RODO, podatki od wynagrodzeń i ZUS, optymalizację podatkową dla pracowników i współpracowników oraz zakładanie spółki w Polsce. Więcej informacji znajdziesz na stronie <a href=\"/oferta/consulting-biznesowy/\">Doradztwo biznesowe, podatki i prawo</a>."
   },
   {
     question: "Czy automatyzujecie procesy finansowe?",
-    answer: "Tak, nasi eksperci pracują z SAP, SQL, Pythonem, narzędziami do przetwarzania danych i automatyzacji przepływów pracy."
+    answer: "Tak, nasi eksperci pracują z SAP, SQL i Pythonem, a także zajmują się przetwarzaniem danych i automatyzacją przepływów pracy."
   },
   {
     question: "Czy mogę zatrudnić tylko jednego eksperta?",

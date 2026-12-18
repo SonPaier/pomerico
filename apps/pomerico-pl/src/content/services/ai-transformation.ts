@@ -6,7 +6,7 @@ export const path = "/uslugi/transformacja-ai";
 
 export const metaTitle = "Transformacja AI w finansach, HR i rekrutacji | Pomerico";
 export const metaDescription =
-  "Transformacja AI dla zespołów finansów, HR i rekrutacji: przeglądamy i standaryzujemy procesy, a potem prowadzimy pilotaż AI w Twoich systemach. Umów rozmowę.";
+  "Usługi transformacji AI i wdrażania AI dla zespołów finansów, HR i rekrutacji: przeglądamy i standaryzujemy procesy, a potem prowadzimy pilotaż AI w Twoich systemach.";
 
 const linkClass = "font-semibold text-primary-blue underline";
 
@@ -17,11 +17,11 @@ export const data: ServicePageData = {
   hero: {
     heading: "Transformacja AI",
     description:
-      "<p><b>Mniej powtarzalnej pracy dzięki AI włączonej w to, jak Twoje zespoły już pracują.</b></p><p>Pomerico wspiera transformację AI w zespołach finansów, HR i rekrutacji w firmach międzynarodowych i centrach usług wspólnych (SSC). Mapujemy i standaryzujemy procesy, wskazujemy kroki, w których AI może przejąć powtarzalną pracę, i prowadzimy pilotaże AI w Twoich systemach.</p><p>Znamy te procesy od środka: Pomerico prowadzi prace finansowe, kadrowe i rekrutacyjne dla klientów międzynarodowych, a nasz zespół na co dzień korzysta z narzędzi AI, takich jak Claude i ChatGPT. Gdy praca wykracza poza kompetencje techniczne Twojego zespołu, możemy też zapewnić inżynierów AI.</p>",
+      "<p><b>Ogranicz powtarzalną pracę. Włącz AI w to, jak Twoje zespoły już pracują.</b></p><p>Pomerico świadczy usługi transformacji AI i wspiera wdrażanie AI w zespołach finansów, HR i rekrutacji w firmach międzynarodowych i centrach usług wspólnych (SSC). Mapujemy i standaryzujemy procesy, wskazujemy kroki, w których AI może przejąć powtarzalną pracę, i prowadzimy pilotaże AI w Twoich systemach.</p><p>Znamy te procesy od środka: Pomerico prowadzi prace finansowe, kadrowe i rekrutacyjne dla klientów międzynarodowych, a nasz zespół na co dzień korzysta z narzędzi AI, takich jak Claude i ChatGPT. Gdy praca wykracza poza kompetencje techniczne Twojego zespołu, możemy też zapewnić inżynierów AI.</p>",
     iconList: [
-      { bold: "Uporządkowane procesy –", text: "Pomerico mapuje i standaryzuje procesy finansowe, HR i rekrutacyjne przed jakąkolwiek automatyzacją, dzięki czemu AI działa według jednego, uzgodnionego sposobu pracy." },
+      { bold: "Zoptymalizowane procesy –", text: "Pomerico mapuje i standaryzuje procesy finansowe, HR i rekrutacyjne przed jakąkolwiek automatyzacją, dzięki czemu AI działa według jednego, uzgodnionego sposobu pracy." },
       { bold: "Szybsza praca rutynowa –", text: "AI przejmuje powtarzalne kroki, a Twój zespół ma więcej czasu na wyjątki i jakość." },
-      { bold: "Rzetelne i zgodne z przepisami korzystanie z AI –", text: "AI wdrażamy zgodnie z zasadami IT Twojej firmy, z uwzględnieniem RODO i AI Act, a każdą decyzję dotyczącą ludzi podejmuje człowiek." },
+      { bold: "Rzetelne i zgodne z przepisami korzystanie z AI –", text: "AI wdrażamy zgodnie z zasadami IT Twojej firmy, z uwzględnieniem RODO i unijnego AI Act, a każdą decyzję dotyczącą ludzi podejmuje człowiek." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
@@ -55,7 +55,7 @@ export const data: ServicePageData = {
     },
   ],
   services: {
-    heading: "Co oferujemy",
+    heading: "Co oferujemy: doradztwo w zakresie transformacji AI i pilotaże",
     cards: [
       {
         icon: "/images/icon-checklist-compliance-audit.png",
@@ -167,7 +167,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "Z jakich narzędzi AI korzystacie?",
     answer:
-      "Sami na co dzień korzystamy z narzędzi Claude i ChatGPT. W projektach u klientów zaczynamy od narzędzi, z których już korzystasz, a nowe dobieramy razem z Twoim działem IT.",
+      "W naszej własnej pracy korzystamy z Claude i ChatGPT. W projektach u klientów zaczynamy od narzędzi, z których już korzystasz, a nowe dobieramy razem z Twoim działem IT.",
   },
   {
     question: "Czy pracujecie z SAP?",
@@ -196,7 +196,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "Czy możecie zapewnić inżynierów AI do naszego projektu?",
     answer:
-      "Tak. Znajdujemy inżynierów z kompetencjami, których wymaga Twój projekt. Czas trwania współpracy ustalamy z Tobą.",
+      "Tak. Znajdujemy inżynierów z kompetencjami, których wymaga Twój projekt. Czas trwania zlecenia ustalamy z Tobą.",
   },
 ];
 

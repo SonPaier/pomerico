@@ -67,7 +67,7 @@ export const plTestimonialCardLabels: TestimonialCardLabels = {
 
 /** Do rozwinięcia w <TestimonialCarousel … {...plTestimonialCarouselProps} /> */
 export const plTestimonialCarouselProps = {
-  heading: "Głos naszych klientów",
+  heading: "Opinie liderów biznesu",
   ariaLabels: {
     previous: "Poprzednia opinia",
     next: "Następna opinia",
@@ -77,7 +77,7 @@ export const plTestimonialCarouselProps = {
 };
 
 /** Nagłówek bloku z pojedynczą opinią (TestimonialBlock, case studies) */
-export const plTestimonialBlockHeading = "Głos naszych klientów";
+export const plTestimonialBlockHeading = "Opinie liderów biznesu";
 
 // ── Siatka case studies ──────────────────────────────────
 
@@ -85,11 +85,11 @@ export const plTestimonialBlockHeading = "Głos naszych klientów";
 export const plCaseStudyGridLabels: Omit<CaseStudyGridProps, "cards"> = {
   basePath: "/realizacje",
   pathSuffix: "/",
-  heading: "Case studies –\nwyniki naszych klientów",
-  subtitle: "Projekty dla firm z różnych krajów i branż.",
+  heading: "Case studies –\nrealne wyniki naszych klientów",
+  subtitle: "Strategiczna skuteczność na rynkach międzynarodowych.",
   viewLabel: "Zobacz case study",
-  tagline: "Zobacz, jak pracujemy w praktyce.",
-  exploreLabel: "Zobacz wszystkie realizacje",
+  tagline: "Precyzyjne rozwiązania dla współczesnego biznesu.",
+  exploreLabel: "Poznaj wszystkie realizacje",
   defaultTag: "CASE STUDY",
 };
 
@@ -116,7 +116,7 @@ export const plCtaFormLabels: CTAFormLabels = {
   phonePlaceholder: "Numer telefonu (+48)",
   topicLabel: "Temat",
   topics: plFormTopics,
-  briefLabel: "Opis potrzeb",
+  briefLabel: "Opis projektu",
   briefPlaceholder: "Opisz swoją sytuację – co chcesz osiągnąć?",
   uploadLabel: "Dołącz zapytanie ofertowe lub specyfikację",
   uploadHint: "PDF, DOC, XLS, PNG, JPG (maks. 10 MB / plik)",
@@ -127,25 +127,25 @@ export const plCtaFormLabels: CTAFormLabels = {
   privacyHref: "/polityka-prywatnosci/",
   submit: "Wyślij wiadomość",
   submitting: "Wysyłanie…",
-  successTitle: "Dziękujemy za wiadomość!",
-  successText: "Odpowiemy w ciągu 24 godzin.",
+  successTitle: "Dziękujemy za kontakt!",
+  successText: "Odezwiemy się w ciągu 24 godzin.",
   genericError: "Coś poszło nie tak. Spróbuj ponownie.",
   unexpectedError: "Wystąpił nieoczekiwany błąd. Spróbuj ponownie później.",
 };
 
 export const plCtaSectionLabels: CTASectionLabels = {
   badgesImage: "/images/pomerico-zaufany-partner-od-2015.webp",
-  heading: "Zacznijmy od rozmowy.",
+  heading: "Tu zaczyna się Twój kolejny krok.",
   intro:
-    "Chcesz usprawnić procesy, powiększyć zespół lub wejść na nowy rynek? Po jednej rozmowie będziesz wiedzieć, czy jesteśmy dla Ciebie właściwym partnerem.",
+    "Chcesz usprawnić procesy, powiększyć zespół lub wejść na nowy rynek? Wystarczy jedna rozmowa, by sprawdzić, czy jesteśmy dla Ciebie właściwym partnerem outsourcingowym.",
   points: [
     {
-      title: "Pracujemy jak część Twojego zespołu",
+      title: "Działamy jak Twój wewnętrzny zespół",
       desc: "Nie jesteśmy agencją. Bierzemy pełną odpowiedzialność za ludzi i procesy.",
     },
     {
-      title: "Zespół rośnie, kiedy tego potrzebujesz",
-      desc: "Zatrudniasz szybciej i elastyczniej, bez długoterminowych zobowiązań.",
+      title: "Skaluj zespół, kiedy tego potrzebujesz",
+      desc: "Zatrudniaj szybciej, elastyczniej i bez długoterminowych zobowiązań.",
     },
     {
       title: "Skuteczność potwierdzona liczbami",
@@ -202,7 +202,7 @@ export const plCaseStudyLayoutLabels: CaseStudyLayoutLabels = {
   challenge: "Wyzwanie",
   viewAllServices: "ZOBACZ WSZYSTKIE USŁUGI",
   approach: "Nasze podejście",
-  results: "Rezultaty",
+  results: "Wyniki i efekty",
   breadcrumbHome: plBreadcrumbHome,
   breadcrumbCaseStudies: "Case studies",
   breadcrumbAria: plBreadcrumbAria,
@@ -248,16 +248,16 @@ const category = (label: string): ServiceComparisonRow => ({ kind: "category", l
 // Body leasing | RPO / rekrutacja | Nearshoring | Wejście na rynek | Doradztwo biznesowe | Kontraktowanie IT | Transformacja AI
 const plServiceComparisonColumns: ServiceComparisonColumn[] = [
   { badge: "Zatrudnienie", name: "EOR", desc: "Employer of Record – Pomerico jest formalnym pracodawcą", href: "/uslugi/eor/", group: "employment" },
-  { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR plus koordynator na miejscu, który zarządza zespołem", href: "/uslugi/eor-on-site/", group: "employment" },
+  { badge: "Zatrudnienie", name: "EOR + On Site", desc: "EOR ze stałym zarządzaniem i koordynacją na miejscu", href: "/uslugi/eor-on-site/", group: "employment" },
   { badge: "Zatrudnienie", name: "PEO", desc: "Professional Employer Organization – współzatrudnienie", href: "/uslugi/peo/", group: "employment" },
   { badge: "Outsourcing", name: "BPO", desc: "Outsourcing procesów biznesowych – pełna odpowiedzialność za proces", href: "/uslugi/bpo/", group: "outsourcing" },
-  { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i księgowość – doświadczeni specjaliści finansowi", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/", group: "outsourcing" },
+  { badge: "Outsourcing", name: "Outsourcing finansów", desc: "Finanse i księgowość – wykwalifikowani specjaliści finansowi", href: "/uslugi/outsourcing-finansow-i-ksiegowosci/", group: "outsourcing" },
   { badge: "Outsourcing", name: "Outsourcing HR", desc: "Outsourcing i doradztwo HR – strategiczne wsparcie HR", href: "/oferta/hr-outsourcing/", group: "outsourcing" },
   { badge: "Kadry", name: "Body leasing", desc: "Staff augmentation – specjaliści wtedy, gdy ich potrzebujesz", href: "/uslugi/wynajem-specjalistow/", group: "staffing" },
-  { badge: "Kadry", name: "RPO / rekrutacja", desc: "Outsourcing procesów rekrutacyjnych – rekrutacja end-to-end", href: "/oferta/agencja-rekrutacyjna/", group: "staffing" },
-  { badge: "Kadry", name: "Nearshoring", desc: "Własne zespoły w Polsce – w UE i w Twojej strefie czasowej", href: "/uslugi/nearshoring/", group: "staffing" },
+  { badge: "Kadry", name: "RPO / rekrutacja", desc: "Outsourcing procesów rekrutacyjnych – pełny proces rekrutacji", href: "/oferta/agencja-rekrutacyjna/", group: "staffing" },
+  { badge: "Kadry", name: "Nearshoring", desc: "Własne zespoły w Polsce, lokalizacja w UE, Twoja strefa czasowa", href: "/uslugi/nearshoring/", group: "staffing" },
   { badge: "Doradztwo", name: "Wejście na rynek", desc: "Wsparcie prawne, podatkowe i kadrowe przy starcie działalności w Polsce", href: "/uslugi/wejscie-na-rynek-polski/", group: "advisory" },
-  { badge: "Doradztwo", name: "Doradztwo biznesowe", desc: "Podatki i prawo – doradztwo dotyczące polskich przepisów i compliance", href: "/oferta/consulting-biznesowy/", group: "advisory" },
+  { badge: "Doradztwo", name: "Doradztwo biznesowe", desc: "Podatki i prawo – doradztwo w zakresie polskich przepisów i zgodności z nimi", href: "/oferta/consulting-biznesowy/", group: "advisory" },
   { badge: "IT i technologie", name: "Kontraktowanie IT", desc: "Specjaliści IT do projektów i stałej pracy technologicznej", href: "/oferta/it-contracting/", group: "it" },
   { badge: "Doradztwo", name: "Transformacja AI", desc: "Doradztwo i pilotaż", href: "/uslugi/transformacja-ai/", group: "advisory" },
 ];
@@ -283,18 +283,18 @@ const plServiceComparisonRows: ServiceComparisonRow[] = [
   category("Elastyczność i skala"),
   row("Minimalna skala współpracy", [T("1 osoba"), T("1 osoba"), T("1 osoba"), T("1 proces"), T("1 osoba"), T("1 funkcja"), T("1 osoba"), T("1 stanowisko"), T("1 zespół"), T("1 projekt"), T("1 projekt"), T("1 osoba"), T("–")]),
   row("Typowy czas uruchomienia", [T("1–3 tygodnie"), T("2–4 tygodnie"), T("1–3 tygodnie"), T("2–4 tygodnie"), T("1–2 tygodnie"), T("1–2 tygodnie"), T("Kilka dni"), T("2–6 tygodni"), T("4–8 tygodni"), T("4–12 tygodni"), T("1–2 tygodnie"), T("Kilka dni – 1 tydzień"), T("–")]),
-  row("Skalowanie bez długoterminowych zobowiązań", [Y(), Y(), Y(), P("Umiarkowane"), Y(), Y(), Y("Wysoka elastyczność"), P("Per projekt"), Y(), N("Jednorazowo"), P("Per zlecenie"), Y("Wysoka elastyczność"), T("–")]),
+  row("Skalowanie bez długoterminowych zobowiązań", [Y(), Y(), Y(), P("Umiarkowane"), Y(), Y(), Y("Wysoka elastyczność"), P("W ramach projektu"), Y(), N("Jednorazowo"), P("W ramach zlecenia"), Y("Wysoka elastyczność"), T("–")]),
   row("Praca zdalna / hybrydowa / stacjonarna", [Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), Y("Wszystkie modele"), P("Decyduje klient"), Y("Wszystkie modele"), P("Preferowana stacjonarna"), P("Zdalna / hybrydowa"), Y("Wszystkie modele"), T("–")]),
 
   category("Rozliczenia i koszty"),
-  row("Stała miesięczna faktura (przewidywalny koszt)", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Za projekt"), Y(), P("Za projekt"), P("Per zlecenie"), Y(), T("–")]),
+  row("Stała miesięczna faktura (przewidywalny koszt)", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), P("Za projekt"), Y(), P("Za projekt"), P("Za zlecenie"), Y(), T("–")]),
   row("Oszczędności względem Europy Zachodniej", [T("Do 40%"), T("Do 40%"), T("Do 40%"), T("30–50%"), T("30–45%"), T("30–40%"), T("Do 40%"), T("Zmienne"), T("Do 50%"), T("Nie dotyczy"), T("Nie dotyczy"), T("Do 50%"), T("–")]),
   row("Brak ukrytych kosztów administracji i compliance", [Y(), Y(), Y(), Y(), Y(), Y(), Y(), N(), Y(), P("Stały zakres"), P("Stały zakres"), Y(), T("–")]),
 
   category("Zarządzanie procesami"),
   row("Pełna odpowiedzialność Pomerico za proces", [N(), N(), N(), Y(), Y(), Y(), N(), P("Proces rekrutacji"), P("Zarządzanie zespołem"), Y("Tak – uruchomienie"), P("Doradztwo"), N(), T("–")]),
   row("Klient zarządza bieżącymi zadaniami i celami", [Y(), Y(), Y(), N("Nie – Pomerico"), P("Wspólnie"), P("Wspólnie"), Y(), Y(), Y(), Y(), Y(), Y(), T("–")]),
-  row("Raportowanie KPI / SLA w cenie", [P("Co miesiąc"), Y("Pełne KPI/SLA"), P("Co miesiąc"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), P("Co miesiąc"), P("Per projekt"), P("Co miesiąc"), P("Według kamieni milowych"), P("Per zlecenie"), P("Per projekt"), T("–")]),
+  row("Raportowanie KPI / SLA w cenie", [P("Co miesiąc"), Y("Pełne KPI/SLA"), P("Co miesiąc"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), Y("Pełne KPI/SLA"), P("Co miesiąc"), P("W ramach projektu"), P("Co miesiąc"), P("Według kamieni milowych"), P("W ramach zlecenia"), P("W ramach projektu"), T("–")]),
 
   category("Doradztwo i wejście na rynek"),
   row("Wsparcie przy zakładaniu i rejestracji spółki", [N(), N(), N(), N(), N(), N(), N(), N(), N(), Y("Tak – kluczowe"), P("Doradztwo"), N(), T("–")]),
@@ -332,19 +332,19 @@ export const plServiceComparisonLabels: ServiceComparisonLabels = {
     "Firmy, które chcą przekazać administrację HR, zachowując status pracodawcy i pełną kontrolę operacyjną.",
     "Organizacje outsourcujące całe działy: HR, finanse, IT, back office, marketing.",
     "Firmy, które potrzebują rzetelnych specjalistów finansowych pracujących w ich obecnych procesach, w pełni zgodnie z przepisami.",
-    "Rozwijające się firmy, które potrzebują strategicznego wsparcia HR – od rekrutacji po retencję i rozwój organizacji.",
+    "Rozwijające się firmy, które potrzebują strategicznego wsparcia HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji.",
     "Zespoły, które szybko potrzebują konkretnych specjalistów – IT, finanse, HR, operacje – krótko- lub długoterminowo.",
-    "Firmy, które chcą zatrudniać na stałe i szukają partnera do rekrutacji end-to-end.",
-    "Firmy, które budują zespoły zdalne w Polsce: wykwalifikowani specjaliści, lokalizacja w UE, niższe koszty.",
+    "Firmy, które chcą zatrudniać na stałe i potrzebują partnera prowadzącego cały proces rekrutacji.",
+    "Firmy, które wykorzystują wykwalifikowaną kadrę w Polsce i lokalizację w UE, by budować zespoły zdalne w opłacalny sposób.",
     "Zagraniczne firmy uruchamiające działalność w Polsce – od założenia spółki po zatrudnienie pierwszego lokalnego zespołu.",
-    "Międzynarodowe firmy, które potrzebują pomocy z polskim prawem podatkowym, regulacjami i strategią biznesową.",
+    "Międzynarodowe firmy, które potrzebują wsparcia w zakresie polskiego prawa podatkowego, zgodności z przepisami i strategii biznesowej.",
     "Firmy potrzebujące doświadczonych programistów, inżynierów lub tech leadów do projektów lub stałej pracy IT.",
     "–",
   ]),
   learnMoreLink: "Dowiedz się więcej",
   bestForLabel: "Dla kogo",
   notSureLabel: plComparisonNotSureLabel,
-  learnMoreButton: "Szczegóły",
+  learnMoreButton: "Dowiedz się więcej",
   legendYes: "Tak / w pełni w cenie",
   legendPartial: "Częściowo / na życzenie",
   legendNo: "Nie / nie dotyczy",

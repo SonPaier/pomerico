@@ -44,7 +44,7 @@ export default function IndustriesPage() {
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeader
             heading="Wszystkie branże"
-            subtitle="Usługi dopasowane do specyfiki branży."
+            subtitle="Rozwiązania dopasowane do specyfiki każdego sektora."
           />
           <ServiceCardGrid cards={allIndustryCards} linkLabel={plCardLinkLabel} />
         </div>

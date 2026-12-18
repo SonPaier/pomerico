@@ -18,7 +18,7 @@ export default function NotFound() {
             href="/"
             className="inline-flex items-center gap-2 rounded bg-primary-red px-6 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-primary-red/90"
           >
-            Strona główna
+            Wróć na stronę główną
           </Link>
           <Link
             href="/uslugi/"
@@ -30,7 +30,7 @@ export default function NotFound() {
             href="/kontakt/"
             className="inline-flex items-center gap-2 rounded border border-primary-blue px-6 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-primary-blue transition-colors hover:bg-primary-blue hover:text-white"
           >
-            Kontakt
+            Skontaktuj się z nami
           </Link>
         </div>
       </div>

@@ -89,8 +89,8 @@ export default function AboutUsPage() {
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeader
-            heading="Czym się zajmujemy?"
-            subtitle="Outsourcing HR, finansów, IT i operacji."
+            heading={"Czym się zajmujemy?\nZintegrowane rozwiązania biznesowe"}
+            subtitle="Kompleksowy outsourcing HR, finansów, IT i operacji."
           />
 
           {/* Naprzemienne karty */}
@@ -142,11 +142,11 @@ export default function AboutUsPage() {
                 Misja
               </h2>
               <p className="mx-auto mt-4 max-w-[340px] text-justify text-sm leading-relaxed text-dark/80 hyphens-auto [text-align-last:center]">
-                Z pełnym zaangażowaniem przygotowujemy <strong>elastyczne</strong>{" "}
+                Z pełnym zaangażowaniem oferujemy <strong>elastyczne</strong>{" "}
                 i <strong>skuteczne</strong>{" "}rozwiązania dopasowane do
-                sytuacji klienta. Budujemy długie relacje oparte na zaufaniu,
-                jasnej komunikacji i{" "}
-                <strong>odpowiedzialności</strong>. Dzięki temu nasi klienci
+                realiów naszych klientów. Budujemy długofalowe relacje oparte
+                na zaufaniu, przejrzystej komunikacji i{" "}
+                <strong>odpowiedzialności</strong> – dzięki temu nasi klienci
                 osiągają cele biznesowe <strong>szybciej</strong> i
                 skuteczniej.
               </p>
@@ -161,11 +161,12 @@ export default function AboutUsPage() {
                 Wizja
               </h2>
               <p className="mx-auto mt-4 max-w-[340px] text-justify text-sm leading-relaxed text-dark/80 hyphens-auto [text-align-last:center]">
-                Chcemy być pierwszym wyborem klientów, gdy szukają wsparcia
-                operacyjnego i strategicznego. Pracujemy na to{" "}
-                <strong>skutecznością i przewidywalnością</strong>.
-                Upraszczamy klientom złożone procesy, a problemy biznesowe
-                rozwiązujemy razem z nimi, jak partnerzy.
+                Być dla naszych klientów partnerem pierwszego wyboru zarówno
+                we wsparciu operacyjnym, jak i strategicznym – dzięki{" "}
+                <strong>naszej skuteczności i przewidywalności</strong>.
+                Tworzymy środowisko, w którym złożone procesy stają się dla
+                klientów proste, a wyzwania biznesowe rozwiązujemy w duchu
+                prawdziwego partnerstwa.
               </p>
             </div>
 
@@ -216,7 +217,7 @@ export default function AboutUsPage() {
             href="/kontakt/"
             className="mt-8 inline-block rounded bg-primary-red px-8 py-3 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-opacity hover:opacity-90"
           >
-            POROZMAWIAJ Z EKSPERTEM
+            UZYSKAJ PORADĘ EKSPERTA
           </Link>
         </div>
       </section>
@@ -225,6 +226,7 @@ export default function AboutUsPage() {
       <TestimonialCarousel
         testimonials={aboutTestimonials}
         {...plTestimonialCarouselProps}
+        heading="Co mówią nasi klienci"
       />
 
       {/* Case studies */}

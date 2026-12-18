@@ -4,7 +4,7 @@ import type { ContentSectionData } from "@pomerico/content";
 export const aiInYourBackOffice: ContentSectionData = {
   heading: "AI w Twoim back office",
   paragraphs: [
-    "Praca w finansach i HR jest pełna powtarzalnych kroków: faktury, uzgodnienia, raporty i dokumenty onboardingowe. Opisujemy te kroki, szacujemy, gdzie AI może pomóc, i prowadzimy pilotaż w Twoich systemach. Jeśli w tym czasie potrzebujesz dodatkowych rąk do pracy, możemy zapewnić zespół do obsługi procesu.",
+    "Praca w finansach i HR jest pełna powtarzalnych czynności: faktury, uzgodnienia, raporty i dokumenty onboardingowe. Opisujemy te czynności, szacujemy, gdzie AI może pomóc, i prowadzimy pilotaż w Twoich systemach. Jeśli w międzyczasie potrzebujesz dodatkowych rąk do pracy, możemy zapewnić ludzi do obsługi procesu.",
   ],
   link: { label: "Zobacz transformację AI", href: "/uslugi/transformacja-ai/" },
 };

@@ -14,15 +14,15 @@ export const accountsPayableOnboardingMistakes = {
   featuredImage: "/images/accounts-payable-onboarding-mistakes.webp",
   featuredImageAlt:
     "Dwie osoby z zespołu wspólnie sprawdzają fakturę przy biurku w biurze",
-  content: `<p>Kieruję zespołem Accounts Payable i jedno wiem na pewno: pierwsze tygodnie nowej osoby w zespole kształtują jakość jej pracy na wiele miesięcy – a często na lata.</p>
-<p>W poprzednim artykule pisałam o tym, <a href="/blog/rekrutacja-do-zespolu-accounts-payable/">na co zwracam uwagę, rekrutując do zespołu AP</a>. Zatrudnienie właściwej osoby to jednak tylko połowa sukcesu. Ten tekst dotyczy drugiej połowy: błędów, które najczęściej widzę w onboardingu w AP, i tego, co u nas sprawdza się zamiast nich.</p>
+  content: `<p>Kieruję zespołem Accounts Payable i jedno jest dla mnie zupełnie jasne: pierwsze tygodnie nowej osoby w zespole kształtują jakość jej pracy na wiele miesięcy – a często na lata.</p>
+<p>W poprzednim artykule pisałam o tym, <a href="/blog/rekrutacja-do-zespolu-accounts-payable/">na co zwracam uwagę, rekrutując do zespołu AP</a>. Zatrudnienie właściwej osoby to jednak tylko połowa zadania. Ten tekst dotyczy drugiej połowy: błędów, które najczęściej widzę w onboardingu w AP, i tego, co u nas sprawdza się zamiast nich.</p>
 
 <h2>Błąd 1: Onboarding skupiony wyłącznie na narzędziach</h2>
-<p>Nowa osoba dostaje dostępy do systemów, konto e-mail, może krótkie szkolenie z ERP – i na tym koniec. Problem w tym, że AP to nie tylko „wklepywanie faktur”. To rozumienie, jak dokumenty przepływają przez całą organizację: kto co akceptuje, dlaczego dany dostawca ma inne terminy płatności i jak wygląda proces wyjaśniania rozbieżności.</p>
+<p>Nowa osoba dostaje dostępy do systemów, konto e-mail, może krótkie szkolenie z ERP – i na tym koniec. Problem w tym, że AP to nie tylko „wklepywanie faktur”. To rozumienie, jak dokumenty przepływają przez całą organizację: kto co akceptuje, dlaczego dany dostawca ma inne terminy płatności i jak działa proces wyjaśniania sporów.</p>
 <h3>Co sprawdza się u nas</h3>
 <p>Łączymy szkolenie techniczne z kontekstem biznesowym: krótkie spotkania z działem zakupów, controllingiem i kluczowymi partnerami wewnętrznymi pozwalają nowej osobie zrozumieć, dlaczego proces wygląda tak, a nie inaczej.</p>
 
-<h2>Błąd 2: Brak wyznaczonego opiekuna lub mentora</h2>
+<h2>Błąd 2: Brak jasno wyznaczonego opiekuna lub mentora</h2>
 <p>Rzucenie nowej osoby na głęboką wodę bez wskazanej osoby kontaktowej frustruje obie strony. Jako liderka jestem zasypywana drobnymi pytaniami, a nowa osoba czuje się zagubiona.</p>
 <h3>Co sprawdza się u nas</h3>
 <p>Na pierwsze 4–6 tygodni przydzielamy mentora – doświadczoną osobę z zespołu. To wyraźnie skraca czas dochodzenia do samodzielności i zdejmuje ze mnie pytania czysto operacyjne. Warto też wskazać osoby kontaktowe dla poszczególnych działów lub krajów – razem z ich zastępcami.</p>
@@ -42,17 +42,17 @@ export const accountsPayableOnboardingMistakes = {
 <h3>Co sprawdza się u nas</h3>
 <p>Naszym standardem stała się krótka checklista dostępów przekazywana pierwszego dnia. Na przykład:</p>
 <ul>
-<li><strong>System zgłoszeniowy (ticketowy)</strong> – do zgłaszania problemów technicznych, kierowania pytań do innych działów (np. IT, zakupów) i śledzenia spraw, których nie da się rozwiązać od ręki.</li>
-<li><strong>Bankowość elektroniczna</strong> – do podglądu i realizacji płatności, sprawdzania statusu przelewów i weryfikacji sald na rachunkach firmy.</li>
+<li><strong>System zgłoszeniowy</strong> – do zgłaszania problemów technicznych, kierowania pytań do innych działów (np. IT, zakupów) i śledzenia spraw, których nie da się rozwiązać od ręki.</li>
+<li><strong>Portal bankowości elektronicznej</strong> – do podglądu i realizacji płatności, sprawdzania statusu przelewów i weryfikacji sald na rachunkach firmy.</li>
 <li><strong>Narzędzie do weryfikacji danych dostawców</strong> – do sprawdzania numerów rachunków bankowych, statusu VAT i innych danych rejestrowych dostawcy przed akceptacją płatności.</li>
 <li><strong>ERP / system księgowy</strong> – główne narzędzie do rejestrowania i księgowania faktur, wprowadzania zamówień zakupu i prowadzenia obiegu akceptacji.</li>
 </ul>
 <p>Dzięki temu nowa osoba od pierwszego dnia wie, gdzie czego szukać, zamiast uczyć się tego metodą prób i błędów.</p>
 
 <h2>Błąd 6: Brak wprowadzenia w rytm pracy zespołu</h2>
-<p>Codzienne przetwarzanie faktur to jedno, ale AP ma też swój własny rytm: zamknięcie miesiąca, zamknięcie roku, okresy szczytowe (np. koniec kwartału) i dni, w których priorytety nagle się zmieniają. Jeśli nowa osoba nie zna tego rytmu, łatwo może w środku zamknięcia miesiąca zajmować się zadaniami, które mogłyby poczekać – i przeoczyć coś, co akurat w tym momencie jest pilne.</p>
+<p>Codzienne przetwarzanie faktur to jedno, ale AP ma też swój własny rytm: zamknięcie miesiąca, zamknięcie roku, okresy szczytowe (np. koniec kwartału) i dni, w których priorytety nagle się zmieniają. Jeśli nowa osoba nie zna tego rytmu, łatwo może w środku zamknięcia miesiąca zajmować się zadaniami, które mogłyby poczekać – i przeoczyć coś, co akurat w tym momencie jest kluczowe.</p>
 <h3>Co sprawdza się u nas</h3>
-<p>W pierwszych tygodniach pokazuję nowej osobie kalendarz zespołu na najbliższe miesiące: kiedy przypada zamknięcie miesiąca, jak wygląda zamknięcie roku, które zadania mają wtedy priorytet, a które można przesunąć. Uczy się nie tylko tego, co robić, ale też kiedy ma to znaczenie – dzięki temu już w pierwszych tygodniach pracuje sprawniej.</p>
+<p>W pierwszych tygodniach pokazuję nowej osobie kalendarz zespołu na najbliższe miesiące: kiedy przypada zamknięcie miesiąca, jak wygląda zamknięcie roku, które zadania mają wtedy priorytet, a które można przesunąć. Uczy się nie tylko tego, co robić, ale też kiedy ma to znaczenie – a to przekłada się na realną efektywność już od pierwszych tygodni.</p>
 
 <h2>Błąd 7: Feedback, który przychodzi za późno</h2>
 <p>Jeśli błędy nowej osoby są poprawiane dopiero przy zamknięciu miesiąca, informacja zwrotna przychodzi za późno, żeby cokolwiek zmienić – a ten sam błąd mógł się już powtórzyć kilkanaście razy.</p>
@@ -67,7 +67,7 @@ export const accountsPayableOnboardingMistakes = {
 <li>Zwiększaj odpowiedzialność krok po kroku – od powtarzalnych faktur po przypadki wielowalutowe, spory i korekty.</li>
 <li>Pierwszego dnia przekaż checklistę dostępów: system zgłoszeniowy, bankowość elektroniczna, narzędzie do weryfikacji dostawców, ERP.</li>
 <li>Przeprowadź nową osobę przez kalendarz zespołu: zamknięcie miesiąca, zamknięcie roku i okresy szczytowe.</li>
-<li>W pierwszym miesiącu rozmawiaj z nową osobą co tydzień.</li>
+<li>W pierwszym miesiącu prowadź cotygodniowe rozmowy z nową osobą.</li>
 </ul>
 
 <h2>Podsumowanie</h2>
@@ -79,7 +79,7 @@ export const accountsPayableOnboardingMistakes = {
         question:
           "Jak wygląda pierwszy miesiąc onboardingu w Accounts Payable?",
         answer:
-          "W naszym zespole nowa osoba przez pierwsze dwa tygodnie pracuje według planu rozpisanego dzień po dniu, przez pierwsze 4–6 tygodni współpracuje z mentorem, a przez cały pierwszy miesiąc ma cotygodniowe rozmowy podsumowujące. Zakres odpowiedzialności rośnie stopniowo – od prostych, powtarzalnych przypadków po bardziej złożone.",
+          "W naszym zespole nowa osoba przez pierwsze dwa tygodnie pracuje według planu rozpisanego dzień po dniu, przez pierwsze 4–6 tygodni współpracuje z mentorem, a przez cały pierwszy miesiąc ma cotygodniowe rozmowy kontrolne. Zakres odpowiedzialności rośnie stopniowo – od prostych, powtarzalnych przypadków po bardziej złożone.",
       },
       {
         question: "Co powinna zawierać checklista onboardingu w AP?",
@@ -95,5 +95,5 @@ export const accountsPayableOnboardingMistakes = {
     ],
   },
   contentAfterFaq: `<h2>Budujesz lub rozbudowujesz zespół AP w Polsce?</h2>
-<p>W Pomerico Group pomagamy międzynarodowym firmom budować zespoły finansowe w Polsce – poprzez <a href="/oferta/agencja-rekrutacyjna/">rekrutację specjalistów finansowych</a> oraz <a href="/uslugi/outsourcing-finansow-i-ksiegowosci/">outsourcing finansów i księgowości</a>, w tym specjalistów Accounts Payable. Jeśli Twój dział AP działa pod presją, przeczytaj artykuł <a href="/blog/accounts-payable-pod-presja/">Accounts Payable pod presją</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a> z naszym zespołem.</p>`,
+<p>W Pomerico Group pomagamy międzynarodowym firmom budować zespoły finansowe w Polsce – poprzez <a href="/oferta/agencja-rekrutacyjna/">rekrutację do działów finansowych</a> oraz <a href="/uslugi/outsourcing-finansow-i-ksiegowosci/">outsourcing finansów i księgowości</a>, w tym specjalistów Accounts Payable. Jeśli Twój dział AP działa pod presją, przeczytaj artykuł <a href="/blog/accounts-payable-pod-presja/">Accounts Payable pod presją</a> lub <a href="/kontakt/#book-consultation">umów bezpłatną konsultację</a> z naszym zespołem.</p>`,
 };

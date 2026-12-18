@@ -9,7 +9,7 @@ import { BlogPostTemplate } from "@pomerico/ui";
 const SLUG = "jak-skuteczniej-rekrutowac";
 const TITLE = "Jak rekrutować skuteczniej | Pomerico";
 const DESCRIPTION =
-  "Jak rekrutować skuteczniej: dobór narzędzi, Direct Search, profil kandydata, onboarding i niska rotacja. Praktyczne wskazówki HR od Pomerico Group.";
+  "Praktyczne sposoby na skuteczniejszą rekrutację – od zdefiniowania roli i pozyskiwania kandydatów po onboarding i retencję. Eksperckie porady HR od Pomerico Group.";
 
 export const metadata: Metadata = withOgImage({
   title: { absolute: TITLE },

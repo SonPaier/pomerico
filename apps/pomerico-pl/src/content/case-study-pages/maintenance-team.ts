@@ -6,36 +6,36 @@ export const data: CaseStudyPageData = {
   slug: "zespol-utrzymania-ruchu-magazyn",
   title: "Budowa interdyscyplinarnego zespołu utrzymania ruchu dla zautomatyzowanego magazynu",
   metaDescription:
-    "Jak Pomerico zbudowało od zera 35-osobowy zespół utrzymania ruchu dla zautomatyzowanego magazynu SSI Schäfer w 3 miesiące, o połowę szybciej niż planowano.",
+    "Jak Pomerico zbudowało od zera 35-osobowy zespół utrzymania ruchu dla zautomatyzowanego magazynu SSI Schäfer w zaledwie 3 miesiące – w połowie planowanego czasu.",
   industry: "Intralogistyka / magazynowanie",
   client: "SSI Schäfer",
   image: "/images/ssi-schaefer-case-study-logo.png",
 
-  goal: `<p><strong>SSI Schäfer</strong>, światowy lider rozwiązań intralogistycznych, powierzył nam strategiczne zadanie: zbudować od podstaw zespół Działu Utrzymania Ruchu w miejscu, gdzie trudno o kandydatów – w Bolesławcu (Osła), tuż obok nowo otwartego magazynu Amazon. Liczyła się szybkość, ale też bardzo dokładne dopasowanie kompetencji. Było to zadanie typu greenfield: zupełnie nowe, zautomatyzowane centrum dystrybucyjne na Dolnym Śląsku, brak istniejącego zespołu i termin uruchomienia narzucony przez klienta końcowego.</p>
-<p>Dla klienta był to projekt krytyczny: każde opóźnienie groziło wysokimi karami umownymi ze strony klienta końcowego.</p>
-<p>Mieliśmy w krótkim czasie zbudować w pełni sprawny i stabilny zespół.</p>`,
+  goal: `<p><strong>SSI Schäfer</strong>, światowy lider rozwiązań intralogistycznych, powierzył nam strategiczne zadanie zbudowania od podstaw zespołu Działu Utrzymania Ruchu w lokalizacji o ograniczonej dostępności kandydatów – w Bolesławcu (Osła), tuż obok nowo otwartego magazynu Amazon. Projekt wymagał nie tylko szybkości, ale też wyjątkowej precyzji w dopasowaniu kompetencji. Było to zadanie typu greenfield: zupełnie nowe, zautomatyzowane centrum dystrybucyjne na Dolnym Śląsku, brak istniejącego zespołu i termin uruchomienia wyznaczony przez klienta końcowego.</p>
+<p>Z perspektywy klienta było to przedsięwzięcie krytyczne – każde opóźnienie mogło skutkować wysokimi karami umownymi nałożonymi przez klienta końcowego.</p>
+<p>Naszą misją było zbudowanie w krótkim czasie w pełni sprawnego i stabilnego zespołu.</p>`,
 
-  challenges: `<p>Projekt wymagał zatrudnienia ponad <b>25 specjalistów w ciągu zaledwie kilku miesięcy</b>. Klient podkreślał, że zespół nie może być jednorodny pod względem kompetencji. Oczekiwał zespołu zróżnicowanego technicznie, który połączy:</p>
+  challenges: `<p>Projekt wymagał zatrudnienia ponad <b>25 specjalistów w ciągu zaledwie kilku miesięcy</b>. Klient podkreślał, że zespół nie powinien być jednorodny pod względem kompetencji. Wręcz przeciwnie – oczekiwał od nas zbudowania zróżnicowanej technicznie struktury, łączącej:</p>
 <ul>
 <li>mechaników i elektromechaników,</li>
 <li>techników serwisu urządzeń technicznych,</li>
 <li>specjalistów z kompetencjami z zakresu IT i automatyki przemysłowej.</li>
 </ul>
-<p>Nasza przewaga polegała na tym, że umieliśmy znaleźć kandydatów, którzy mieli praktyczne doświadczenie w utrzymaniu fizycznej infrastruktury technicznej, a do tego potrafili obsługiwać systemy wspierające pracę zautomatyzowanego magazynu – takie jak systemy sterowania, komunikacja maszynowa, rozwiązania klasy WMS i interfejsy HMI.</p>`,
+<p>Wartością dodaną, którą wnieśliśmy, była umiejętność pozyskania kandydatów, którzy nie tylko mieli praktyczne doświadczenie w utrzymaniu fizycznej infrastruktury technicznej, ale potrafili też obsługiwać systemy wspierające pracę zautomatyzowanego magazynu – takie jak systemy sterowania, komunikacja maszynowa, rozwiązania klasy WMS i interfejsy HMI.</p>`,
 
   approach: `<ul>
 <li>Przeprowadziliśmy <b>ogólnopolską kampanię rekrutacyjną</b>, wykorzystując zarówno kanały online, jak i offline.</li>
 <li>Zorganizowaliśmy <b>rozmowy rekrutacyjne na miejscu w Bolesławcu</b>, koordynując je bezpośrednio z przedstawicielami SSI Schäfer.</li>
 <li>Przeprowadziliśmy <b>finalną selekcję kandydatów wspólnie z klientem</b>.</li>
 </ul>
-<p>Cały proces rekrutacji zamknęliśmy w <b>3 miesiące</b> – w czasie o połowę krótszym od planowanego. Ostatecznie zespół rozrósł się do <b>35 osób</b>.</p>`,
+<p>Cały proces rekrutacji zakończyliśmy w <b>3 miesiące</b> – w połowie planowanego czasu. Ostatecznie zespół rozrósł się do <b>35 osób</b>.</p>`,
 
   results: `<ul>
-<li>Zatrudniliśmy zespół z pełnym zakresem kompetencji technicznych – od klasycznych specjalistów utrzymania ruchu po ekspertów integrujących urządzenia fizyczne z warstwą IT i automatyki.</li>
-<li>W pierwszym roku rotacja pracowników wyniosła 0% – z zespołu odeszła tylko jedna osoba.</li>
-<li>Dzięki sprawnej współpracy i dobrej organizacji klient uniknął kar umownych, a zespół rozpoczął pracę jeszcze przed pełnym uruchomieniem magazynu. Centrala SSI Schäfer oceniła projekt jako wzorcowy i zleciła Pomerico kolejne projekty.</li>
+<li>Udało się zatrudnić zespół z pełnym spektrum kompetencji technicznych – od klasycznych specjalistów utrzymania ruchu po ekspertów integrujących urządzenia fizyczne z warstwą IT i automatyki.</li>
+<li>W pierwszym roku z zespołu odeszła tylko jedna osoba – 34 z 35 specjalistów zostało w zespole.</li>
+<li>Dzięki efektywnej współpracy i precyzji operacyjnej klient uniknął kar umownych, a zespół rozpoczął pracę jeszcze przed pełnym uruchomieniem magazynu. Centrala SSI Schäfer oceniła projekt jako wzorcowy, co zaowocowało kolejnymi projektami realizowanymi z Pomerico.</li>
 </ul>
 <p><strong>Najważniejsze wnioski:</strong></p>
-<p>To case study pokazuje, że rekrutacja do zautomatyzowanych magazynów nie może ograniczać się do prostego podziału na „mechaników i elektryków”. W nowoczesnej intralogistyce kompetencje IT i znajomość systemów są równie ważne, bo ludzie muszą sprawnie współpracować z technologią.</p>
-<p>Dobrze rozumieliśmy oczekiwania klienta, znaliśmy branżę i działaliśmy na miejscu. Dlatego klient dostał nie tylko zespół, ale <b>realne korzyści operacyjne, które przełożyły się na jego wyniki biznesowe</b>.</p>`,
+<p>To case study pokazuje, że rekrutacja do zautomatyzowanych magazynów nie może ograniczać się do prostego podziału na „mechaników i elektryków”. W nowoczesnej intralogistyce kompetencje IT i systemowe są równie kluczowe dla integracji ludzi z technologią.</p>
+<p>Dzięki dogłębnemu zrozumieniu oczekiwań klienta, wiedzy branżowej i lokalnemu zaangażowaniu Pomerico zapewniło nie tylko zespół, ale <b>realną wartość operacyjną, która przełożyła się na sukces biznesowy</b> klienta.</p>`,
 };

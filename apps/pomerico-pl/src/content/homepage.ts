@@ -7,50 +7,50 @@ export const homepageServiceCards: ServiceCard[] = [
   {
     icon: "/images/icon-person-growth-performance.png",
     heading: "Outsourcing finansów i księgowości",
-    description: "Sprawniej działające finanse, szybsze efekty, zgodność z przepisami i rzetelne raportowanie.",
+    description: "Usprawnione procesy finansowe, szybsze rezultaty, niezawodna zgodność z przepisami i rzetelne raportowanie.",
     href: "/uslugi/outsourcing-finansow-i-ksiegowosci/",
   },
   {
     icon: "/images/icon-handshake-partnership.png",
     heading: "Body leasing / staff augmentation",
-    description: "Powiększasz zespół, kiedy potrzebujesz. Specjaliści szybko i bez długoterminowych zobowiązań.",
+    description: "Elastyczne skalowanie zespołu, szybki dostęp do specjalistów, bez długoterminowych zobowiązań.",
     href: "/uslugi/wynajem-specjalistow/",
   },
   aiTransformationCard,
   {
     icon: "/images/icon-id-card-employer-of-record.png",
     heading: "Employer of Record (EOR)",
-    description: "Zatrudniasz za granicą zgodnie z lokalnymi przepisami i bez ryzyka. Płace i umowy bierzemy na siebie.",
+    description: "Zgodność z lokalnymi przepisami po naszej stronie, zatrudnianie za granicą bez ryzyka, obsługa płac i umów.",
     href: "/uslugi/eor/",
   },
   {
     icon: "/images/icon-globe-international-expansion.png",
     heading: "Outsourcing procesów biznesowych (BPO)",
-    description: "Sprawniejsze procesy i niższe koszty operacyjne. Ty skupiasz się na swoim głównym biznesie.",
+    description: "Usprawnione procesy biznesowe, niższe koszty operacyjne, koncentracja na podstawowej działalności.",
     href: "/uslugi/bpo/",
   },
   {
     icon: "/images/icon-recruitment-talent-search.png",
     heading: "Usługi rekrutacyjne / RPO",
-    description: "Szybsza rekrutacja i dostęp do wykwalifikowanych kandydatów. Prowadzimy cały proces od A do Z.",
+    description: "Szybszy proces zatrudniania, dostęp do wykwalifikowanych kandydatów, rekrutacja prowadzona od początku do końca.",
     href: "/oferta/agencja-rekrutacyjna/",
   },
   {
     icon: "/images/icon-shield-employer-compliance.png",
     heading: "Wejście na rynek polski",
-    description: "Znamy polski rynek. Przygotujemy stronę prawną i kadrową, żeby start poszedł szybko.",
+    description: "Znajomość lokalnego rynku, przygotowanie formalności prawnych i kadrowych, szybka ekspansja do Polski.",
     href: "/uslugi/wejscie-na-rynek-polski/",
   },
   {
     icon: "/images/icon-hr-team-search.png",
     heading: "Outsourcing i doradztwo HR",
-    description: "Wspieramy HR od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji.",
+    description: "Strategiczne wsparcie HR – od rekrutacji, przez utrzymanie pracowników, po rozwój organizacji.",
     href: "/oferta/hr-outsourcing/",
   },
   {
     icon: "/images/icon-workflow-process-automation.png",
     heading: "Nearshoring w Polsce",
-    description: "Budujesz zespół w Polsce: wykwalifikowani specjaliści, lokalizacja w UE i niższe koszty.",
+    description: "Wykorzystaj wykwalifikowaną kadrę w Polsce i lokalizację w UE, aby prowadzić opłacalny nearshoring.",
     href: "/uslugi/nearshoring/",
   },
 ];
@@ -61,27 +61,27 @@ export const whyPomericoCards: ServiceCard[] = [
   {
     icon: "/images/icon-effectiveness-employee-growth.png",
     heading: "Skuteczność",
-    description: "92,4% projektów realizujemy na czas. W wielu zespołach rotacja wynosi 0%.",
+    description: "92,4% projektów zrealizowanych na czas. W wielu zespołach rotacja utrzymuje się na poziomie 0%.",
   },
   {
     icon: "/images/icon-umbrella-cost-efficiency.png",
     heading: "Efektywność kosztowa",
-    description: "Ograniczamy zbędne wydatki i koszty nietrafionych rekrutacji.",
+    description: "Ograniczamy zbędne wydatki i minimalizujemy koszty nietrafionych decyzji rekrutacyjnych.",
   },
   {
     icon: "/images/icon-cost-reduction-optimization.png",
     heading: "Szybkość",
-    description: "Pierwsi kandydaci w 48 godzin. Kompletny zespół w 2–4 tygodnie.",
+    description: "Pierwsi kandydaci w ciągu 48 godzin. Kompletny zespół gotowy do pracy w 2–4 tygodnie.",
   },
   {
     icon: "/images/icon-magnifier-quality-assurance.png",
-    heading: "Gwarancja rezultatów",
-    description: "Bierzemy tylko te projekty, które możemy zrobić naprawdę dobrze.",
+    heading: "Gwarantowane rezultaty",
+    description: "Podejmujemy się wyłącznie projektów, które możemy zrealizować na najwyższym poziomie.",
   },
   {
     icon: "/images/icon-comprehensive-support-umbrella.png",
-    heading: "Wszystko w jednym miejscu",
-    description: "Rekrutacja, HR, finanse i doradztwo u jednego partnera.",
+    heading: "Kompleksowe wsparcie",
+    description: "Od rekrutacji, przez HR i finanse, po doradztwo – jeden partner we wszystkich obszarach, których potrzebujesz.",
   },
   {
     icon: "/images/icon-shield-trusted-by-candidates.png",
@@ -96,7 +96,7 @@ export const whyPomericoCards: ServiceCard[] = [
   {
     icon: "/images/icon-handshake-partnership-reliability.png",
     heading: "Partnerstwo i niezawodność",
-    description: "Klienci zostają z nami na lata, bo jesteśmy uczciwi, elastyczni i w pełni zaangażowani.",
+    description: "Klienci zostają z nami na długo, bo cenią naszą uczciwość, elastyczność i pełne zaangażowanie.",
   },
 ];
 

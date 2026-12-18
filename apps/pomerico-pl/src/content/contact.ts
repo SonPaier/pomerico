@@ -3,7 +3,7 @@ import { companyLinkedin, phones } from "./shared";
 export const contactHero = {
   heading: "Kontakt z Pomerico – bezpłatna konsultacja",
   description:
-    "Napisz, z czym się mierzysz, a dopasujemy rozwiązanie do Twojej firmy. Konsultacja jest bezpłatna i bez zobowiązań, odpowiadamy w ciągu 24 godzin.",
+    "Opisz swoje wyzwanie, a zaprojektujemy rozwiązanie dopasowane do Twojej firmy – nie odwrotnie. Bezpłatna konsultacja, bez zobowiązań, odpowiedź w ciągu 24 godzin.",
 };
 
 export const contactDetails = {

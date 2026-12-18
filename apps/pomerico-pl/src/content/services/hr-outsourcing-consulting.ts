@@ -4,26 +4,26 @@ export const data: ServicePageData = {
   slug: "hr-outsourcing-consulting",
   title: "Outsourcing i doradztwo HR",
   metaDescription:
-    "Outsourcing HR w Polsce: doradztwo HR, interim HR, koordynacja płac, offboarding i outplacement dla firm międzynarodowych. Umów bezpłatną rozmowę.",
+    "Outsourcing HR i usługi HR w Polsce: doradztwo, interim HR, koordynacja płac, offboarding i outplacement dla firm międzynarodowych.",
   hero: {
-    heading: "Outsourcing i doradztwo HR",
+    heading: "Outsourcing i doradztwo HR w Polsce",
     description:
-      "<p><b>Silniejsze zespoły, sprawniejsze procesy HR</b> i zatrudnianie bez obaw.<br/>Pomerico prowadzi pełny <b>outsourcing HR w Polsce</b>: doradztwo HR, interim HR management i HR contracting. Obejmujemy cały cykl życia pracownika, od rekrutacji i onboardingu po offboarding i outplacement. Pomagamy firmom lepiej zarządzać ludźmi, pracować sprawniej i skuteczniej pozyskiwać kandydatów.</p><p>Możesz skorzystać ze <b>strategicznego doradztwa HR</b>, czasowego wsparcia albo specjalisty HR, który pracuje w Twojej firmie. W każdym z tych modeli wnosimy wiedzę, procesy i narzędzia, które przyspieszają rozwój i zmniejszają ryzyko operacyjne.</p>",
+      "<p><b>Buduj silniejsze zespoły, usprawnij swoje procesy HR</b> i zatrudniaj bez obaw.<br/>Pomerico zapewnia pełny <b>outsourcing HR w Polsce</b>: doradztwo HR, tymczasowe kierownictwo HR (interim) i HR contracting – w całym cyklu życia pracownika, od rekrutacji i onboardingu po offboarding i outplacement. Pomagamy organizacjom usprawniać zarządzanie ludźmi, poprawiać wyniki i skuteczniej pozyskiwać talenty.</p><p>Niezależnie od tego, czy potrzebujesz <b>strategicznego wsparcia eksperckiego w HR</b>, czasowej pomocy HR, czy stałego specjalisty HR pracującego w Twojej firmie – <b>zapewniamy</b> wiedzę, procesy i narzędzia, które przyspieszają rozwój i ograniczają ryzyko operacyjne.</p>",
     iconList: [
-      { bold: "Uporządkowane procesy HR –", text: "Pomerico zarządza procesami HR, płacami i zgodnością z przepisami, a Twój zespół może zająć się strategią." },
-      { bold: "Szybsze pozyskiwanie talentów –", text: "Dzięki interim HR, doradztwu i HR contractingowi szybciej docierasz do najlepszych kandydatów." },
-      { bold: "HR, na którym można polegać –", text: "Prowadzimy HR fachowo, a zarządzanie ludźmi działa stabilnie i sprawnie." },
+      { bold: "Zoptymalizowane procesy HR –", text: "Pomerico zarządza procesami HR, płacami i zgodnością z przepisami, a Twój zespół może skupić się na inicjatywach strategicznych." },
+      { bold: "Szybsze pozyskiwanie talentów –", text: "Szybko docierasz do najlepszych kandydatów dzięki naszemu wsparciu interim HR, doradztwu i HR contractingowi." },
+      { bold: "Niezawodne działanie HR –", text: "Wszystkie działania HR prowadzimy profesjonalnie, co zapewnia stabilne, sprawne i wysokiej jakości zarządzanie ludźmi." },
     ],
     trustImage: "/images/pomerico-zaufany-partner-od-2015.webp",
   },
   benefits: [
-    { icon: "/images/icon-brain-knowledge-expertise.png", heading: "Niższa rotacja pracowników", description: "Dzięki przemyślanemu zarządzaniu talentami i systemom motywacyjnym." },
-    { icon: "/images/icon-handshake-business-partnership.png", heading: "Lepsze dopasowanie zespołu", description: "Dzięki starannemu planowaniu ścieżek kariery i rozwojowi dopasowanemu do każdej osoby. Pomerico łączy wszystkie funkcje HR w jednym miejscu, co upraszcza procesy i oszczędza Twój czas." },
+    { icon: "/images/icon-brain-knowledge-expertise.png", heading: "Niższa rotacja pracowników", description: "Dzięki skutecznym strategiom zarządzania talentami i systemom motywacyjnym." },
+    { icon: "/images/icon-handshake-business-partnership.png", heading: "Lepsze dopasowanie zespołu", description: "Dzięki precyzyjnemu planowaniu ścieżek kariery i indywidualnemu rozwojowi pracowników. Pomerico łączy wszystkie funkcje HR w jednym miejscu, co ogranicza złożoność i oszczędza Twój czas." },
     { icon: "/images/icon-id-card-employee-documentation.png", heading: "Większe zaangażowanie i efektywność", description: "Dzięki wdrożeniu narzędzi wzmacniających motywację i kulturę organizacyjną." },
-    { icon: "/images/icon-talent-acquisition-search.png", heading: "Doświadczeni eksperci HR", description: "Pracują z Tobą doświadczeni dyrektorzy HR i HR Business Partnerzy, którzy szybko wdrażają dobre rozwiązania i porządkują HR: wprowadzają strukturę, przejrzystość i dojrzałe procesy." },
+    { icon: "/images/icon-talent-acquisition-search.png", heading: "Dostęp do wsparcia ekspertów i know-how", description: "Dostęp do doświadczonych dyrektorów HR i HR Business Partnerów, którzy szybko wdrażają optymalne rozwiązania HR – zapewniamy specjalistów, którzy wnoszą do Twojego HR strukturę, przejrzystość i dojrzałość." },
   ],
   details: {
-    heading: "Co oferujemy",
+    heading: "Co oferujemy: usługi HR w Polsce",
     cards: [
       {
         icon: "/images/icon-person-growth-performance.png",
@@ -48,38 +48,38 @@ export const data: ServicePageData = {
       {
         icon: "/images/icon-brain-knowledge-expertise.png",
         heading: "AI w HR",
-        description: "Pomoc w przygotowaniu polityki AI i przegląd narzędzi HR, z których korzysta Twoja firma, z uwzględnieniem AI Act.",
+        description: "Pomoc w przygotowaniu polityki AI i przegląd narzędzi HR, z których korzysta Twoja firma, z uwzględnieniem unijnego AI Act.",
         link: { label: "AI Act w HR i rekrutacji", href: "/blog/ai-act-w-hr-i-rekrutacji/" },
       },
     ],
   },
   targetAudience: {
-    heading: "Dla kogo jest doradztwo i HR contracting?",
-    description: "Dla firm, które chcą mieć nowoczesne i skuteczne HR, rosnące razem z firmą, bez budowania wszystkiego od zera. Usługa jest skierowana do…",
+    heading: "Dla kogo jest doradztwo HR i HR contracting?",
+    description: "Dla firm, które chcą mieć nowoczesną, skuteczną i skalowalną funkcję HR – bez budowania wszystkiego od zera. Usługa jest skierowana do…",
     items: [
       { bold: "Szybko rosnących firm, którym brakuje struktury HR –", text: "Startupów, scale-upów i nowych jednostek biznesowych, które potrzebują: onboardingu, procesów rekrutacyjnych, opisów stanowisk, dokumentacji HR, ram kultury organizacyjnej i systemów zaangażowania." },
-      { bold: "Organizacji bez własnego HR lub z przeciążonym działem HR –", text: "Przejmujemy obsługę kadrową, a zarząd ma czas na strategię." },
-      { bold: "Firm z problemem jakości rekrutacji lub wysokiej rotacji –", text: "Pomerico usuwa przyczynę problemu. Pomagają w tym: ocena behawioralna, analiza dopasowania kulturowego, lepszy sourcing i przebudowa procesów HR." },
-      { bold: "Firm szukających specjalistów HR na czas określony lub do projektów –", text: "Gdy wsparcie HR jest potrzebne od zaraz: zastępstwa macierzyńskie, wypalenie w zespole HR, szczyty rekrutacyjne, projekty transformacyjne." },
+      { bold: "Organizacji bez własnego HR lub z przeciążonym działem HR –", text: "Przejmujemy obsługę HR, a kadra zarządzająca zyskuje czas na strategię." },
+      { bold: "Firm, które mają problem z jakością rekrutacji lub wysoką rotacją –", text: "Pomerico specjalizuje się w usuwaniu źródła problemu poprzez: ocenę behawioralną, analizę dopasowania kulturowego, lepszy sourcing i przebudowę procesów HR." },
+      { bold: "Firm szukających specjalistów HR na czas określony lub do projektów –", text: "Na sytuacje, w których wsparcie HR jest potrzebne od zaraz: zastępstwa macierzyńskie, wypalenie w zespole HR, szczyty rekrutacyjne, projekty transformacyjne." },
       { bold: "Firm rozbudowujących zespoły IT, finansów, operacji lub sprzedaży –", text: "Budujemy procesy rekrutacji i onboardingu, które zapobiegają wąskim gardłom i nietrafionym zatrudnieniom." },
-      { bold: "Liderów, którzy chcą, żeby HR planowało, a nie tylko reagowało –", text: "Pomerico pomaga ustalić: strategię personalną, model przywództwa, systemy oceny, ścieżki rozwoju i sukcesji." },
+      { bold: "Liderów, którzy chcą strategicznego, a nie reaktywnego HR –", text: "Pomerico pomaga ustalić: strategię personalną, model przywództwa, systemy oceny, ścieżki rozwoju i sukcesji." },
       { bold: "Firm potrzebujących wsparcia przy offboardingu i outplacemencie –", text: "Przy restrukturyzacji, redukcji zatrudnienia czy zamknięciu lokalizacji w Polsce planujemy i prowadzimy tę część zmiany, która dotyczy ludzi: zgodne z prawem rozstania, jasną komunikację i programy outplacementu, które chronią wizerunek pracodawcy i morale zespołu, który zostaje." },
     ],
   },
   tagline: {
-    preheading: "Twój zewnętrzny dział HR",
+    preheading: "Twój rozszerzony dział HR",
     heading: "Chcesz uprościć HR w swojej firmie?",
-    description: "Pomerico elastycznie, fachowo i zgodnie z przepisami zajmuje się rekrutacją, płacami i obsługą pracowników, a Twój zespół może skupić się na tym, co najważniejsze.",
+    description: "Elastycznie, fachowo i w pełni zgodnie z przepisami – Pomerico zajmuje się rekrutacją, płacami i zarządzaniem pracownikami, a Twój zespół może skupić się na tym, co najważniejsze.",
   },
   process: {
     heading: "Proces współpracy",
     steps: [
-      { number: "01.", heading: "Analiza i diagnoza", description: "Analizujemy Twoje problemy, strukturę, potrzeby rekrutacyjne i obecne procesy HR. Dostajesz jasną diagnozę i plan działań HR dla Twojej firmy." },
-      { number: "02.", heading: "Określenie zakresu i wybór modelu", description: "Doradztwo HR (projekty i wsparcie strategiczne), HR contracting (specjaliści na żądanie), HR hybrydowy (stałe wsparcie + specjaliści). Ustalamy zakres, liczbę godzin, KPI i częstotliwość raportowania." },
-      { number: "03.", heading: "Dobór i weryfikacja specjalistów", description: "Starannie wybieramy i sprawdzamy specjalistów HR: profilowanie behawioralne, ocena dopasowania kulturowego i pogłębiona ocena kompetencji. Do Ciebie trafiają tylko eksperci, którzy pasują do Twojej organizacji." },
-      { number: "04.", heading: "Wdrożenie i uruchomienie HR", description: "Zaczynamy od razu: rozwiązujemy pilne problemy, porządkujemy procesy, przygotowujemy dokumentację, wdrażamy narzędzia i usprawniamy rekrutację. Już po kilku tygodniach widzisz mierzalną poprawę." },
+      { number: "01.", heading: "Analiza i diagnoza", description: "Analizujemy Twoje problemy, strukturę, potrzeby rekrutacyjne i obecne procesy HR. Otrzymujesz jasną diagnozę i plan HR dopasowany do Twojej firmy." },
+      { number: "02.", heading: "Określenie zakresu i wybór modelu", description: "Doradztwo HR (projekty i wsparcie strategiczne), HR contracting (specjaliści na żądanie), HR hybrydowy (stałe wsparcie + specjaliści). Dopasowujemy zakres, liczbę godzin, KPI i częstotliwość raportowania." },
+      { number: "03.", heading: "Dobór i weryfikacja specjalistów", description: "Starannie wybieramy i weryfikujemy specjalistów HR za pomocą profilowania behawioralnego, oceny dopasowania kulturowego i pogłębionej oceny kompetencji, aby trafiali do Ciebie wyłącznie eksperci idealnie dopasowani do Twojej organizacji." },
+      { number: "04.", heading: "Wdrożenie i uruchomienie HR", description: "Zaczynamy pracę od razu i skupiamy się na tym, aby: rozwiązać pilne problemy, uporządkować procesy, przygotować dokumentację, wdrożyć narzędzia i usprawnić przebieg rekrutacji. Już po kilku tygodniach widzisz mierzalną poprawę." },
       { number: "05.", heading: "Bieżące wsparcie HR, raportowanie i monitoring KPI", description: "Regularnie raportujemy m.in.: skuteczność rekrutacji, retencję, efektywność, zaangażowanie i sprawność procesów. Zawsze wiesz, co dzieje się w obszarze zarządzania ludźmi." },
-      { number: "06.", heading: "Rozwój i długoterminowa współpraca", description: "Wraz z rozwojem firmy dostosowujemy strukturę HR: więcej procesów, programy talentowe, zaawansowana analityka HR, rozwój przywództwa, planowanie sukcesji. Masz dobrze poukładane HR bez kosztów budowania go od zera u siebie." },
+      { number: "06.", heading: "Skalowanie i długoterminowe partnerstwo", description: "Wraz z rozwojem firmy dostosowujemy strukturę HR: więcej procesów, programy talentowe, zaawansowana analityka HR, rozwój przywództwa, planowanie sukcesji. Zyskujesz dojrzałą funkcję HR bez kosztów budowania jej wewnętrznie." },
     ],
   },
   testimonials: [
@@ -110,23 +110,23 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Dlaczego warto powierzyć doradztwo HR firmie Pomerico?",
-    answer: "Bo łączymy akademicką wiedzę o HR z praktyką biznesową. Nie kończymy na doradztwie: wdrażamy zmiany, usprawniamy je i pokazujemy mierzalną poprawę."
+    answer: "Bo łączymy akademicką wiedzę o HR z praktyką biznesową. Nie tylko doradzamy – wdrażamy, optymalizujemy i dostarczamy mierzalną poprawę."
   },
   {
     question: "Jak HR contracting wspiera firmy bez własnego działu HR?",
-    answer: "W pełni przejmujemy obsługę HR – dokumentację, onboarding, polityki, proces rekrutacji, wsparcie pracowników i monitoring efektywności – więc masz sprawny dział HR, nie zatrudniając go u siebie."
+    answer: "W pełni przejmujemy obsługę HR – dokumentację, onboarding, polityki, proces rekrutacji, wsparcie pracowników i monitoring efektywności – dzięki czemu masz sprawnie działający dział HR bez zatrudniania pracowników wewnętrznie."
   },
   {
     question: "Jakie są korzyści z zewnętrznego konsultanta HR w porównaniu z zatrudnieniem wewnętrznym?",
     answer: "Od razu masz eksperta, nie czekasz na rekrutację, płacisz mniej, ograniczasz ryzyko związane z zatrudnieniem i korzystasz ze sprawdzonych metod i narzędzi HR, których używają specjaliści Pomerico."
   },
   {
-    question: "Które procesy HR można w pełni zlecić na zewnątrz?",
+    question: "Które procesy HR można w pełni zlecić na zewnątrz lub delegować?",
     answer: "Rekrutację, onboarding i offboarding, administrację kadrową, modele kompetencyjne, zarządzanie efektywnością, inicjatywy kulturowe, badania zaangażowania, dokumentację, audyty HR i systemy rozwoju talentów."
   },
   {
     question: "Czym różnią się doradztwo HR, HR contracting i interim HR?",
-    answer: "Doradztwo HR koncentruje się na analizie, projektowaniu i usprawnianiu procesów HR (onboarding, ocena pracownicza, rekrutacja, kultura, kompetencje). W HR contractingu specjalista HR pracuje w Twojej firmie na elastycznych zasadach. Interim HR to doświadczony lider HR (HR Manager, HRBP, Head of People), który czasowo zarządza funkcją HR w okresie wzrostu lub zmian organizacyjnych."
+    answer: "Doradztwo HR koncentruje się na analizie, projektowaniu i usprawnianiu procesów HR (onboarding, ocena pracownicza, rekrutacja, kultura, kompetencje). HR contracting zapewnia Ci stałego specjalistę HR, który pracuje w Twojej firmie na elastycznych zasadach. Interim HR to doświadczony lider HR (HR Manager, HRBP, Head of People), który czasowo zarządza funkcją HR w okresie wzrostu lub zmian organizacyjnych."
   },
   {
     question: "Kiedy warto zatrudnić specjalistę interim HR?",

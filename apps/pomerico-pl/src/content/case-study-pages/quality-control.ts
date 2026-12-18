@@ -4,15 +4,15 @@ export const seoTitle = "Kierownik kontroli jakości w kilka tygodni | Pomerico"
 
 export const data: CaseStudyPageData = {
   slug: "ekspert-kontroli-jakosci",
-  title: "Jak w kilka tygodni pozyskaliśmy eksperta ds. kontroli jakości",
+  title: "Jak w zaledwie kilka tygodni pozyskaliśmy eksperta ds. kontroli jakości",
   metaDescription:
-    "Jak Pomerico w kilka tygodni zrekrutowało Quality Control Managera dla Joong Won Poland – po tym, jak cztery inne agencje odmówiły realizacji zlecenia.",
+    "Jak Pomerico w ciągu kilku tygodni zrekrutowało Quality Control Managera dla Joong Won Poland – po tym, jak cztery inne agencje odrzuciły zlecenie.",
   industry: "Budownictwo przemysłowe",
   client: "Joong Won Poland",
   image: "/images/joong-won-poland-logo.png",
 
   goal: `<p>Joong Won Poland – spółka zależna międzynarodowej grupy specjalizującej się w instalacjach przemysłowych – zleciła nam rekrutację Quality Control Managera ze specjalizacją w instalacjach sanitarnych na potrzeby rozbudowy strategicznego zakładu przemysłowego w Polsce.</p>
-<p>Zatrudnienie było projektowe i ograniczone w czasie: około 1,5 roku, na czas prac budowlanych. Mieliśmy szybko dotrzeć do doświadczonego specjalisty, który zacznie pracę w krótkim terminie i poradzi sobie w wymagającym projekcie prowadzonym w szybkim tempie.</p>`,
+<p>Projekt był zadaniowy i ograniczony w czasie – zatrudnienie zaplanowano na około 1,5 roku (na czas trwania prac budowlanych). Naszym celem było szybkie dotarcie do doświadczonego specjalisty, który mógłby rozpocząć pracę w krótkim terminie i zaangażować się w wymagający projekt realizowany w dynamicznym środowisku.</p>`,
 
   challenges: `<ul>
 <li><b>Niszowa specjalizacja</b> – szukaliśmy kandydata z doświadczeniem w instalacjach sanitarnych w budownictwie przemysłowym i praktyczną znajomością dużych projektów inwestycyjnych.</li>
@@ -21,7 +21,7 @@ export const data: CaseStudyPageData = {
 <li><b>Dostępność kandydatów</b> – musieliśmy dotrzeć do specjalistów kończących obecne kontrakty, którzy mogliby zacząć pracę w ciągu <b>2–4 tygodni</b>.</li>
 </ul>`,
 
-  approach: `<p>Przygotowaliśmy <b>strategię rekrutacyjną opartą na kilku kanałach naraz</b>: bezpośrednim sourcingu, targetowanych kampaniach online i działaniach w środowisku branżowym.</p>
+  approach: `<p>Aby spełnić wymagania klienta, opracowaliśmy <b>wielowymiarową strategię rekrutacyjną</b>, łączącą bezpośredni sourcing, targetowane kampanie online i zaangażowanie w środowisku branżowym:</p>
 <p><b>Bezpośredni sourcing (direct search):</b></p>
 <ul>
 <li>Skupiliśmy się na dotarciu do wysoko wykwalifikowanych <b>kandydatów pasywnych</b> – osób, które nie szukały aktywnie nowej pracy, ale były otwarte na propozycje we właściwym momencie.</li>
@@ -30,7 +30,7 @@ export const data: CaseStudyPageData = {
 <p><b>Targetowana kampania online:</b></p>
 <ul>
 <li>Uruchomiliśmy <b>kampanię rekrutacyjną w mediach społecznościowych</b>, skierowaną konkretnie do specjalistów od instalacji sanitarnych.</li>
-<li>Reklamy trafiały na <b>urządzenia mobilne</b> kandydatów, w oparciu o kryteria zawodowe i lokalizacyjne.</li>
+<li>Reklamy trafiały na <b>urządzenia mobilne</b> kandydatów, na podstawie kryteriów zawodowych i lokalizacyjnych.</li>
 <li>Kampania wspierała też <b>employer branding</b>, budując rozpoznawalność marki klienta w tej niszowej grupie zawodowej.</li>
 </ul>
 <p><b>Działania offline i networking branżowy:</b></p>
@@ -38,19 +38,19 @@ export const data: CaseStudyPageData = {
 <li>Nawiązaliśmy współpracę z <b>uczelniami technicznymi i wykładowcami</b> specjalizującymi się w inżynierii sanitarnej, uzyskując od nich rekomendacje.</li>
 <li>Dotarliśmy do <b>specjalistów pracujących na zasadach freelance i kontraktowych</b>, przyzwyczajonych do krótkoterminowych projektów.</li>
 </ul>
-<p>Korzystaliśmy z <b>sieci poleceń</b>, żeby budować zaufanie, i otwarcie mówiliśmy o zakresie projektu, długości kontraktu i warunkach pracy.</p>
+<p>Wykorzystaliśmy <b>sieci poleceń</b>, aby budować zaufanie, przejrzyście informując o zakresie projektu, długości kontraktu i warunkach pracy.</p>
 <p><b>Dlaczego Pomerico?</b></p>
 <p>To zlecenie zostało wcześniej <b>odrzucone przez cztery inne agencje</b> ze względu na wysoki poziom trudności i ograniczenia czasowe. Klient próbował też rekrutować samodzielnie – bez powodzenia.</p>
 <p>Zagwarantowaliśmy (na piśmie) rozpoczęcie rekrutacji <b>w ciągu 24 godzin</b> – i dotrzymaliśmy słowa. Dzięki wiedzy technicznej, doświadczeniu i strategicznemu podejściu dotarliśmy do kandydatów, którzy przy tradycyjnej rekrutacji pozostaliby „niewidoczni”.</p>`,
 
-  results: `<p>Projekt się udał. Zatrudniony kandydat:</p>
+  results: `<p>Projekt zakończył się sukcesem – zatrudniony kandydat:</p>
 <ul>
 <li>posiadał wymagane uprawnienia i doświadczenie branżowe,</li>
 <li>mógł rozpocząć pracę <b>dokładnie wtedy, gdy klient tego potrzebował</b>,</li>
 <li>miał doświadczenie <b>zarówno w projektach przemysłowych, jak i publicznych</b> (np. rozbudowy szpitali, instalacje w fabrykach).</li>
 </ul>
-<p>Od początku w pełni rozumiał, że rola jest kontraktowa i ograniczona w czasie, a to było warunkiem powodzenia projektu.</p>
+<p>W pełni rozumiał, że rola jest ograniczona w czasie i ma charakter kontraktowy, co było kluczowe dla powodzenia projektu.</p>
 <p><strong>Najważniejsze wnioski:</strong></p>
-<p>Rekrutacja dla Joong Won pokazała, że nawet <b>krótkoterminowe, wysoko wyspecjalizowane projekty</b> wymagają działań na wielu poziomach: strategicznym, operacyjnym i doradczym, a do tego umiejętności zdobycia zaufania kandydatów.</p>
-<p>Dzięki <b>elastyczności, szybkiej reakcji i znajomości rynku</b> spełniliśmy wymagania klienta, a przy okazji wzmocniliśmy jego <b>markę pracodawcy</b> wśród inżynierów sanitarnych.</p>`,
+<p>Rekrutacja dla Joong Won pokazała, że nawet <b>krótkoterminowe, wysoko wyspecjalizowane projekty</b> wymagają szerokiego spektrum działań – strategicznych, operacyjnych i doradczych – połączonych z umiejętnością budowania zaufania kandydatów.</p>
+<p>Dzięki naszej <b>elastyczności, szybkości reagowania i znajomości rynku</b> nie tylko spełniliśmy wymagania klienta, ale też wzmocniliśmy jego <b>markę pracodawcy</b> w środowisku inżynierii sanitarnej.</p>`,
 };

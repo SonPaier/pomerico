@@ -14,7 +14,7 @@ export const accountsPayableProcessDocumentation = {
   featuredImage: "/images/procedury-accounts-payable-na-biurku.webp",
   featuredImageAlt:
     "Dokumentacja procedury accounts payable na biurku: segregatory, laptop z procedurą AP, checklista i schemat procesu",
-  content: `<p>Kiedy przejęłam zespół accounts payable, jedną z pierwszych rzeczy, o które poprosiłam, było pokazanie mi od A do Z, jak działa proces akceptacji faktur. Odpowiedź brzmiała mniej więcej tak: „No, to zależy, kto to robi”.</p>
+  content: `<p>Kiedy przejęłam zespół accounts payable, jedną z pierwszych rzeczy, jakie zrobiłam, była prośba, żeby ktoś pokazał mi od A do Z, jak działa proces akceptacji faktur. Odpowiedź brzmiała mniej więcej tak: „No, to zależy, kto to robi”.</p>
 <p>Zapytałam więc, czy jest to gdzieś spisane. Cisza. W końcu ktoś udostępnił mi plik Worda z 2020 roku. Połowa kroków była nieaktualna, a druga połowa opisywała system, z którego już nie korzystaliśmy.</p>
 <p>Wtedy zrozumiałam, że największym ryzykiem w naszym dziale nie są błędy księgowe. Jest nim wiedza, która istnieje wyłącznie w głowach ludzi.</p>
 
@@ -41,7 +41,7 @@ export const accountsPayableProcessDocumentation = {
 
 <h2>Archiwizacja to część procesu, a nie dodatek</h2>
 <p>Jest jeszcze jeden element, o którym łatwo zapomnieć, mówiąc o dokumentacji w AP. Chodzi nie tylko o instrukcje „jak to zrobić”, ale też o porządek we wszystkim, co proces po sobie zostawia. Faktura, e-mail z akceptacją, notatka podsumowująca ustalenia z dostawcą – to wszystko jest takim samym elementem procesu jak sama płatność, a mimo to często traktuje się to po macoszemu.</p>
-<p>Częściej, niż można by przypuszczać, akceptacje żyją w skrzynkach mailowych poszczególnych osób. Działa to do momentu, gdy trzeba odtworzyć historię płatności sprzed pół roku, a osoba, która ją zaakceptowała, właśnie przeszła do innego działu albo odeszła z firmy. Dziś mamy jasno określone, gdzie i w jakiej formie przechowywany jest każdy dokument uzasadniający księgowanie – faktura, akceptacja, korespondencja z dostawcą – tak aby każdy w zespole, a nie tylko osoba, która dokonała księgowania, mógł to odtworzyć w kilka minut.</p>
+<p>Częściej, niż można by przypuszczać, akceptacje zostają w skrzynkach mailowych poszczególnych osób. Wygląda to dobrze, dopóki ktoś nie musi do nich wrócić. Problem pojawia się, gdy trzeba odtworzyć historię płatności sprzed pół roku, a osoba, która ją zaakceptowała, właśnie przeszła do innego działu albo odeszła z firmy. Dziś mamy jasno określone, gdzie i w jakiej formie przechowywany jest każdy dokument uzasadniający księgowanie – faktura, akceptacja, korespondencja z dostawcą – tak aby każdy w zespole, a nie tylko osoba, która dokonała księgowania, mógł to odtworzyć w kilka minut.</p>
 <p>Przekłada się to bezpośrednio na przebieg audytu. Dobrze uporządkowana dokumentacja źródłowa sprawia, że gdy audytor prosi „proszę pokazać uzasadnienie tego księgowania”, odpowiadamy w kilka minut, a nie po kilku dniach przeszukiwania skrzynek i dysków. Widziałam obie sytuacje i różnica w tym, jak stresujący jest audyt dla całego zespołu, jest ogromna.</p>
 
 <h2>SOX w accounts payable to nie formalność do odhaczenia</h2>
@@ -61,7 +61,7 @@ export const accountsPayableProcessDocumentation = {
 </ul>
 
 <h2>To się po prostu opłaca</h2>
-<p>Dobra dokumentacja AP nie jest spektakularna. Nikt nie dostaje za nią nagrody i nie trafia ona do prezentacji dla zarządu. Ale to dzięki niej <a href="/blog/onboarding-w-dziale-accounts-payable/">onboarding nowej osoby w zespole</a> przebiega szybciej, zastępstwa urlopowe nie zamieniają się w chaos, a audyt nie staje się wykopaliskami archeologicznymi.</p>
+<p>Dobra dokumentacja AP nie jest spektakularna. Nikt nie dostaje za nią nagrody i nie trafia ona do prezentacji dla zarządu. Ale to dzięki niej <a href="/blog/onboarding-w-dziale-accounts-payable/">onboarding nowej osoby w zespole</a> przebiega szybciej, zastępstwa urlopowe nie zamieniają się w chaos, a audyt nie zamienia się w wykopaliska archeologiczne.</p>
 <p>Gdybym miała dać jedną radę zespołom, które dopiero zaczynają porządkować swoją dokumentację, brzmiałaby tak: nie próbujcie opisać wszystkiego naraz. Zacznijcie od procesu, który generuje najwięcej pytań lub błędów, i zróbcie z niego jedną dobrą, przetestowaną instrukcję. Reszta przyjdzie z czasem – ale ten pierwszy krok pokazuje zespołowi, że to naprawdę ma sens.</p>`,
   faq: {
     title: "FAQ: dokumentacja procesów accounts payable",
@@ -69,7 +69,7 @@ export const accountsPayableProcessDocumentation = {
       {
         question: "Jaka powinna być dobra instrukcja procesu AP?",
         answer:
-          "Napisana dla osoby, która wykonuje zadanie pierwszy raz, obejmująca wyjątki, a nie tylko standardowy przypadek, i krótka – po checklistę czy prosty schemat zespół sięga znacznie częściej niż po wielostronicową procedurę.",
+          "Jest napisana dla osoby, która wykonuje zadanie pierwszy raz, obejmuje wyjątki, a nie tylko standardowy przypadek, i jest krótka – po checklistę czy prosty schemat sięga się znacznie częściej niż po wielostronicową procedurę.",
       },
       {
         question: "Kto powinien pisać procedury AP?",

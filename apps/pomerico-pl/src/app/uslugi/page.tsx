@@ -53,7 +53,7 @@ export default function ServicesPage() {
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeader
             heading="Wszystkie usługi"
-            subtitle="Outsourcing, rekrutacja, zatrudnienie i doradztwo w Polsce."
+            subtitle="Kompleksowe usługi outsourcingowe na każdą potrzebę biznesową."
           />
           <ServiceCardGrid cards={allServiceCards} linkLabel={plCardLinkLabel} />
         </div>

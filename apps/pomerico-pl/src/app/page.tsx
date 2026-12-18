@@ -97,15 +97,16 @@ export default function Home() {
           <div className="max-w-2xl">
             <p className="mb-4 flex items-center gap-2 font-ui text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
               <span className="inline-block h-5 w-1 rounded bg-primary-red" />
-              BPO i outsourcing od 2015 roku
+              Najwyższa jakość usług BPO
             </p>
             <h1 className="font-heading text-4xl font-bold leading-tight text-white lg:text-6xl">
               Partner BPO w Polsce
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-white/80">
-              Z Gdańska prowadzimy outsourcing finansów i procesów biznesowych
-              (BPO) dla dużych firm z całego świata. Działamy międzynarodowo,
-              a polski rynek i przepisy znamy od podszewki.
+              Dostarczamy dopracowane w każdym szczególe usługi outsourcingu
+              finansów i outsourcingu procesów biznesowych. Wiodącym firmom
+              z całego świata dajemy globalną skalę połączoną z dogłębną
+              znajomością polskiego rynku.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
@@ -118,7 +119,7 @@ export default function Home() {
                 href="/uslugi/"
                 className="inline-flex items-center gap-2 rounded border border-white px-8 py-4 font-ui text-sm font-semibold uppercase tracking-wider text-white transition-colors hover:bg-white/10"
               >
-                Zobacz usługi
+                Nasze kompetencje
               </Link>
             </div>
           </div>
@@ -129,7 +130,7 @@ export default function Home() {
       <section id="client-logos" className="py-10 scroll-mt-4">
         <div className="mx-auto max-w-7xl px-6">
           <h2 className="mb-6 text-center font-ui text-xs font-semibold uppercase tracking-[0.2em] text-dark/60">
-            Pracują z nami firmy z całego świata
+            Zaufali nam liderzy branż z całego świata
           </h2>
           <ImageCarousel images={clientLogos} ariaLabels={plImageCarouselAriaLabels} />
         </div>
@@ -140,7 +141,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeader
             heading="W czym się specjalizujemy?"
-            subtitle="Outsourcing, rekrutacja i zatrudnienie w Polsce u jednego partnera."
+            subtitle="Kompleksowe usługi outsourcingowe na każdą potrzebę biznesową."
           />
           <ServiceCardGrid cards={homepageServiceCards} linkLabel="Dowiedz się więcej" />
           <div className="mt-10 text-center">
@@ -191,7 +192,7 @@ export default function Home() {
           <div className="grid gap-12 lg:grid-cols-2">
             <div>
               <h2 className="font-heading text-3xl font-bold">
-                Pomerico w liczbach
+                Cenią nas klienci na całym świecie
               </h2>
               <CounterSection items={counters} variant="dark" decimalSeparator="," />
             </div>
@@ -228,15 +229,15 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="mx-auto max-w-3xl text-center">
             <p className="font-ui text-xs font-semibold uppercase tracking-[0.2em] text-primary-red">
-              Co nas wyróżnia
+              Niezrównane doświadczenie
             </p>
             <h2 className="font-heading mt-4 text-3xl font-bold text-primary-blue lg:text-5xl">
               Dlaczego większość klientów zostaje z nami na lata?
             </h2>
             <p className="mt-4 text-base text-dark/70">
-              Bierzemy na siebie codzienną pracę operacyjną, żeby
-              międzynarodowe firmy mogły spokojnie rosnąć. Łączymy fachową
-              wiedzę z myśleniem o celach biznesowych klienta.
+              Tworzymy zaplecze operacyjne, dzięki któremu globalne firmy
+              rozwijają się bez przeszkód. Łączymy przy tym doskonałość
+              techniczną ze strategicznym spojrzeniem w przyszłość.
             </p>
           </div>
 
@@ -268,11 +269,11 @@ export default function Home() {
       {/* Case studies */}
       <CaseStudyGrid
         cards={homepageCaseStudyCards}
-        heading={"Case studies –\nwyniki naszych klientów"}
-        subtitle="Projekty dla firm z różnych krajów i branż."
+        heading={"Case studies –\nrealne wyniki naszych klientów"}
+        subtitle="Strategiczna skuteczność na rynkach międzynarodowych."
         viewLabel="Zobacz case study"
-        tagline="Zobacz, jak pracujemy w praktyce."
-        exploreLabel="Zobacz wszystkie realizacje"
+        tagline="Precyzyjne rozwiązania dla współczesnego biznesu."
+        exploreLabel="Poznaj wszystkie realizacje"
         basePath="/realizacje"
         pathSuffix="/"
         defaultTag="CASE STUDY"

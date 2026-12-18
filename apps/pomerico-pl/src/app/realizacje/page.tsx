@@ -80,7 +80,7 @@ export default function CaseStudiesPage() {
         <div className="mx-auto max-w-7xl px-6">
           <SectionHeader
             heading="Wszystkie case studies"
-            subtitle="Wyniki naszych klientów z różnych krajów."
+            subtitle="Realne wyniki na rynkach międzynarodowych."
           />
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
