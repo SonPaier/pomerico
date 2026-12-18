@@ -57,3 +57,4 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 - Menu „Usługi”: Transformacja AI na 3. miejscu, pod outsourcingiem finansów (commit d1a6654).
 - Wypchnięte na GitHub 18.12 (zgoda Moniki).
 - Otwarte decyzje: kolejność usług w stopce; sekcja „Powiązane usługi” i schema Service na stronach usług (.com je ma); H1 listy branż („według branż” vs „dla Twojej branży”); pisownia Karpowicz/Karopowicz; błędy w angielskim oryginale .com (PEO – kto jest pracodawcą, „trzy modele” przy sześciu, powtórzona odpowiedź w FAQ, modele rozliczeń, korzyść EOR „Zero ryzyka…”).
+- Decyzje Moniki 18.12: PEO zostaje jak na .com; FAQ finansów „gwarantujemy zero kar” złagodzone; wszędzie „SSI Schäfer”; opinia Datumo w jednej wersji (ze strony głównej); FAQ pod „Jawnością” zostaje (jest 1:1 z .com); wpisy Olgi zostają dokładnie jak w jej plikach Word, bez poprawiania literówek (commit a9153a1).
