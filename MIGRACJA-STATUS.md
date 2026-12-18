@@ -50,3 +50,10 @@ Oba commity są tylko lokalne, nic nie zostało wysłane.
 - PEO: ta sama sprzeczność („kto jest pracodawcą”) jest na .com – pytanie do Sebastiana, poprawka na obu stronach naraz.
 - „Jak skuteczniej rekrutować”: brak polskiego oryginału (dysk, Drive, stara strona) – zostaje nasze tłumaczenie, chyba że Sebastian ma polski tekst.
 - Otwarte przed przekazaniem Tomkowi: decyzje 5 i 6, akceptacja podglądu przez Sebastiana, zgoda na wypchnięcie commitów na GitHub.
+
+## 18.12
+
+- Zrobione (commit 6e318af): wszystkie teksty .pl przetłumaczone ponownie 1:1 z aktualnej .com (gałąź main), frazy kluczowe z GSC i planu wplecione w zdania. Bez zmian: title stron z planu SEO, H1 strony głównej i sekcja „Pomerico w Gdańsku”, cytaty klientów, polityka prywatności, klauzula, wpisy Olgi i Sebastiana.
+- Menu „Usługi”: Transformacja AI na 3. miejscu, pod outsourcingiem finansów (commit d1a6654).
+- Wypchnięte na GitHub 18.12 (zgoda Moniki).
+- Otwarte decyzje: kolejność usług w stopce; sekcja „Powiązane usługi” i schema Service na stronach usług (.com je ma); H1 listy branż („według branż” vs „dla Twojej branży”); pisownia Karpowicz/Karopowicz; błędy w angielskim oryginale .com (PEO – kto jest pracodawcą, „trzy modele” przy sześciu, powtórzona odpowiedź w FAQ, modele rozliczeń, korzyść EOR „Zero ryzyka…”).
