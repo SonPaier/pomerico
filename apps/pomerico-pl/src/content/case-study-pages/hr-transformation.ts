@@ -20,7 +20,7 @@ export const data: CaseStudyPageData = {
 
   testimonial: {
     quote:
-      "Głównym celem naszej współpracy była poprawa wskaźników w obszarach takich jak rekrutacja, sourcing i ogólna efektywność pracy. Pomerico Group wyróżnia się wiedzą z zakresu HR i kultury organizacyjnej. Nasze doświadczenia potwierdzają, że Pomerico Group to nie tylko ekspert, ale też rzetelny partner, który rozumie wyzwania związane z funkcjonowaniem organizacji. Trafnie diagnozują problemy i tworzą skuteczne rozwiązania, dzięki czemu współpraca z nimi jest gwarancją rozwoju. Choć nie są dużą firmą, ich atutem jest elastyczność, szybkie podejmowanie decyzji i autentyczna troska we wspólnej pracy.",
+      "Głównym celem naszej współpracy była poprawa wskaźników w obszarach takich jak rekrutacja, sourcing i ogólna efektywność pracy. Pomerico Group wyróżnia się wiedzą z zakresu HR i kultury organizacyjnej. Nasze doświadczenia potwierdzają, że Pomerico Group to nie tylko ekspert, ale też rzetelny partner, który rozumie wyzwania związane z funkcjonowaniem organizacji. Ich umiejętność trafnego diagnozowania problemów i tworzenia skutecznych rozwiązań sprawia, że współpraca z nimi to gwarancja rozwoju. Choć nie są dużą firmą, ich atutem jest elastyczność, szybkie podejmowanie decyzji i autentyczna troska we wspólnej pracy.",
     author: "Julia Kasparek-Guzik",
     role: "Dyrektor operacyjna",
     company: "Datumo",

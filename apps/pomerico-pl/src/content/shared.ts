@@ -55,7 +55,7 @@ export const clientLogos: ClientLogo[] = [
   { src: "/images/babord-logo.png", alt: "Babord" },
   { src: "/images/thai-union-logo.png", alt: "Thai Union" },
   { src: "/images/vanderlande-logo.png", alt: "Vanderlande" },
-  { src: "/images/ssi-schaefer-logo.png", alt: "SSI Schaefer" },
+  { src: "/images/ssi-schaefer-logo.png", alt: "SSI Schäfer" },
   { src: "/images/hedepy-logo.png", alt: "Hedepy" },
   { src: "/images/mmr-group-logo.png", alt: "MMR Group" },
 ];

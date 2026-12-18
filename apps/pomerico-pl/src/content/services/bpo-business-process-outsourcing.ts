@@ -59,7 +59,7 @@ export const data: ServicePageData = {
   },
   testimonials: [
     {
-      quote: "Pomerico Group wyróżnia się wiedzą z zakresu HR i kultury organizacyjnej. Nasze doświadczenia potwierdzają, że Pomerico Group to nie tylko ekspert, ale też rzetelny partner, który rozumie wyzwania związane z funkcjonowaniem organizacji. Trafnie identyfikują problemy i projektują skuteczne rozwiązania, dlatego współpraca z nimi to gwarancja rozwoju. Choć nie są dużą firmą, oferują przewagi wynikające z elastyczności, szybkiego podejmowania decyzji i prawdziwej troski we współpracy.",
+      quote: "Pomerico Group wyróżnia się wiedzą z zakresu HR i kultury organizacyjnej. Nasze doświadczenia potwierdzają, że Pomerico Group to nie tylko ekspert, ale też rzetelny partner, który rozumie wyzwania związane z funkcjonowaniem organizacji. Ich umiejętność trafnego diagnozowania problemów i tworzenia skutecznych rozwiązań sprawia, że współpraca z nimi to gwarancja rozwoju. Choć nie są dużą firmą, oferują przewagi wynikające z elastyczności, szybkiego podejmowania decyzji i prawdziwej troski we współpracy.",
       author: "Julia Kasparek-Guzik",
       role: "Dyrektor operacyjna",
       company: "Datumo",

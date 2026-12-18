@@ -156,7 +156,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     question: "Skąd mam pewność, że moje finanse są w Pomerico bezpieczne?",
-    answer: "Mamy ponad 10 lat doświadczenia we wspieraniu firm międzynarodowych, dlatego gwarantujemy zero kar za naruszenia przepisów i terminowe dostarczanie wszystkich raportów. Działamy jako Twój partner finansowy – zawsze przed terminem, dzięki czemu Ty możesz wyprzedzać rynek."
+    answer: "Mamy ponad 10 lat doświadczenia we wspieraniu firm międzynarodowych, dlatego nasi klienci nie płacą kar za naruszenia przepisów, a raporty dostają na czas. Działamy jako Twój partner finansowy – zawsze przed terminem, dzięki czemu Ty możesz wyprzedzać rynek."
   },
   {
     question: "Czy wspieracie w sprawach podatkowych i prawnych?",
