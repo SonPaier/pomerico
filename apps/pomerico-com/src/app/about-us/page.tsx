@@ -108,6 +108,7 @@ export default function AboutUsPage() {
                     alt={block.imageAlt}
                     width={1200}
                     height={1800}
+                    quality={90}
                     sizes="(min-width: 1280px) 600px, (min-width: 1024px) calc(50vw - 40px), calc(100vw - 50px)"
                     className="h-auto w-full object-contain"
                   />

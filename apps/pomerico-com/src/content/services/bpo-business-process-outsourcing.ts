@@ -6,7 +6,7 @@ export const data: ServicePageData = {
   metaDescription:
     "BPO company in Gdańsk, Poland: we take over finance, HR, administration and back-office processes with a dedicated team. Fixed monthly fee, agreed KPIs.",
   hero: {
-    heading: "BPO – Business Process Outsourcing in Poland",
+    heading: "BPO – Business Process Outsourcing",
     description:
       "<p>Pomerico's BPO service means taking full responsibility for selected operational processes within your company-such as HR, administration, finance, or IT support. With this solution, you gain ready-to-use results without the need to engage your own internal resources. Pomerico provides a dedicated team of specialists, professional management, and guarantees delivery of agreed KPIs. Pomerico is a BPO company based in Gdańsk, Poland, and runs these processes for international clients.</p><p>Where you agree, we use AI for repetitive steps in the processes we run for you. A person checks and approves every result.</p>",
     iconList: [

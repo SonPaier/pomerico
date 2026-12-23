@@ -6,7 +6,7 @@ export const data: ServicePageData = {
   metaDescription:
     "Finance and accounting outsourcing in Poland: AP/AR, controlling and IFRS teams, interim finance specialists and consultants for international companies.",
   hero: {
-    heading: "Finance Outsourcing & Contracting in Poland",
+    heading: "Finance Outsourcing & Contracting",
     description:
       "<p><b>Reduce costs. Increase accuracy. Focus on what drives your business.</b></p><p>Pomerico Group provides specialist finance and accounting outsourcing in Poland, finance contracting and finance consultants for international companies and shared service centres (SSCs). We support AP, AR, RTR, controlling and IFRS reporting, including SAP FI/CO finance workstreams, S/4HANA migrations and SSC transitions. Our team also supports AI-enabled improvements and finance process automation.</p><p>Our finance consultants have experience supporting, among others, Nordic (Denmark, Sweden, Norway) and German markets, including cross-border transactions and international invoices.</p>",
     iconList: [
@@ -23,7 +23,7 @@ export const data: ServicePageData = {
     { icon: "/images/icon-checklist-compliance-audit.png", heading: "One Partner for Finance + HR + Payroll + Legal", description: "You eliminate vendor chaos. We manage financial processes, HR administration, payroll, tax matters and compliance - all under one roof." },
   ],
   services: {
-    heading: "What We Deliver: Finance & Accounting Outsourcing Services in Poland",
+    heading: "What We Deliver: Finance & Accounting Outsourcing Services",
     cards: [
       { icon: "/images/icon-checklist-task-management.png", heading: "AP / AR / RTR", description: "Accounts payable outsourcing as part of Procure-to-Pay (PTP / P2P), Accounts Receivable within Order-to-Cash (OTC / O2C), and Record-to-Report (RTR / R2R). Support includes invoices, reconciliations, payment runs, collections, intercompany accounting and period-end close." },
       { icon: "/images/icon-gears-system-integration.png", heading: "SAP and SSC transitions", description: "SAP FI/CO and S/4HANA migration support, knowledge transfer, process takeover and post-migration operational setup. Experience includes AP/RTR harmonisation following mergers and testing Coupa, Ariba and OCR workflows." },

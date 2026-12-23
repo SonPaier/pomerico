@@ -6,7 +6,7 @@ export const data: ServicePageData = {
   metaDescription:
     "HR outsourcing and HR services in Poland: consulting, interim HR, payroll coordination, offboarding and outplacement for international companies.",
   hero: {
-    heading: "HR Outsourcing & Consulting in Poland",
+    heading: "HR Outsourcing & Consulting",
     description:
       "<p><b>Build stronger teams, transform your HR</b> processes and hire with confidence.<br/>Pomerico provides end-to-end <b>HR outsourcing in Poland</b>: HR consulting, interim HR leadership and HR contracting – covering the full employee lifecycle, from hiring and onboarding to offboarding and outplacement. We help organizations optimize people operations, improve performance and strengthen talent acquisition.</p><p>Whether you need <b>strategic HR expertise</b>, temporary HR support, or a dedicated HR specialist working inside your company \u2013 <b>we deliver</b> the knowledge, processes and tools that accelerate growth and reduce operational risks.</p>",
     iconList: [
@@ -23,7 +23,7 @@ export const data: ServicePageData = {
     { icon: "/images/icon-talent-acquisition-search.png", heading: "Access to Expert Support & Know-How", description: "Access to experienced HR Directors and HR Business Partners who can quickly deploy optimal HR solutions - we deliver specialists who bring structure, clarity and maturity into your HR operations." },
   ],
   details: {
-    heading: "What We Deliver: HR Services in Poland",
+    heading: "What We Deliver: HR Services",
     cards: [
       {
         icon: "/images/icon-person-growth-performance.png",

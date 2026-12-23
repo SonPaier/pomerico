@@ -6,7 +6,7 @@ export const data: ServicePageData = {
   metaDescription:
     "Staff augmentation and outstaffing in Poland: our finance, HR, IT and marketing specialists work in your team. Flexible scaling, no long-term commitment.",
   hero: {
-    heading: "Body Leasing / Staff Augmentation in Poland",
+    heading: "Body Leasing / Staff Augmentation",
     description:
       "<p>Body Leasing (also known as staff augmentation) is a <b>flexible service</b> where Pomerico assigns specialists from various fields - such as IT, HR, Finance, Mid Office or Marketing - to support your team. These experts can work <b>exclusively</b> for your company or on a flexible schedule, while remaining formally employed by Pomerico. This way, you avoid employment-related formalities and can quickly expand the delivery capacity of your project team.</p>",
     iconList: [

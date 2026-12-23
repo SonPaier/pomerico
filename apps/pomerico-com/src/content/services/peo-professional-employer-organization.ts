@@ -204,7 +204,7 @@ export const data: ServicePageData = {
   metaDescription:
     "PEO in Poland: hire legally while you keep control of daily work. Pomerico handles HR administration, payroll and compliance. Scale your team safely.",
   hero: {
-    heading: "PEO – Professional Employer Organization in Poland",
+    heading: "PEO – Professional Employer Organization",
     description:
       "<p><b>Hire globally. Legally. With less risk. And zero complexity.</b></p><p>As your PEO partner in Poland, Pomerico takes over all employment-related responsibilities - payroll, HR administration, taxes, compliance, onboarding and employee documentation. <b>You manage the work and goals. We take care of everything else.</b></p><p>This is the fastest and safest way to hire employees in Poland or remotely in other markets <b>without setting up a legal entity and without dealing with local bureaucracy or compliance risks.</b></p>",
     iconList: [

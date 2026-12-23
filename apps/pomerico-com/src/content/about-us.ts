@@ -1,5 +1,5 @@
 export const aboutUsHero = {
-  heading: "Your BPO & Finance Outsourcing Partner in Gdańsk",
+  heading: "Your BPO & Finance Outsourcing Partner in Poland",
   description: `<p>Since 2015, Pomerico Group has been supporting the dynamic growth of businesses – particularly <b>international clients</b> – by providing end-to-end outsourcing in Poland, strategic <b>Human Resource</b> management, and expert <b>Business Consulting</b>.</p>
 <p>With years of experience and a deep understanding of the needs of global organizations, we take over key business processes, enabling companies to focus on achieving their strategic goals and driving sustainable growth.</p>`,
   teamImage: "/images/pomerico-team-about-hero.webp",
@@ -113,7 +113,7 @@ export const aboutUsWhatWeDo = {
 <p><strong>We go beyond traditional outsourcing:</strong> by combining advanced recruitment strategies, bespoke onboarding processes, and continuous performance management, we ensure that your teams not only meet operational targets but also grow and develop within your company. Our approach reduces turnover, optimizes costs, and strengthens employee engagement, giving you stable, high-performing teams ready to drive your business forward.</p>
 <p>From local startups to international corporations, Pomerico adapts its solutions to your specific needs, providing flexible models of cooperation such as Body Leasing, Employer of Record (EOR), or full process outsourcing. With Pomerico, every team member becomes a committed contributor to your goals, ensuring consistency, efficiency, and measurable impact across all areas of your business.</p>
 <p>We use AI in our own work, in prospecting, market research and recruitment, and today we help other companies bring it into finance, HR and recruitment.</p>`,
-      image: "/images/pomerico-management-rafal-tylkowski-sebastian-kunc.webp",
+      image: "/images/rafal-tylkowski-sebastian-kunc-management-team.webp",
       imageAlt:
         "Rafał Tylkowski and Sebastian Kunc of Pomerico's management team, seated on studio stools",
     },

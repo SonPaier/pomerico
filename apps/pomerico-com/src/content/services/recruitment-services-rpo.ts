@@ -6,7 +6,7 @@ export const data: ServicePageData = {
   metaDescription:
     "Recruitment agency in Poland, based in Gdańsk: recruitment process outsourcing (RPO), direct and executive search for finance, IT and engineering roles.",
   hero: {
-    heading: "Recruitment Agency in Poland – RPO & Executive Search",
+    heading: "Recruitment Services / RPO",
     description:
       "<p><b>Hire top talent faster. With precision. And without the cost of building an internal recruitment team.</b></p><p>Pomerico provides high-accuracy recruitment and RPO (Recruitment Process Outsourcing) for companies that want to scale teams, improve hiring quality and reach candidates unavailable on job boards.<br/>We combine behavioural profiling, technical verification and Direct Search methodologies to deliver specialists who perform – not only during interviews, but in real roles.</p><p>With our RPO services, we become your extended recruitment department: fully embedded in your processes, culture and business goals. We are a recruitment agency based in Gdańsk and recruit across Poland, including the Tricity (Gdańsk, Gdynia, Sopot) and the wider Pomerania region.</p><p>AI supports our recruiters in their daily work, and every hiring decision is made by a person.</p>",
     iconList: [

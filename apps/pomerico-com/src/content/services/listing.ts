@@ -2,7 +2,7 @@ import type { ServiceCard, IconListItem } from "@pomerico/content";
 import { aiTransformationCard } from "./ai-transformation";
 
 export const servicesListingHero = {
-  heading: "Outsourcing Services in Poland",
+  heading: "Outsourcing Services",
   description:
     "At Pomerico, we help businesses across Europe build high-performing teams, streamline operations, and unlock their full growth potential. Our comprehensive suite of services is designed to tackle real business challenges – from scaling teams and improving operational efficiency to ensuring compliance and supporting AI transformation.",
   iconList: [
